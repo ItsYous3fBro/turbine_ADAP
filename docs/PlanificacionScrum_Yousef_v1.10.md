@@ -12,7 +12,7 @@ Equipo de 7 personas · 6 sprints · proyecto teórico de análisis y diseño de
 | **Fecha de inicio / fin** | 30/09/2026 – 15/12/2026 |
 | **Duración del sprint** | S1–S2: 10 días (hasta la exposición del 20/10) · S3–S4: 16 días · S5: 3 días (hasta la exposición del 24/11) · S6: 3 semanas |
 | **Número de sprints** | 6 + Sprint 0 de preparación |
-| **Versión del documento** | 1.9 · 24/11/2026 |
+| **Versión del documento** | 1.10 · 10/12/2026 |
 
 ### Contenido
 
@@ -44,6 +44,7 @@ Anexos: checklists, glosario y fuentes
 | 1.7 | 21/10/2026 | Yousef Al Haidar | Planificación del Sprint 3 (Sprint Backlog y carga por miembro). |
 | 1.8 | 06/11/2026 | Yousef Al Haidar | Cierre del Sprint 3 (diagrama de clases y diagrama de componentes); feedback del primer parcial; nuevas fechas por los exámenes; planificación de los Sprints 4 y 5. |
 | 1.9 | 24/11/2026 | Yousef Al Haidar | Cierre de los Sprints 4 y 5: diagrama Entidad-Relación, diagramas de secuencia, correcciones del primer parcial, planteamiento de la demo, guía para exponer y exposición del 24/11. |
+| 1.10 | 10/12/2026 | Yousef Al Haidar | Planificación del Sprint 6 según la guía de la tercera entrega (interfaz gráfica, patrones de diseño con nuevo diagrama de clases, manual de usuario, demo con IA como extra); nuevas historias H-020 a H-023; demo terminada (H-019); feedback de la exposición del 24/11; burndown del S6 hasta el 10/12. |
 
 # 1. Visión y objetivos
 
@@ -52,7 +53,7 @@ Anexos: checklists, glosario y fuentes
 
 | **Visión** | Una aplicación web capaz de emitir, gestionar y seguir facturas puntuales y recurrentes, y sus cobros. |
 |---|---|
-| **Product Goal actual** | Diseñar de forma teórica la aplicación siguiendo buenas prácticas de ingeniería y arquitectura del software: requisitos, casos de uso, diagramas UML, documentación e informes Scrum, más una demo ilustrativa: su planteamiento en el Sprint 5 y la demo en el Sprint 6. |
+| **Product Goal actual** | Diseñar de forma teórica la aplicación siguiendo buenas prácticas de ingeniería y arquitectura del software: requisitos, casos de uso, diagramas UML, documentación e informes Scrum, más una demo ilustrativa (planteada en el Sprint 5 e implementada con IA en el Sprint 6) y, en la tercera entrega, el diseño de la interfaz gráfica, los patrones de diseño y el manual de usuario. |
 
 ## 1.1 Objetivos y métricas de éxito
 
@@ -62,12 +63,13 @@ Anexos: checklists, glosario y fuentes
 | O2 | Modelar los casos de uso | Diagrama PlantUML sin errores y documento de casos de uso que indica en qué requisitos se basa cada caso | Sprint 2 (dom. 18/10) · **Cumplido** |
 | O3 | Modelar la estructura del sistema | Diagrama de clases coherente con los casos de uso y modelo de datos (Entidad-Relación) | Sprint 3 (clases) · **Cumplido** · Sprint 4 (Entidad-Relación) · **Cumplido** |
 | O4 | Documentar la arquitectura | Diagrama de componentes y su documentación aprobados por el PO | Sprint 3 · **Cumplido** |
-| O5 | Presentar una demo ilustrativa (micro-proyecto) | Demo sencilla de los flujos principales mostrada al cliente | Planteamiento en el Sprint 5 · **Cumplido** · Demo en el Sprint 6 · Pendiente |
-| O6 | Aplicar Scrum y documentarlo | Un informe Scrum (Review y Retro) por sprint | Cada sprint · S1 a S5 cumplidos |
+| O5 | Presentar una demo ilustrativa (micro-proyecto) | Demo sencilla de los flujos principales mostrada al cliente | Planteamiento en el Sprint 5 · **Cumplido** · Demo en el Sprint 6 · **Cumplido** (07/12) |
+| O6 | Aplicar Scrum y documentarlo | Un informe Scrum (Review y Retro) por sprint | Cada sprint · S1 a S5 cumplidos · S6 en curso |
+| O7 | Completar el diseño con la interfaz, los patrones y la documentación de usuario | Pantallas de los casos de uso de la entrega 1 (PDF con el caso de uso asociado a cada captura); al menos 4 patrones de diseño integrados en el diagrama de clases; manual de usuario con capturas | Sprint 6 (15/12) · En curso |
 
 ## 1.2 Épicas
 
-Seis bloques de trabajo, uno por tipo de entregable. Se descomponen en elementos del backlog durante el refinamiento.
+Siete bloques de trabajo, uno por tipo de entregable. Se descomponen en elementos del backlog durante el refinamiento.
 
 | **ID** | **Épica** | **Descripción** | **Valor para el negocio** | **Prioridad** |
 |---|---|---|---|---|
@@ -76,7 +78,8 @@ Seis bloques de trabajo, uno por tipo de entregable. Se descomponen en elementos
 | E3 | Modelado estructural | Diagrama de clases de dominio y modelo de datos | Alto | Must |
 | E4 | Arquitectura y documentación | Documento de arquitectura, decisiones (ADR) y documentación del repositorio | Medio | Should |
 | E5 | Gestión Scrum | Planificación, informes de sprint, Review y Retrospectiva | Medio | Must |
-| E6 | Demo (micro-proyecto) | Prototipo ilustrativo de los flujos principales: planteamiento en el Sprint 5 y demo en el Sprint 6 | Medio | Should |
+| E6 | Demo (micro-proyecto) | Prototipo ilustrativo de los flujos principales: planteamiento en el Sprint 5 y demo en el Sprint 6 (extra opcional de la tercera entrega) | Medio | Should |
+| E7 | Interfaz, patrones y documentación de usuario | Diseño de la interfaz gráfica por casos de uso, patrones de diseño aplicados al diagrama de clases y manual de usuario (tercera entrega) | Alto | Must |
 
 # 2. Equipo y roles
 
@@ -146,9 +149,9 @@ Rotar tareas de facilitación reparte la carga y evita depender de una sola pers
 
 | **Responsabilidad** | **S1** | **S2** | **S3** | **S4** | **S5** | **S6** |
 |---|---|---|---|---|---|---|
-| Facilitador/a de la retrospectiva | Yousef | Yousef | Yousef | Yousef | Yousef | *[Nombre]* |
-| Encargado/a del acta (Review y Retro) | Yousef | Yousef | Yousef | Yousef | Yousef | *[Nombre]* |
-| Guardián/a del tablero | Yousef | Yousef | Yousef | Yousef | Yousef | *[Nombre]* |
+| Facilitador/a de la retrospectiva | Yousef | Yousef | Yousef | Yousef | Yousef | Yousef |
+| Encargado/a del acta (Review y Retro) | Yousef | Yousef | Yousef | Yousef | Yousef | Yousef |
+| Guardián/a del tablero | Yousef | Yousef | Yousef | Yousef | Yousef | Yousef |
 | Responsable de la exposición | Decidido por el profesor | Decidido por el profesor | Yousef | Adrian | Javier | *[Nombre]* |
 
 # 3. Reparto de trabajo por miembro
@@ -343,15 +346,19 @@ Se estima en puntos de historia (esfuerzo relativo, no horas), usando planning p
 | H-008 | E4 | Diagrama de componentes y documento de arquitectura | Should | 5 | S3 | Hecho |
 | H-009 | E3 | Diagramas de secuencia de los casos críticos | Should | 5 | S4 | Hecho |
 | H-010 | E1 | Matriz de trazabilidad requisitos ↔ casos de uso ↔ clases | Should | 3 | S2–S3 | Hecho (requisitos ↔ casos de uso en S2; casos de uso ↔ clases en S3) |
-| H-011 | E4 | Documento final consolidado | Must | 5 | S6 | Pendiente |
+| H-011 | E4 | Documento final consolidado | Could | 5 | — | Pendiente (la tercera entrega no lo pide: solo si queda capacidad; D-17) |
 | H-012 | E6 | Planteamiento de la demo ilustrativa con IA: qué flujos principales enseñar al cliente (crear y emitir factura, envío y cobro) y cómo construirla | Should | 2 | S5 | Hecho |
-| H-013 | E5 | Informe Scrum de cada sprint (Review y Retro) | Must | 2 | Todos | Recurrente (S1 a S5 hechos) |
-| H-014 | E1 | Confirmar con el cliente las cuestiones abiertas P1–P12 del documento de casos de uso | Should | 2 | S6 | Pendiente (nueva en la Review del S2) |
+| H-013 | E5 | Informe Scrum de cada sprint (Review y Retro) | Must | 2 | Todos | Recurrente (S1 a S5 hechos; S6 en curso) |
+| H-014 | E1 | Confirmar con el cliente las cuestiones abiertas P1–P12 del documento de casos de uso | Could | 2 | — | Pendiente (sin canal directo con el cliente; las decisiones provisionales siguen vigentes) |
 | H-015 | E3 | Diagrama Entidad-Relación (modelo de datos) a partir del diagrama de clases | Must | 5 | S4 | Hecho |
 | H-016 | E2 | Correcciones del primer parcial: pago parcial (CU-29 y CU-30), retención, aprobación y emisión (CU-17 a CU-19) y umbrales de NFR13 | Must | 3 | S4 | Hecho |
 | H-017 | E5 | Crear la presentación para la exposición del 24/11: clases, componentes, Entidad-Relación, secuencia, informe Scrum | Must | 3 | S5 | Hecho |
 | H-018 | E5 | Creación de una guía sobre la información necesaria para exponer el trabajo de cada miembro del equipo | Must | 3 | S5 | Hecho |
-| H-019 | E6 | Demo ilustrativa sencilla de los flujos principales, hecha con IA, para ir enseñando avances al cliente | Should | 3 | S6 | Pendiente |
+| H-019 | E6 | Demo ilustrativa sencilla de los flujos principales, hecha con IA, para ir enseñando avances al cliente | Should | 3 | S6 | Hecho (07/12) |
+| H-020 | E7 | Diseño de la interfaz gráfica: pantallas e interacciones principales que permitan realizar los casos de uso de la entrega 1, entregadas en PDF con el caso de uso asociado a cada captura | Must | 8 | S6 | En curso |
+| H-021 | E7 | Patrones de diseño: documento que identifica y justifica al menos 4 patrones y nuevo diagrama de clases con los patrones incorporados | Must | 8 | S6 | En curso |
+| H-022 | E7 | Manual de usuario con las instrucciones de las operaciones principales y capturas de la interfaz | Must | 3 | S6 | Pendiente (depende de H-020) |
+| H-023 | E5 | Análisis de la guía de la tercera entrega y del material de clase (patrones de comportamiento, refactorización, verificación y validación) y reparto del trabajo | Must | 1 | S6 | Hecho (10/12) |
 *Estados sugeridos: Pendiente · Ready · En sprint · En curso · Hecho · Recurrente · Descartada.*
 
 # 7. Hoja de ruta y entregables
@@ -365,7 +372,7 @@ Se estima en puntos de historia (esfuerzo relativo, no horas), usando planning p
 | S3 | 21/10 – 05/11 | Modelo de dominio y arquitectura. | Diagrama de clases; diagrama de componentes y su documentación. | — |
 | S4 | 06/11 – 21/11 | Modelo de datos, diagramas dinámicos y correcciones del primer parcial. | Diagrama Entidad-Relación; diagramas de secuencia; casos de uso y requisitos corregidos. | — |
 | S5 | 22/11 – 24/11 | Microsprint: planteamiento de la demo y exposición. | Planteamiento de la demo; guía para exponer; presentación. | Segundo parcial (24/11) |
-| S6 | 25/11 – 15/12 | Tercera parte: revisión de calidad, documento consolidado, entrega final y retrospectiva del proyecto. | Documento consolidado; demo ilustrativa con IA; informe Scrum final; lecciones aprendidas. | Tercera exposición y entrega final |
+| S6 | 25/11 – 15/12 | Tercera entrega: interfaz gráfica, patrones de diseño, manual de usuario y demo con IA; retrospectiva del proyecto. | Diseño de la interfaz (PDF por casos de uso); documento de patrones y nuevo diagrama de clases; manual de usuario; demo con IA; informe Scrum final. | Tercera exposición y entrega final |
 
 ## Calendario de referencia
 
@@ -388,6 +395,13 @@ Anota festivos, exámenes, entregas de otras asignaturas y vacaciones que afecte
 | Dom. 22/11 · 10:00 | Reunión de preparación de la exposición y planteamiento de la demo | Inicio del S5 |
 | Lun. 23/11 · 15:00 | Último check de la exposición, repaso y asignación de roles de exposición | Todo a punto para la presentación |
 | Mar. 24/11 | Segundo parcial: exposición | Entrega fija |
+| Mié. 25/11 | Sprint Planning del S6 | Reparto por subgrupos: interfaz y patrones (D-17) |
+| Lun. 07/12 | Demo con IA terminada y probada (H-019) | Extra de la tercera entrega listo |
+| Jue. 10/12 | Guía de la tercera entrega recibida y analizada (H-023) | Se ajusta el Sprint Backlog a la guía |
+| Vie. 11/12 · 16:00 | Check-in del S6 con versión intermedia obligatoria | Ver avances de la interfaz y de los patrones; capturas para el manual |
+| Dom. 13/12 · 10:00 | Fecha límite de los archivos finales de la tercera entrega | Todo terminado antes del último repaso |
+| Lun. 14/12 · 15:00 | Último repaso y evaluación interna (método de las bolas) | Todo a punto para la entrega |
+| Mar. 15/12 | Tercera entrega · Review y Retro final del proyecto | Entrega fija |
 
 
 # 8. Eventos Scrum y calendario
@@ -427,6 +441,7 @@ El equipo mide la capacidad en **puntos de historia**, no en horas: cada miembro
 | S3 | 16 (21/10 – 05/11) | 7 personas · 16 % | Exámenes de otras asignaturas: nos han retrasado un poco y el sprint se alarga 2 días | 22 pts | 17,5 pts (media S1–S2) |
 | S4 | 16 (06/11 – 21/11) | 7 personas · 16 % | Sin ausencias registradas; se alarga 2 días por el retraso arrastrado de los exámenes | 18 pts | 19 pts (media S1–S3) |
 | S5 | 3 (22/11 – 24/11) | 7 personas · 16 % | Microsprint hasta la exposición del 24/11 | 9 pts | 18,8 pts (media S1–S4) |
+| S6 | 21 (25/11 – 15/12) | 7 personas · 16 % | Sprint de 3 semanas (≈ 1,3 veces un sprint de 16 días); la guía de la entrega llega el 10/12 | 25 pts | 20 pts en 16 días → ≈ 25 pts en 21 días |
 
 # 10. Fichas de sprint (Sprint 1 a 6)
 
@@ -625,35 +640,40 @@ El equipo mide la capacidad en **puntos de historia**, no en horas: cada miembro
 
 | **Fechas** | 25/11/2026 – 15/12/2026 |
 |---|---|
-| **Objetivo del sprint (Sprint Goal)** | Tercera parte: revisión de calidad, documento consolidado, entrega final y retrospectiva del proyecto. |
-| **Capacidad y compromiso** | *[Capacidad: ___ h · Puntos comprometidos: ___ · Velocidad de referencia: ___]* |
-| **Dependencias y riesgos** | *[Personas ausentes, dependencias externas, riesgos del sprint]* |
+| **Objetivo del sprint (Sprint Goal)** | Tercera entrega: diseño de la interfaz gráfica por casos de uso, al menos 4 patrones de diseño integrados en el diagrama de clases, manual de usuario con capturas y, como extra, la demo implementada con IA. |
+| **Capacidad y compromiso** | Puntos comprometidos: 25 · Velocidad de referencia: ≈ 20 pts por sprint de 16 días, ajustada a 3 semanas (≈ 25 pts) |
+| **Dependencias y riesgos** | El manual de usuario necesita las capturas de la interfaz (R-08); los patrones parten del diagrama de clases final del S3–S4; la guía de la entrega llega el 10/12 (H-023); check-in el vie. 11/12; archivos finales el dom. 13/12; entrega el mar. 15/12. Riesgo: trabajo concentrado al final (R-06). |
 
 ### Sprint Backlog
 
 | **ID** | **Historia / tarea** | **Responsable** | **Pts** | **Horas** | **Estado** |
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+| 1 | H-020 · Diseño de la interfaz gráfica: pantallas e interacciones principales de los casos de uso de la entrega 1, en una herramienta de diseño tipo Figma; PDF con el caso de uso asociado a cada captura. Versiones temporales (Interfaz_Nombre_vN) y archivo final con el PO | Irene, Adrian, Javier (apoyo de Nestor) | 8 |   | En curso |
+| 2 | H-021 · Patrones de diseño: identificar y justificar al menos 4 patrones (creacionales, estructurales y de comportamiento) y nuevo diagrama de clases con los patrones incorporados. Versiones temporales (Patrones_Nombre_vN) y archivo final con el PO | Yousef, Miguel, Gonzalo | 8 |   | En curso |
+| 3 | H-022 · Manual de usuario: operaciones principales paso a paso con capturas de la interfaz | Nestor, Gonzalo | 3 |   | Pendiente (depende de H-020) |
+| 4 | H-019 · Demo con IA (extra opcional de la entrega): núcleo de facturación y cobros en Spring Boot + React + PostgreSQL, con el esquema del diagrama Entidad-Relación y los nombres del diagrama de clases (D-18) | Yousef (implementación con IA) | 3 |   | Parcialmente Completado (07/12) |
+| 5 | H-023 · Análisis de la guía de la tercera entrega y del material de clase (patrones de comportamiento, refactorización y code smells, verificación y validación) y reparto del trabajo | Yousef | 1 |   | Hecho (10/12) |
+| 6 | H-013 · Informe Scrum del Sprint 6 y retrospectiva final del proyecto | Yousef | 2 |   | En curso |
+| 7 | Check-in con versión intermedia (vie. 11/12), último repaso y evaluación interna con el método de las bolas (lun. 14/12) | Todos | — |   | Pendiente |
 
 ### Carga por miembro
 
-| **Miembro (rol)** | **Historias / tareas** | **Horas plan** | **Horas disp.** | **Observaciones** |
-|---|---|---|---|---|
-| Nestor · PO |   |   | *[__]* |   |
-| Yousef · SM |   |   | *[__]* |   |
-| Irene · Arquitectura |   |   | *[__]* |   |
-| Adrian · Modelo de dominio |   |   | *[__]* |   |
-| Javier · Usabilidad |   |   | *[__]* |   |
-| Miguel · Casos de uso y calidad |   |   | *[__]* |   |
-| Gonzalo · Repositorio y documentación |   |   | *[__]* |   |
+| **Miembro (rol)** | **Historias / tareas** | **Observaciones** |
+|---|---|---|
+| Nestor · PO | Apoyo en la interfaz (validar que cada pantalla cubre su caso de uso); manual de usuario; validar y fusionar las versiones finales | EN CURSO |
+| Yousef · SM | Patrones de diseño y nuevo diagrama de clases; demo con IA; análisis de la guía; informe Scrum del S6 | EN CURSO (demo y análisis de la guía completados) |
+| Irene · Developer | Diseño de la interfaz gráfica | EN CURSO |
+| Adrian · Developer | Diseño de la interfaz gráfica | EN CURSO |
+| Javier · Developer | Diseño de la interfaz gráfica (usabilidad) | EN CURSO |
+| Miguel · Developer | Patrones de diseño y nuevo diagrama de clases | EN CURSO |
+| Gonzalo · Developer | Patrones de diseño; manual de usuario | EN CURSO |
 
 ### Resultado (se rellena en la Review)
 
-| **Objetivo cumplido** | *[Sí / Parcial / No]* |
+| **Objetivo cumplido** | *[Se rellena el 15/12]* |
 |---|---|
-| **Puntos completados** | *[___ de ___]* · Historias completadas: *[___ de ___]* |
-| **Notas** | *[Qué se movió al siguiente sprint y por qué]* |
+| **Puntos completados** | 4 de 25 a 10/12 (H-019 y H-023) · *[cierre el 15/12]* |
+| **Notas** | Estado a 10/12: la demo con IA (extra) ya está terminada y probada; la interfaz lleva varios días en curso en versiones temporales; los patrones arrancan con el material de clase. |
 
 # 11. Seguimiento: tablero, burndown y velocidad
 
@@ -667,6 +687,8 @@ Columnas del tablero con su límite de trabajo en curso (WIP). Un tablero visibl
 | Elementos comprometidos y sin empezar | Alguien lo está elaborando | Pull request abierta | El PO lo valida | Cumple la DoD | Con impedimento registrado |
 
 **Estado al cierre del Sprint 5 (24/11):** todos los elementos del Sprint Backlog en «Hecho»; ninguno bloqueado.
+
+**Estado del Sprint 6 a 10/12:** Hecho: H-019 (demo) y H-023 (guía) · En curso: H-020 (interfaz), H-021 (patrones) y H-013 (informe) · Sin empezar: H-022 (manual, espera a las capturas de la interfaz) · Bloqueado: ninguno.
 
 ## 11.2 Burndown del sprint
 
@@ -708,6 +730,15 @@ Puntos restantes por día. La línea ideal baja de forma lineal desde los puntos
 | **Ideal** | 9 | 4,5 | 0 |
 | **Real** | 9 | 4 | 0 |
 
+**Sprint 6** (25/11 – 15/12), cada 3 días, con la fecha de cierre de cada elemento (acción A-03). Actualizado a 10/12.
+
+| **Sprint 6** | **25/11** | **28/11** | **01/12** | **04/12** | **07/12** | **10/12** | **13/12** | **15/12** |
+|---|---|---|---|---|---|---|---|---|
+| **Ideal** | 25 | 21,4 | 17,9 | 14,3 | 10,7 | 7,1 | 3,6 | 0 |
+| **Real** | 25 | 25 | 25 | 25 | 22 | 21 |   |   |
+
+**Lectura:** el 07/12 se cierra la demo con IA (−3) y el 10/12 el análisis de la guía (−1). La interfaz lleva varios días avanzando en versiones temporales, pero ningún elemento grande cumple todavía la Definición de Terminado: es el mismo patrón que en el S2 (R-06). Para no repetirlo, el check-in del 11/12 exige versión intermedia de la interfaz y de los patrones, y los archivos finales se cierran el 13/12.
+
 ## 11.3 Velocidad del equipo
 
 | **Sprint** | **Pts comprometidos** | **Pts completados** | **Capacidad (h)** | **% objetivo cumplido** | **Notas** |
@@ -717,20 +748,20 @@ Puntos restantes por día. La línea ideal baja de forma lineal desde los puntos
 | S3 | 22 | 22 | — (se mide en puntos) | Sí (100 %) | Exámenes: el sprint se alarga 2 días; versión intermedia en el check-in. |
 | S4 | 18 | 18 | — (se mide en puntos) | Sí (100 %) | Se alarga 2 días por el retraso arrastrado de los exámenes. |
 | S5 | 9 | 9 | — (se mide en puntos) | Sí (100 %) | Microsprint de 3 días hasta la exposición del 24/11. |
-| S6 |   |   |   |   |   |
+| S6 | 25 | 4 (a 10/12) | — (se mide en puntos) | En curso | Sprint de 3 semanas; demo con IA terminada el 07/12. |
 | Media | 19,6 | 16,8 | — | — | El S5 fue un microsprint; referencia para comprometer el S6: ≈ 20 pts. |
 
 *Usamos la velocidad para calibrar, no para comparar personas ni presionar al equipo: medimos capacidad, no un rendimiento individual.*
 
 ## 11.4 Indicadores adicionales
 
-| **Indicador** | **Qué mide** | **Frecuencia** | **S1** | **S2** | **S3** | **S4** | **S5** |
-|---|---|---|---|---|---|---|---|
-| Cumplimiento del objetivo del sprint | ¿Se logró el Sprint Goal? (Sí / Parcial / No) | Cada sprint | Parcial | Sí | Sí | Sí | Sí |
-| Observaciones de revisión | Observaciones abiertas y resueltas en los artefactos | Cada sprint | — (sin revisión formal) | Casos de uso: varias rondas de revisión crítica; todas las observaciones resueltas antes del cierre | Clases: revisión cruzada de las versiones de Yousef, Miguel y Gonzalo; todas las observaciones resueltas antes de la fusión | Entidad-Relación y secuencia: revisión cruzada con clases y casos de uso; todas resueltas | Ensayo de la exposición; observaciones resueltas el 23/11 |
-| Tiempo de ciclo | Días desde "En curso" hasta "Hecho" | Cada sprint | 9 días | ≈ 9 días (cierre concentrado al final) | ≈ 5 días | ≈ 5 días | ≈ 2 días |
-| Trazabilidad | % de requisitos con al menos un caso de uso asociado | Cada sprint | 10% | 100 % (28/28 FR y 18/18 UR) | 100 % (42/42 casos de uso con al menos una clase) | 100 % (clases ↔ tablas ↔ casos de uso) | 100 % |
-| Satisfacción del equipo | Voto de 1 a 5 en la retrospectiva | Cada sprint | 2 | 5 | 4 | 4 | 5 |
+| **Indicador** | **Qué mide** | **Frecuencia** | **S1** | **S2** | **S3** | **S4** | **S5** | **S6** |
+|---|---|---|---|---|---|---|---|---|
+| Cumplimiento del objetivo del sprint | ¿Se logró el Sprint Goal? (Sí / Parcial / No) | Cada sprint | Parcial | Sí | Sí | Sí | Sí | En curso |
+| Observaciones de revisión | Observaciones abiertas y resueltas en los artefactos | Cada sprint | — (sin revisión formal) | Casos de uso: varias rondas de revisión crítica; todas las observaciones resueltas antes del cierre | Clases: revisión cruzada de las versiones de Yousef, Miguel y Gonzalo; todas las observaciones resueltas antes de la fusión | Entidad-Relación y secuencia: revisión cruzada con clases y casos de uso; todas resueltas | Ensayo de la exposición; observaciones resueltas el 23/11 | En curso (revisión cruzada interfaz ↔ casos de uso antes del 13/12) |
+| Tiempo de ciclo | Días desde "En curso" hasta "Hecho" | Cada sprint | 9 días | ≈ 9 días (cierre concentrado al final) | ≈ 5 días | ≈ 5 días | ≈ 2 días | Demo: ≈ 1 día |
+| Trazabilidad | % de requisitos con al menos un caso de uso asociado | Cada sprint | 10% | 100 % (28/28 FR y 18/18 UR) | 100 % (42/42 casos de uso con al menos una clase) | 100 % (clases ↔ tablas ↔ casos de uso) | 100 % | En curso: cada pantalla indica su caso de uso |
+| Satisfacción del equipo | Voto de 1 a 5 en la retrospectiva | Cada sprint | 2 | 5 | 4 | 4 | 5 | *[se vota el 15/12]* |
 
 # 12. Impedimentos, riesgos y decisiones
 
@@ -747,6 +778,7 @@ El Scrum Master lo actualiza a diario. Un impedimento es cualquier cosa que fren
 | I-05 | 16/10 | Un único diagrama de casos de uso era ilegible y el modelo tenía casos pequeños repetitivos. | Subgrupo de casos de uso | Subgrupo de Casos de Uso | Cerrado | 18/10 (6 diagramas por área; 47 → 42 casos al agrupar) |
 | I-06 | 26/10 | Exámenes de otras asignaturas: menos disponibilidad del equipo; nos han retrasado un poco. | Todo el equipo | SM | Cerrado | 05/11 (S3 y S4 se alargan 2 días; el S5 queda en un microsprint de 3 días) |
 | I-07 | 30/10 | Dos versiones del diagrama de clases (Yousef y Miguel) con enfoques distintos y difíciles de fusionar. | Subgrupo de clases | SM | Cerrado | 03/11 (base de Yousef con las mejoras de Miguel; D-11) |
+| I-08 | 07/12 | La herramienta de IA usada para la demo no podía descargar las librerías de Java (Maven Central bloqueado en su red), así que no se podía compilar ni probar el backend en Spring Boot. | Demo (H-019) | SM | Cerrado | 07/12 (se permite el dominio de Maven en la configuración; se compila y prueba sin cambiar el stack de D-01) |
 
 ## 12.2 Registro de riesgos
 
@@ -759,8 +791,9 @@ Puntuación = probabilidad (1–5) × impacto (1–5). Verde 1–7: vigilar en r
 | R-03 | Conocimiento concentrado en una sola persona (factor bus) | Equipo | 3 | 4 | 12 | SM | Trabajo en parejas y suplentes definidos | Abierto |
 | R-04 | Artefactos de distintos subgrupos que no encajan entre sí | Calidad | 3 | 4 | 12 | PO | Plantillas y nomenclatura comunes; revisión cruzada antes de integrar | Mitigado en S2 (trazabilidad 100 % requisitos ↔ casos de uso) |
 | R-05 | Requisitos ambiguos o contradictorios en la entrevista | Requisitos | 3 | 3 | 9 | PO | Lista de preguntas abiertas al cliente; registrar los supuestos | Abierto (P1–P12 registradas; ver I-04) |
-| R-06 | Trabajo concentrado en los últimos días del sprint | Planificación | 4 | 3 | 12 | SM | Hito intermedio con versión obligatoria en el check-in; burndown cada 2–3 días | Mitigado en S3 (A-03 y A-04) |
+| R-06 | Trabajo concentrado en los últimos días del sprint | Planificación | 4 | 3 | 12 | SM | Hito intermedio con versión obligatoria en el check-in; burndown cada 2–3 días | Mitigado en S3 (A-03 y A-04) · Vigilado en S6: burndown plano hasta el 07/12 |
 | R-07 | Poco margen entre el cierre del S4 y la exposición del 24/11 | Planificación | 3 | 3 | 9 | SM | En el S5 solo se plantea la demo y se hace en el S6 (D-16); presentación preparada en un microsprint de 3 días | Cerrado (exposición realizada el 24/11) |
+| R-08 | El manual de usuario depende de que la interfaz esté terminada (capturas) | Planificación | 3 | 3 | 9 | PO | Estructura del manual preparada antes; capturas de la versión intermedia del 11/12 y sustitución por las finales el 13/12 | Abierto |
 |   |   |   |   |   |   |   |   |   |
 
 ## 12.3 Registro de decisiones
@@ -783,6 +816,8 @@ Puntuación = probabilidad (1–5) × impacto (1–5). Verde 1–7: vigilar en r
 | D-14 | 09/11 | El Entidad-Relación se obtiene del diagrama de clases final, con los mismos nombres; los enumerados pasan a columnas con valores permitidos | Alternativa: diseñar las tablas desde cero, con riesgo de incoherencias entre modelos. | Subgrupo de Entidad-Relación |
 | D-15 | 10/11 | Diagramas de secuencia solo de los casos críticos: emisión con aprobación (CU-17 a CU-19), cobro y conciliación (CU-28 a CU-30) y recordatorios (CU-27) | Alternativa: uno por caso de uso (42), inviable. Además aclara lo que pidió el profesor sobre la aprobación y el pago parcial. | Subgrupo de secuencia |
 | D-16 | 21/11 | La demo se divide: en el S5 solo su planteamiento (H-012, 5 → 2 pts) y la demo en sí pasa al S6 como H-019 | Alternativa: hacer la demo completa en el microsprint de 3 días, sin margen para preparar la exposición (R-07). | Equipo y PO |
+| D-17 | 25/11 | Sprint 6 por subgrupos, como en el S3: interfaz gráfica (Irene, Adrian, Javier, con Nestor) y patrones de diseño con el nuevo diagrama de clases (Yousef, Miguel, Gonzalo); el manual se hace al final con las capturas de la interfaz. El documento final consolidado (H-011) queda fuera del compromiso | La tercera entrega no pide un documento consolidado; alternativa: repartir por personas, con más dependencias. | Equipo y PO |
+| D-18 | 07/12 | La demo (H-019) se implementa con IA sobre el stack de D-01 (Spring Boot + React + PostgreSQL), con la base de datos creada a partir del diagrama Entidad-Relación y los mismos nombres del diagrama de clases; cuenta como el extra opcional de la tercera entrega | Alternativa: una maqueta sin lógica. Se elige una aplicación funcional para que la demo demuestre que el diseño es implementable. | SM y PO |
 
 # 13. Sprint Review y Retrospectiva
 
@@ -851,8 +886,19 @@ Puntuación = probabilidad (1–5) × impacto (1–5). Verde 1–7: vigilar en r
 | **Objetivo del sprint** | Presentación, guía para exponer y planteamiento de la demo; exposición del segundo parcial → Cumplido: Sí |
 | **Historias completadas** | H-018 (guía para exponer), H-012 (planteamiento de la demo), H-017 (exposición del 24/11), H-013 (informe Scrum) |
 | **Historias no completadas** | Ninguna. |
-| **Feedback recibido** | Pendiente del feedback del profesorado tras la exposición del 24/11. |
+| **Feedback recibido** | El profesor dio buen feedback en la propia exposición; la nota está pendiente. Internamente: el trabajo estaba bien, pero algunas partes no las explicamos tan bien como podíamos (cómo expusimos, no lo que hicimos). |
 | **Cambios al backlog** | H-011 (documento final), H-014 (cuestiones abiertas con el cliente) y H-019 (demo con IA) quedan para el S6. |
+
+### Sprint 6
+
+| **Sprint / fecha** | Sprint 6 · 15/12/2026 (se rellena tras la entrega) |
+|---|---|
+| **Asistentes** | Nestor (PO), Yousef (SM), Irene, Adrian, Javier, Miguel, Gonzalo |
+| **Objetivo del sprint** | Tercera entrega: interfaz, patrones de diseño, manual de usuario y demo con IA → *[Cumplido: ___]* |
+| **Historias completadas** | A 10/12: H-019 (demo con IA) y H-023 (análisis de la guía) · *[resto el 15/12]* |
+| **Historias no completadas** | *[Se rellena el 15/12]* |
+| **Feedback recibido** | *[Se rellena el 15/12]* |
+| **Cambios al backlog** | Nuevas H-020 (interfaz), H-021 (patrones), H-022 (manual) y H-023 (guía de la entrega); H-011 y H-014 pasan a Could y quedan fuera del compromiso (D-17). |
 
 ## 13.3 Retrospectiva (1,5 h)
 
@@ -867,7 +913,7 @@ Formato base: Qué fue bien · Qué no fue bien · Qué probaremos. Antes de la 
 | (S3) La versión intermedia del check-in: el trabajo avanzó de forma continua. | (S3) Los exámenes nos han retrasado un poco (+2 días). | Tener en cuenta el calendario de exámenes en cada Sprint Planning. |
 | (S3) La fusión de las versiones del diagrama de clases con revisión cruzada. | | |
 | (S4) Las correcciones del primer parcial se cerraron al principio del sprint. | (S4) Seguimos arrastrando 2 días de retraso. | Cerrar el S6 en su fecha, sin alargarlo. |
-| | (S5) Poco tiempo para ensayar la exposición. | Preparar la presentación durante el sprint, no al final. |
+| (S5) Buen feedback del profesor en la exposición. | (S5) Poco tiempo para ensayar la exposición: algunas partes no las explicamos todo lo bien que podíamos. | Preparar la presentación durante el sprint, no al final, y ensayar cada parte en voz alta con la guía de conceptos. |
 
 
 ## 13.4 Acciones de mejora
@@ -884,16 +930,17 @@ Una retrospectiva sin acciones no cambia nada. Cada acción tiene responsable y 
 | A-06 | S3 | Tener en cuenta el calendario de exámenes en cada Sprint Planning | Yousef | 06/11 | Hecho |
 | A-07 | S3 | Aplicar las correcciones del primer parcial (H-016) | Miguel y Javier | 21/11 | Hecho (11/11) |
 | A-08 | S4 | Cerrar el S6 en su fecha, sin alargarlo | Yousef | 15/12 | Pendiente |
-| A-09 | S5 | Preparar la presentación durante el sprint, no al final | Todos | 15/12 | Pendiente |
+| A-09 | S5 | Preparar la presentación durante el sprint, no al final | Todos | 15/12 | En curso (la demo ya está lista el 07/12) |
+| A-10 | S5 | Ensayar cada parte en voz alta con la guía de conceptos antes de exponer | Todos | 14/12 | Pendiente |
 
-**Voto de satisfacción del equipo (1–5):** S1: 2 · S2: 5 · S3: 4 · S4: 4 · S5: 5
+**Voto de satisfacción del equipo (1–5):** S1: 2 · S2: 5 · S3: 4 · S4: 4 · S5: 5 · S6: *[se vota el 15/12]*
 
 # 14. Partes interesadas y comunicación
 
 | **Persona / grupo** | **Rol / interés** | **Influencia** | **Interés** | **Cómo y cuándo comunicar** | **Contacto** |
 |---|---|---|---|---|---|
 | Alejandro Ruiz (Turbine) | Cliente: aporta los requisitos y resuelve dudas | Alta | Alto | Preguntas por escrito a través del profesorado (p. ej., las cuestiones abiertas P1–P12) | A través del profesorado |
-| Profesorado de la asignatura | Evalúa los entregables y las exposiciones | Alta | Alto | Sprint Review, entregas y exposiciones (primer parcial: 20/10; segundo: 24/11) | Correo institucional y campus virtual |
+| Profesorado de la asignatura | Evalúa los entregables y las exposiciones | Alta | Alto | Sprint Review, entregas y exposiciones (primer parcial: 20/10; segundo: 24/11; tercera entrega: 15/12) | Correo institucional y campus virtual |
 | Equipo Ramón Llull (7 miembros) | Elabora los artefactos y aplica Scrum | Alta | Alto | Check-in de mitad de sprint, WhatsApp y Discord | Grupo de WhatsApp |
 
 ## Plan de comunicación interna
