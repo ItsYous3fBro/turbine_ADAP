@@ -652,7 +652,7 @@ El equipo mide la capacidad en **puntos de historia**, no en horas: cada miembro
 | 2 | H-021 · Patrones de diseño: identificar y justificar al menos 4 patrones (creacionales, estructurales y de comportamiento) y nuevo diagrama de clases con los patrones incorporados. Versiones temporales (Patrones_Nombre_vN) y archivo final con el PO | Yousef, Miguel, Gonzalo | 8 |   | En curso |
 | 3 | H-022 · Manual de usuario: operaciones principales paso a paso con capturas de la interfaz | Nestor, Gonzalo | 3 |   | Pendiente (depende de H-020) |
 | 4 | H-019 · Demo con IA (extra opcional de la entrega): núcleo de facturación y cobros en Spring Boot + React + PostgreSQL, con el esquema del diagrama Entidad-Relación y los nombres del diagrama de clases (D-18) | Yousef (implementación con IA) | 3 |   | Parcialmente Completado (07/12) |
-| 5 | H-023 · Análisis de la guía de la tercera entrega y del material de clase (patrones de comportamiento, refactorización y code smells, verificación y validación) y reparto del trabajo | Yousef | 1 |   | Hecho (10/12) |
+| 5 | H-023 · Análisis de la guía de la tercera entrega y del material de clase (patrones de comportamiento, refactorización y code smells, verificación y validación) y reparto del trabajo | Yousef | 1 |   | Hecho (09/12) |
 | 6 | H-013 · Informe Scrum del Sprint 6 y retrospectiva final del proyecto | Yousef | 2 |   | En curso |
 | 7 | Check-in con versión intermedia (vie. 11/12), último repaso y evaluación interna con el método de las bolas (lun. 14/12) | Todos | — |   | Pendiente |
 
