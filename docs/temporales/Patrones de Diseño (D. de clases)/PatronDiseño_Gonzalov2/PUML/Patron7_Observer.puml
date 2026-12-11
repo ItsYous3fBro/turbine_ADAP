@@ -1,0 +1,121 @@
+@startuml Patron7_Observer
+title Patrón 7 · Observer (Comportamiento) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Emisores de Eventos del Dominio" {
+  class Factura <<ref>> #F1F5F9
+  class Cobro <<ref>> #F1F5F9
+  class SolicitudAprobacion <<ref>> #F1F5F9
+  class Envio <<ref>> #F1F5F9
+  class Incidencia <<ref>> #F1F5F9
+}
+
+package "Infraestructura de Eventos (Reglas R2, R3, R6 · DD4, DD6)" {
+  class PublicadorEventos <<Subject>> #FFF4E5 {
+    - observadores : Lista<ObservadorEventos>
+    + suscribir(o : ObservadorEventos) : vacio
+    + desuscribir(o : ObservadorEventos) : vacio
+    + publicar(evento : EventoNegocio) : vacio
+  }
+
+  interface ObservadorEventos <<Observer>> #FFF4E5 {
+    + interesadoEn(tipo : TipoEvento) : Booleano
+    + actualizar(evento : EventoNegocio) : vacio
+  }
+
+  class EventoNegocio <<Datos>> #FFF4E5 {
+    - tipo : TipoEvento
+    - entidad : Texto
+    - entidadId : Entero
+    - usuarioId : Entero
+    - fecha : FechaHora
+    - valorAnterior : Texto
+    - valorNuevo : Texto
+  }
+
+  enum TipoEvento #FFF4E5 {
+    FACTURA_EMITIDA
+    FACTURA_PAGADA
+    COBRO_REGISTRADO
+    APROBACION_RESUELTA
+    ENVIO_REBOTADO
+    BAJA_SOLICITADA
+    ROL_CAMBIADO
+  }
+
+  class RegistradorAuditoria <<ConcreteObserver>> #FFF4E5 {
+    + interesadoEn(tipo : TipoEvento) : Booleano
+    + actualizar(evento : EventoNegocio) : vacio
+  }
+
+  class NotificadorInterno <<ConcreteObserver>> #FFF4E5 {
+    + interesadoEn(tipo : TipoEvento) : Booleano
+    + actualizar(evento : EventoNegocio) : vacio
+  }
+
+  class GestorRecordatorios <<ConcreteObserver>> #FFF4E5 {
+    + interesadoEn(tipo : TipoEvento) : Booleano
+    + actualizar(evento : EventoNegocio) : vacio
+  }
+
+  class ControlBajaPendiente <<ConcreteObserver>> #FFF4E5 {
+    + interesadoEn(tipo : TipoEvento) : Booleano
+    + actualizar(evento : EventoNegocio) : vacio
+  }
+}
+
+package "Entidades Actualizadas" {
+  class RegistroAuditoria <<ref>> #F1F5F9
+  class Notificacion <<ref>> #F1F5F9
+  class PausaRecordatorios <<ref>> #F1F5F9
+  class Cliente <<ref>> #F1F5F9
+}
+
+Factura ..> PublicadorEventos : publica >
+Cobro ..> PublicadorEventos : publica >
+SolicitudAprobacion ..> PublicadorEventos : publica >
+Envio ..> PublicadorEventos : publica >
+Incidencia ..> PublicadorEventos : publica >
+
+PublicadorEventos o--> "0..*" ObservadorEventos : notifica a >
+PublicadorEventos ..> EventoNegocio : difunde >
+EventoNegocio --> TipoEvento
+
+ObservadorEventos <|.. RegistradorAuditoria
+ObservadorEventos <|.. NotificadorInterno
+ObservadorEventos <|.. GestorRecordatorios
+ObservadorEventos <|.. ControlBajaPendiente
+
+RegistradorAuditoria ..> RegistroAuditoria : registra R3 >
+NotificadorInterno ..> Notificacion : crea aviso R2 >
+GestorRecordatorios ..> PausaRecordatorios : cierra pausa >
+ControlBajaPendiente ..> Cliente : verifica deuda 0 (R6) >
+
+note right of PublicadorEventos
+  Desacopla el dominio de las reglas transversales
+  (DD4 y DD6): evita Shotgun Surgery en todos
+  los casos de uso.
+end note
+
+@enduml

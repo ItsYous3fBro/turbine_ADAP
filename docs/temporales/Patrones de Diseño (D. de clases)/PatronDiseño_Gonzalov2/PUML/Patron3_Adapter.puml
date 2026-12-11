@@ -1,0 +1,107 @@
+@startuml Patron3_Adapter
+title Patrón 3 · Adapter (Estructural) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Cobros y Movimientos Bancarios (CU-10, CU-28, CU-29)" {
+  interface IPagos <<Target>> #FFF4E5 {
+    + solicitarCobro(importe : Decimal, moneda : Texto) : Texto
+    + verificarAviso(payload : Texto, firma : Texto) : AvisoPago
+  }
+
+  class AdaptadorStripe <<Adapter>> #FFF4E5 {
+    + solicitarCobro(importe : Decimal, moneda : Texto) : Texto
+    + verificarAviso(payload : Texto, firma : Texto) : AvisoPago
+  }
+
+  class StripeWebhookAPI <<Adaptee>> #FEF2F2
+
+  interface IMovimientosBancarios <<Target>> #FFF4E5 {
+    + leerExtracto(csv : Archivo) : Lista<MovimientoBancario>
+  }
+
+  class AdaptadorExtractoRevolut <<Adapter>> #FFF4E5 {
+    + leerExtracto(csv : Archivo) : Lista<MovimientoBancario>
+  }
+
+  class FormatoCSVRevolut <<Adaptee>> #FEF2F2
+
+  class Cobro <<ref>> #F1F5F9
+
+  IPagos <|.. AdaptadorStripe
+  AdaptadorStripe --> StripeWebhookAPI : adapta >
+  IPagos ..> Cobro : genera >
+
+  IMovimientosBancarios <|.. AdaptadorExtractoRevolut
+  AdaptadorExtractoRevolut --> FormatoCSVRevolut : traduce >
+  IMovimientosBancarios ..> Cobro : concilia >
+}
+
+package "Envíos e Identidad Corporativa (CU-01, CU-20, CU-27)" {
+  interface IEnvio <<Target>> #FFF4E5 {
+    + enviar(envio : Envio) : Booleano
+  }
+
+  class AdaptadorCorreo <<Adapter>> #FFF4E5 {
+    + enviar(envio : Envio) : Booleano
+  }
+
+  class AdaptadorWhatsApp <<Adapter>> #FFF4E5 {
+    + enviar(envio : Envio) : Booleano
+  }
+
+  class ServidorCorreoSMTP <<Adaptee>> #FEF2F2
+  class ProveedorWhatsApp <<Adaptee>> #FEF2F2
+  class Envio <<ref>> #F1F5F9
+
+  interface IIdentidad <<Target>> #FFF4E5 {
+    + autenticar(token : Texto) : Usuario
+  }
+
+  class AdaptadorMicrosoft <<Adapter>> #FFF4E5 {
+    + autenticar(token : Texto) : Usuario
+  }
+
+  class MicrosoftEntraID <<Adaptee>> #FEF2F2
+  class Usuario <<ref>> #F1F5F9
+
+  IEnvio <|.. AdaptadorCorreo
+  IEnvio <|.. AdaptadorWhatsApp
+  AdaptadorCorreo --> ServidorCorreoSMTP : adapta >
+  AdaptadorWhatsApp --> ProveedorWhatsApp : adapta >
+  IEnvio ..> Envio : procesa >
+
+  IIdentidad <|.. AdaptadorMicrosoft
+  AdaptadorMicrosoft --> MicrosoftEntraID : adapta >
+  IIdentidad ..> Usuario : valida >
+}
+
+note bottom of IMovimientosBancarios
+  Segregación de interfaces (DD8):
+  IPagos gestiona la pasarela (Stripe), mientras
+  IMovimientosBancarios procesa extractos CSV
+  de Revolut sin forzar métodos vacíos.
+  Las cajas en rojo son APIs externas.
+end note
+
+@enduml

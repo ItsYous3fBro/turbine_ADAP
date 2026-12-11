@@ -1,0 +1,86 @@
+@startuml Patron10_TemplateMethod
+title Patrón 10 · Template Method (Comportamiento) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+abstract class ProcesoProgramado <<AbstractClass>> #FFF4E5 {
+  + ejecutar() : EjecucionProceso
+  # iniciarRegistro() : EjecucionProceso
+  # {abstract} seleccionarElementos() : Lista<Objeto>
+  # {abstract} procesarElemento(elemento : Objeto) : vacio
+  # alFallarElemento(elemento : Objeto, error : Texto) : vacio
+  # alFinalizar(ej : EjecucionProceso) : vacio
+}
+
+class FacturacionRecurrente <<ConcreteClass>> #FFF4E5 {
+  # seleccionarElementos() : Lista<Objeto>
+  # procesarElemento(elemento : Objeto) : vacio
+  # alFinalizar(ej : EjecucionProceso) : vacio
+}
+
+class RevisionAnualTarifas <<ConcreteClass>> #FFF4E5 {
+  # seleccionarElementos() : Lista<Objeto>
+  # procesarElemento(elemento : Objeto) : vacio
+}
+
+class EnvioRecordatorios <<ConcreteClass>> #FFF4E5 {
+  # seleccionarElementos() : Lista<Objeto>
+  # procesarElemento(elemento : Objeto) : vacio
+}
+
+class AplicacionVencimientos <<ConcreteClass>> #FFF4E5 {
+  # seleccionarElementos() : Lista<Objeto>
+  # procesarElemento(elemento : Objeto) : vacio
+}
+
+class EnvioInformesProgramados <<ConcreteClass>> #FFF4E5 {
+  # seleccionarElementos() : Lista<Objeto>
+  # procesarElemento(elemento : Objeto) : vacio
+}
+
+class EjecucionProceso <<ref>> #F1F5F9 {
+  - proceso : Texto
+  - inicio : FechaHora
+  - fin : FechaHora
+  - completa : Booleano
+  - resultado : Texto
+}
+
+ProcesoProgramado <|-- FacturacionRecurrente
+ProcesoProgramado <|-- RevisionAnualTarifas
+ProcesoProgramado <|-- EnvioRecordatorios
+ProcesoProgramado <|-- AplicacionVencimientos
+ProcesoProgramado <|-- EnvioInformesProgramados
+ProcesoProgramado ..> EjecucionProceso : crea y actualiza >
+
+note right of ProcesoProgramado
+  Método plantilla ejecutar() (E2, NFR11):
+  1. Abre registro en EjecucionProceso.
+  2. Obtiene elementos con seleccionarElementos().
+  3. Ejecuta procesarElemento() en una transacción
+     independiente por elemento (si uno falla,
+     alFallarElemento() anota el error y continúa).
+  4. Cierra ejecución en alFinalizar().
+end note
+
+@enduml

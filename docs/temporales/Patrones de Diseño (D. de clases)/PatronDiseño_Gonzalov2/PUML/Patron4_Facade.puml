@@ -1,0 +1,75 @@
+@startuml Patron4_Facade
+title Patrón 4 · Facade (Estructural) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Capa de Acceso (UI / Planificador)" {
+  class ControladorWeb <<Cliente>> #F1F5F9
+}
+
+package "Fachadas de Negocio (NFR7 · Transacciones ACID)" {
+  class FachadaFacturacion <<Facade>> #FFF4E5 {
+    + emitirFactura(f : Factura, u : Usuario) : DocumentoFactura
+    + rectificarFactura(f : Factura, motivo : Texto, u : Usuario) : FacturaRectificativa
+    + cerrarPeriodo(p : PeriodoFacturacion, u : Usuario) : vacio
+  }
+
+  class FachadaCobros <<Facade>> #FFF4E5 {
+    + registrarYConciliar(c : Cobro, f : Factura, importe : Decimal, u : Usuario) : Conciliacion
+    + revertirConciliacion(conc : Conciliacion, motivo : Texto, u : Usuario) : vacio
+  }
+}
+
+package "Subsistema de Dominio TurbineH" {
+  class Cliente <<ref>> #F1F5F9
+  class PeriodoFacturacion <<ref>> #F1F5F9
+  class SerieFacturacion <<ref>> #F1F5F9
+  class Factura <<ref>> #F1F5F9
+  class DocumentoFactura <<ref>> #F1F5F9
+  class Envio <<ref>> #F1F5F9
+  class Cobro <<ref>> #F1F5F9
+  class Conciliacion <<ref>> #F1F5F9
+}
+
+ControladorWeb --> FachadaFacturacion : usa >
+ControladorWeb --> FachadaCobros : usa >
+
+FachadaFacturacion ..> Cliente : 1. valida datos fiscales >
+FachadaFacturacion ..> PeriodoFacturacion : 2. comprueba abierto >
+FachadaFacturacion ..> SerieFacturacion : 3. obtiene siguiente número >
+FachadaFacturacion ..> Factura : 4. emite y congela datos >
+FachadaFacturacion ..> DocumentoFactura : 5. genera y firma PDF >
+FachadaFacturacion ..> Envio : 6. dispara envío >
+
+FachadaCobros ..> Cobro : aplica importe >
+FachadaCobros ..> Conciliacion : crea / revierte >
+FachadaCobros ..> Factura : actualiza pendiente >
+
+note right of FachadaFacturacion
+  Oculta los 6 pasos coordinados de CU-17
+  bajo una sola operación transaccional (NFR7),
+  garantizando numeración sin huecos (FR14)
+  y firma del PDF (FR17).
+end note
+
+@enduml

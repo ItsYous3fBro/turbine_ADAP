@@ -1,0 +1,94 @@
+@startuml Patron9_Strategy
+title Patrón 9 · Strategy (Comportamiento) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Cálculo de Cuota de Suscripción (CU-09, CU-10, CU-16 · FR10, NFR9)" {
+  class Suscripcion <<Context>> {
+    - fechaInicio : Fecha
+    - fechaFin : Fecha
+    - estado : EstadoSuscripcion
+    + importeDelPeriodo(desde : Fecha, hasta : Fecha) : Decimal
+  }
+
+  interface EstrategiaCuota <<Strategy>> #FFF4E5 {
+    + calcular(s : Suscripcion, desde : Fecha, hasta : Fecha) : Decimal
+  }
+
+  class CuotaMensualCompleta <<ConcreteStrategy>> #FFF4E5 {
+    + calcular(s : Suscripcion, desde : Fecha, hasta : Fecha) : Decimal
+  }
+
+  class CuotaProrrateada <<ConcreteStrategy>> #FFF4E5 {
+    + calcular(s : Suscripcion, desde : Fecha, hasta : Fecha) : Decimal
+  }
+
+  class CuotaConExcepcion <<ConcreteStrategy>> #FFF4E5 {
+    - estrategiaBase : EstrategiaCuota
+    + calcular(s : Suscripcion, desde : Fecha, hasta : Fecha) : Decimal
+  }
+
+  Suscripcion o--> "1" EstrategiaCuota : delega cálculo >
+  EstrategiaCuota <|.. CuotaMensualCompleta
+  EstrategiaCuota <|.. CuotaProrrateada
+  EstrategiaCuota <|.. CuotaConExcepcion
+  CuotaConExcepcion o--> "1" EstrategiaCuota : envuelve base >
+}
+
+package "Formatos de Exportación de Informes (CU-39, CU-40 · FR25)" {
+  class Exportacion <<Context>> {
+    - tipoInforme : Texto
+    - formato : Texto
+    - filtros : Texto
+    + generar(datos : Lista<FilaInforme>) : Archivo
+  }
+
+  interface FormatoExportacion <<Strategy>> #FFF4E5 {
+    + exportar(datos : Lista<FilaInforme>) : Archivo
+  }
+
+  class ExportacionCSV <<ConcreteStrategy>> #FFF4E5 {
+    + exportar(datos : Lista<FilaInforme>) : Archivo
+  }
+
+  class ExportacionPDF <<ConcreteStrategy>> #FFF4E5 {
+    + exportar(datos : Lista<FilaInforme>) : Archivo
+  }
+
+  class ExportacionPaqueteZIP <<ConcreteStrategy>> #FFF4E5 {
+    + exportar(datos : Lista<FilaInforme>) : Archivo
+  }
+
+  Exportacion o--> "1" FormatoExportacion : delega formato >
+  FormatoExportacion <|.. ExportacionCSV
+  FormatoExportacion <|.. ExportacionPDF
+  FormatoExportacion <|.. ExportacionPaqueteZIP
+}
+
+note bottom of CuotaConExcepcion
+  CuotaProrrateada se usa solo en altas a mitad
+  de mes (CU-10). CuotaConExcepcion envuelve la
+  estrategia base y redondea una sola vez (NFR9).
+end note
+
+@enduml

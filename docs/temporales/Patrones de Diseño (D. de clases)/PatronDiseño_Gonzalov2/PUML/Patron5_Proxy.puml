@@ -1,0 +1,80 @@
+@startuml Patron5_Proxy
+title Patrón 5 · Proxy (Estructural) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Control de Acceso a Documentos PDF (FR17, NFR4)" {
+  interface IAccesoDocumento <<Subject>> #FFF4E5 {
+    + descargar(sesion : Sesion) : Archivo
+    + descargarConEnlace(token : Texto) : Archivo
+  }
+
+  class ProxyDocumentoFactura <<Proxy>> #FFF4E5 {
+    - documentoReal : DocumentoFactura
+    + descargar(sesion : Sesion) : Archivo
+    + descargarConEnlace(token : Texto) : Archivo
+    - validarSesionActiva(sesion : Sesion) : Booleano
+    - validarCaducidadEnlace(token : Texto) : Booleano
+  }
+
+  class DocumentoFactura <<RealSubject>> {
+    - rutaLocal : Texto
+    - rutaNube : Texto
+    - huella : Texto
+    - firmado : Booleano
+    - creadoEn : FechaHora
+    + descargar() : Archivo
+    + generarEnlaceTemporal() : Texto
+  }
+
+  IAccesoDocumento <|.. ProxyDocumentoFactura
+  IAccesoDocumento <|.. DocumentoFactura
+  ProxyDocumentoFactura --> "1" DocumentoFactura : delega si autoriza >
+}
+
+package "Control de Autorización RBAC y API (FR2, NFR5)" {
+  class ProxyAutorizacionRBAC <<Proxy>> #FFF4E5 {
+    + verificarPermiso(u : Usuario, c : Cliente, accion : Texto) : Booleano
+    + verificarCredencialAPI(clave : Texto) : Booleano
+  }
+
+  class Usuario <<ref>> #F1F5F9
+  class Sesion <<ref>> #F1F5F9
+  class CredencialAPI <<ref>> #F1F5F9
+  class Delegacion <<ref>> #F1F5F9
+  class Cliente <<ref>> #F1F5F9
+
+  ProxyAutorizacionRBAC ..> Usuario : comprueba Rol >
+  ProxyAutorizacionRBAC ..> Sesion : comprueba vigencia 30 min >
+  ProxyAutorizacionRBAC ..> CredencialAPI : autentica clave API >
+  ProxyAutorizacionRBAC ..> Delegacion : comprueba cartera delegada >
+  ProxyAutorizacionRBAC ..> Cliente : valida acceso >
+}
+
+note bottom of ProxyDocumentoFactura
+  Intercepta toda descarga para verificar
+  sesión activa (NFR5) o que el enlace temporal
+  no supere los 15 minutos de caducidad (NFR4).
+end note
+
+@enduml

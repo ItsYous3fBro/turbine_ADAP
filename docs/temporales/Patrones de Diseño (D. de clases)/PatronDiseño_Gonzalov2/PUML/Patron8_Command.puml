@@ -1,0 +1,112 @@
+@startuml Patron8_Command
+title Patrón 8 · Command (Comportamiento) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Invocadores (CU-18, CU-19, CU-35)" {
+  class SolicitudAprobacion <<Invoker>> {
+    - motivo : Texto
+    - estado : EstadoAprobacion
+    - fechaSolicitud : FechaHora
+    - fechaResolucion : FechaHora
+    + aprobar(aprobador : Usuario) : vacio
+    + rechazar(aprobador : Usuario, motivo : Texto) : vacio
+  }
+
+  class AccionMasiva <<Invoker>> #FFF4E5 {
+    - comandos : Lista<ComandoOperacion>
+    + anadirComando(c : ComandoOperacion) : vacio
+    + ejecutarLote() : ResumenEjecucion
+  }
+}
+
+package "Comandos de Operación (FR16, P8)" {
+  interface ComandoOperacion <<Command>> #FFF4E5 {
+    + ejecutar() : vacio
+    + descripcion() : Texto
+    + importe() : Decimal
+  }
+
+  class ComandoEmitirFactura <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+
+  class ComandoEmitirRectificativa <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+
+  class ComandoAplicarExcepcion <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+
+  class ComandoCambiarNivel <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+
+  class ComandoReenviarFactura <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+
+  class ComandoExportarFactura <<ConcreteCommand>> #FFF4E5 {
+    + ejecutar() : vacio
+  }
+}
+
+package "Receptores del Dominio (Implementan Aprobable)" {
+  interface Aprobable <<ref>> #F1F5F9
+  class Factura <<Receiver>>
+  class FacturaRectificativa <<Receiver>>
+  class ExcepcionComercial <<Receiver>>
+  class PropuestaCambioNivel <<Receiver>>
+}
+
+SolicitudAprobacion o--> "1" ComandoOperacion : retiene >
+SolicitudAprobacion --> "1" Aprobable : sobre >
+AccionMasiva o--> "1..*" ComandoOperacion : ejecuta >
+
+ComandoOperacion <|.. ComandoEmitirFactura
+ComandoOperacion <|.. ComandoEmitirRectificativa
+ComandoOperacion <|.. ComandoAplicarExcepcion
+ComandoOperacion <|.. ComandoCambiarNivel
+ComandoOperacion <|.. ComandoReenviarFactura
+ComandoOperacion <|.. ComandoExportarFactura
+
+ComandoEmitirFactura --> Factura : emite >
+ComandoReenviarFactura --> Factura : reenvía >
+ComandoExportarFactura --> Factura : exporta >
+ComandoEmitirRectificativa --> FacturaRectificativa : emite >
+ComandoAplicarExcepcion --> ExcepcionComercial : aplica >
+ComandoCambiarNivel --> PropuestaCambioNivel : aplica >
+
+Factura ..|> Aprobable
+ExcepcionComercial ..|> Aprobable
+PropuestaCambioNivel ..|> Aprobable
+
+note top of SolicitudAprobacion
+  Principio de los cuatro ojos (FR16):
+  aprobar() comprueba que aprobador != solicitante
+  antes de invocar comando.ejecutar().
+  El comando no crea tablas nuevas en el ER.
+end note
+
+@enduml

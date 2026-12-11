@@ -1,0 +1,121 @@
+@startuml Patron6_State
+title Patrón 6 · State (Comportamiento) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Ciclo de Vida de Factura (Regla R4 · FR15)" {
+  class Factura <<Context>> {
+    - numero : Texto
+    - estado : EstadoFactura
+    - estadoActual : EstadoDeFactura
+    - total : Decimal
+    + cambiarEstado(nuevo : EstadoDeFactura) : vacio
+    + modificar() : vacio
+    + retener() : vacio
+    + aprobar() : vacio
+    + rechazar() : vacio
+    + emitir(numero : Texto) : vacio
+    + registrarPago(importe : Decimal) : vacio
+    + revertirPago() : vacio
+    + rectificar() : vacio
+    + anular() : vacio
+  }
+
+  abstract class EstadoDeFactura <<State>> #FFF4E5 {
+    + modificar(f : Factura) : vacio
+    + retener(f : Factura) : vacio
+    + aprobar(f : Factura) : vacio
+    + rechazar(f : Factura) : vacio
+    + emitir(f : Factura, numero : Texto) : vacio
+    + marcarEnviada(f : Factura) : vacio
+    + marcarNoNotificada(f : Factura) : vacio
+    + marcarVencida(f : Factura) : vacio
+    + registrarPago(f : Factura, imp : Decimal) : vacio
+    + revertirPago(f : Factura) : vacio
+    + rectificar(f : Factura) : vacio
+    + anular(f : Factura) : vacio
+    + admiteRecordatorios() : Booleano
+  }
+
+  class EstadoBorrador <<ConcreteState>> #FFF4E5
+  class EstadoPendienteAprobacion <<ConcreteState>> #FFF4E5
+  class EstadoAprobada <<ConcreteState>> #FFF4E5
+  class EstadoEmitida <<ConcreteState>> #FFF4E5
+  class EstadoEnviada <<ConcreteState>> #FFF4E5
+  class EstadoNoNotificada <<ConcreteState>> #FFF4E5
+  class EstadoVencida <<ConcreteState>> #FFF4E5
+  class EstadoPagada <<ConcreteState>> #FFF4E5
+  class EstadoRectificada <<ConcreteState>> #FFF4E5
+  class EstadoAnulada <<ConcreteState>> #FFF4E5
+
+  Factura o--> "1" EstadoDeFactura : delega en >
+  EstadoDeFactura <|-- EstadoBorrador
+  EstadoDeFactura <|-- EstadoPendienteAprobacion
+  EstadoDeFactura <|-- EstadoAprobada
+  EstadoDeFactura <|-- EstadoEmitida
+  EstadoDeFactura <|-- EstadoEnviada
+  EstadoDeFactura <|-- EstadoNoNotificada
+  EstadoDeFactura <|-- EstadoVencida
+  EstadoDeFactura <|-- EstadoPagada
+  EstadoDeFactura <|-- EstadoRectificada
+  EstadoDeFactura <|-- EstadoAnulada
+}
+
+package "Ciclo de Vida de Suscripción (CU-09, CU-36)" {
+  class Suscripcion <<Context>> {
+    - estado : EstadoSuscripcion
+    - estadoActual : IEstadoSuscripcion
+    + cambiarEstado(nuevo : IEstadoSuscripcion) : vacio
+    + activar() : vacio
+    + pausar(hasta : Fecha, motivo : Texto) : vacio
+    + reactivar() : vacio
+    + cancelar() : vacio
+  }
+
+  interface IEstadoSuscripcion <<State>> #FFF4E5 {
+    + activar(s : Suscripcion) : vacio
+    + pausar(s : Suscripcion, hasta : Fecha, motivo : Texto) : vacio
+    + reactivar(s : Suscripcion) : vacio
+    + cancelar(s : Suscripcion) : vacio
+  }
+
+  class EstadoProgramada <<ConcreteState>> #FFF4E5
+  class EstadoActiva <<ConcreteState>> #FFF4E5
+  class EstadoPausada <<ConcreteState>> #FFF4E5
+  class EstadoCancelada <<ConcreteState>> #FFF4E5
+
+  Suscripcion o--> "1" IEstadoSuscripcion : delega en >
+  IEstadoSuscripcion <|.. EstadoProgramada
+  IEstadoSuscripcion <|.. EstadoActiva
+  IEstadoSuscripcion <|.. EstadoPausada
+  IEstadoSuscripcion <|.. EstadoCancelada
+}
+
+note top of EstadoDeFactura
+  Por defecto rechaza toda operación no válida.
+  Garantiza FR15 por diseño: tras EstadoEmitida
+  ningún estado redefine modificar().
+  El enumerado EstadoFactura se mantiene en BD.
+end note
+
+@enduml

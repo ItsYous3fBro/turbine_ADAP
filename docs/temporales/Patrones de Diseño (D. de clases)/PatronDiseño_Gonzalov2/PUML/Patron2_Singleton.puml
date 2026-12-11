@@ -1,0 +1,65 @@
+@startuml Patron2_Singleton
+title Patrón 2 · Singleton (Creacional) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+class ProveedorConfiguracion <<Singleton>> #FFF4E5 {
+  - {static} instancia : ProveedorConfiguracion
+  - configuracionVigente : Configuracion
+  - ProveedorConfiguracion()
+  + {static} getInstancia() : ProveedorConfiguracion
+  + vigente() : Configuracion
+  + recargar() : vacio
+}
+
+class Configuracion <<Dominio>> {
+  - vigenteDesde : FechaHora
+  - plazoPagoDias : Entero
+  - cadenciaRecordatorios : Texto
+  - umbralDescuento : Decimal
+  - umbralImporteAtipico : Decimal
+  - umbralRectificacion : Decimal
+  - minutosBloqueoAcceso : Entero
+  - impuestosPermitidos : Texto
+  + validar() : Booleano
+}
+
+class Factura <<ref>> #F1F5F9
+class SolicitudAprobacion <<ref>> #F1F5F9
+class ProcesoProgramado <<ref>> #F1F5F9
+
+ProveedorConfiguracion --> "1" Configuracion : mantiene vigente >
+Factura ..> ProveedorConfiguracion : consulta umbrales >
+SolicitudAprobacion ..> ProveedorConfiguracion : consulta límites >
+ProcesoProgramado ..> ProveedorConfiguracion : consulta plazos >
+
+note right of ProveedorConfiguracion
+  La entidad Configuracion NO es Singleton:
+  se versiona en BD con vigenteDesde (FR27)
+  para conservar el histórico intacto.
+  ProveedorConfiguracion ofrece un punto único
+  de acceso y llama a recargar() en CU-42.
+  (En Spring equivale a un bean con ámbito singleton).
+end note
+
+@enduml

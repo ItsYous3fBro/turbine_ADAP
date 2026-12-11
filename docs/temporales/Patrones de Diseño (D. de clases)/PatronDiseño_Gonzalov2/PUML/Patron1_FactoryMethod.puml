@@ -1,0 +1,124 @@
+@startuml Patron1_FactoryMethod
+title Patrón 1 · Factory Method (Creacional) · Gestor de Facturas TurbineH
+
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 30
+skinparam ranksep 35
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  ArrowColor #475569
+}
+skinparam interface {
+  BackgroundColor #EEF9F1
+  BorderColor #2E8B57
+}
+skinparam note {
+  BackgroundColor #FFFBEB
+  BorderColor #D97706
+}
+hide empty members
+
+
+package "Creación de Facturas (CU-10, CU-15, CU-16, CU-22)" {
+  abstract class CreadorFactura <<Creator>> #FFF4E5 {
+    + preparar(datos : DatosFactura) : Factura
+    # {abstract} crearFactura() : Factura
+    # {abstract} crearLineas(f : Factura, datos : DatosFactura) : vacio
+  }
+
+  class CreadorFacturaPuntual <<ConcreteCreator>> #FFF4E5 {
+    # crearFactura() : Factura
+    # crearLineas(f : Factura, datos : DatosFactura) : vacio
+  }
+
+  class CreadorFacturaRecurrente <<ConcreteCreator>> #FFF4E5 {
+    # crearFactura() : Factura
+    # crearLineas(f : Factura, datos : DatosFactura) : vacio
+  }
+
+  class CreadorFacturaProrrateo <<ConcreteCreator>> #FFF4E5 {
+    # crearFactura() : Factura
+    # crearLineas(f : Factura, datos : DatosFactura) : vacio
+  }
+
+  class CreadorRectificativa <<ConcreteCreator>> #FFF4E5 {
+    # crearFactura() : Factura
+    # crearLineas(f : Factura, datos : DatosFactura) : vacio
+  }
+
+  class Factura <<Product>> {
+    - numero : Texto
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - total : Decimal
+    + calcularTotales() : Decimal
+  }
+
+  class FacturaRectificativa <<ConcreteProduct>> {
+    - motivo : Texto
+    - anulaTotalmente : Booleano
+  }
+
+  CreadorFactura <|-- CreadorFacturaPuntual
+  CreadorFactura <|-- CreadorFacturaRecurrente
+  CreadorFactura <|-- CreadorFacturaProrrateo
+  CreadorFactura <|-- CreadorRectificativa
+
+  Factura <|-- FacturaRectificativa
+  CreadorFactura ..> Factura : crea >
+  CreadorRectificativa ..> FacturaRectificativa : instancia >
+}
+
+package "Creación de Tokens Temporales (CU-02, CU-03, NFR4)" {
+  abstract class FabricaTokenTemporal <<Creator>> #FFF4E5 {
+    + generarToken(u : Usuario) : TokenTemporal
+    # {abstract} crearToken() : TokenTemporal
+    - calcularHash(valor : Texto) : Texto
+  }
+
+  class FabricaInvitacion <<ConcreteCreator>> #FFF4E5 {
+    # crearToken() : TokenTemporal
+  }
+
+  class FabricaEnlaceRecuperacion <<ConcreteCreator>> #FFF4E5 {
+    # crearToken() : TokenTemporal
+  }
+
+  abstract class TokenTemporal <<Product>> {
+    - tokenHash : Texto
+    - fechaCaducidad : FechaHora
+    - usado : Booleano
+    + estaVigente() : Booleano
+    + invalidar() : vacio
+  }
+
+  class Invitacion <<ConcreteProduct>>
+  class EnlaceRecuperacion <<ConcreteProduct>>
+
+  FabricaTokenTemporal <|-- FabricaInvitacion
+  FabricaTokenTemporal <|-- FabricaEnlaceRecuperacion
+  TokenTemporal <|-- Invitacion
+  TokenTemporal <|-- EnlaceRecuperacion
+
+  FabricaTokenTemporal ..> TokenTemporal : crea >
+  FabricaInvitacion ..> Invitacion : instancia >
+  FabricaEnlaceRecuperacion ..> EnlaceRecuperacion : instancia >
+}
+
+note bottom of CreadorFactura
+  preparar() centraliza los pasos comunes:
+  copiar datos fiscales, añadir líneas,
+  calcular totales y dejarla en BORRADOR.
+end note
+
+note bottom of FabricaTokenTemporal
+  Garantiza las invariantes de seguridad (NFR4):
+  siempre almacena tokenHash (nunca en claro)
+  y aplica caducidad (15 min en recuperación).
+end note
+
+@enduml
