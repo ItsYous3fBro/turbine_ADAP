@@ -1,0 +1,3 @@
+package com.turbine.gestor.dominio;
+
+public enum EstadoFactura { BORRADOR, PENDIENTE_APROBACION, APROBADA, EMITIDA, ENVIADA, NO_NOTIFICADA, VENCIDA, PAGADA, RECTIFICADA, ANULADA }

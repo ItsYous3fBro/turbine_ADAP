@@ -1,0 +1,37 @@
+# Arranque de la demo con un solo comando:  docker compose up --build
+# Después, abrir http://localhost:8080
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: turbine
+      POSTGRES_USER: turbine
+      POSTGRES_PASSWORD: turbine
+    ports:
+      - "5432:5432"
+    volumes:
+      - datos-turbine:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U turbine -d turbine"]
+      interval: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/turbine
+      DB_USER: turbine
+      DB_PASSWORD: turbine
+      DOCS_DIR: /app/documentos
+      TZ: Europe/Madrid
+    ports:
+      - "8080:8080"
+    volumes:
+      - documentos-turbine:/app/documentos
+
+volumes:
+  datos-turbine:
+  documentos-turbine:
