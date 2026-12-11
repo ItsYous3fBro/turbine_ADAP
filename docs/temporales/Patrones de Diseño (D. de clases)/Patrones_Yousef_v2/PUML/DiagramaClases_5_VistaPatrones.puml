@@ -1,0 +1,90 @@
+@startuml DiagramaClases_5_VistaPatrones
+title Diagrama de clases · 5 · Vista de los patrones de diseño (mapa: dónde se engancha cada patrón)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 35
+skinparam ranksep 60
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<patron>> #FFF1E8
+  BorderColor<<patron>> #D9772E
+}
+hide members
+hide <<patron>> stereotype
+left to right direction
+
+package "Modelo de la entrega 2 (clases afectadas)" {
+  class Factura
+  class FacturaRectificativa
+  class SolicitudAprobacion
+  interface Aprobable
+  class Suscripcion
+  class Exportacion
+  class Cobro
+  class Envio
+  class Usuario
+  class Notificacion
+  class RegistroAuditoria
+  class EjecucionProceso
+  class Configuracion
+}
+package "Comportamiento" #FFFAF5 {
+  abstract class EstadoDeFactura <<patron>>
+  note right of EstadoDeFactura : <b>State</b> · 10 estados concretos (R4)
+  class PublicadorEventos <<patron>>
+  interface ObservadorEventos <<patron>>
+  note right of ObservadorEventos : <b>Observer</b> · notificaciones, auditoría,\nrecordatorios y bajas pendientes
+  interface ComandoOperacion <<patron>>
+  class AccionMasiva <<patron>>
+  note right of ComandoOperacion : <b>Command</b> · emitir, rectificar, aplicar\nexcepción, cambiar nivel, reenviar, exportar
+  interface EstrategiaCuota <<patron>>
+  interface FormatoExportacion <<patron>>
+  note right of EstrategiaCuota : <b>Strategy</b> · cuota completa, prorrateada,\ncon excepción · CSV y PDF
+  abstract class ProcesoProgramado <<patron>>
+  note right of ProcesoProgramado : <b>Template Method</b> · recurrentes, recordatorios,\nvencimientos, informes programados
+}
+package "Estructurales" #FFFAF5 {
+  interface IPagos <<patron>>
+  interface IEnvio <<patron>>
+  interface IMovimientosBancarios <<patron>>
+  interface IIdentidad <<patron>>
+  note right of IIdentidad : <b>Adapter</b> · Stripe, extracto Revolut,\ncorreo SMTP, Microsoft
+}
+package "Creacionales" #FFFAF5 {
+  abstract class CreadorFactura <<patron>>
+  note right of CreadorFactura : <b>Factory Method</b> · puntual, recurrente,\nprorrateo, rectificativa
+  class ProveedorConfiguracion <<patron>>
+  note right of ProveedorConfiguracion : <b>Singleton</b>
+}
+Factura o--> EstadoDeFactura
+Factura ..> PublicadorEventos
+Cobro ..> PublicadorEventos
+PublicadorEventos o--> ObservadorEventos
+ObservadorEventos ..> Notificacion
+ObservadorEventos ..> RegistroAuditoria
+SolicitudAprobacion --> ComandoOperacion
+SolicitudAprobacion --> Aprobable
+AccionMasiva o--> ComandoOperacion
+ComandoOperacion --> Aprobable
+Factura ..|> Aprobable
+Suscripcion ..> EstrategiaCuota
+Exportacion --> FormatoExportacion
+ProcesoProgramado ..> EjecucionProceso
+Cobro ..> IPagos
+Cobro ..> IMovimientosBancarios
+Envio ..> IEnvio
+Usuario ..> IIdentidad
+CreadorFactura ..> Factura
+CreadorFactura ..> FacturaRectificativa
+FacturaRectificativa --|> Factura
+CreadorFactura ..> EstrategiaCuota
+ProveedorConfiguracion --> Configuracion
+legend right
+  <b>Leyenda</b>
+  Naranja = clases nuevas de los patrones (solo el rol principal;
+  el detalle de cada patrón está en los diagramas Patron_1 a Patron_8)
+  Azul = clases del diagrama de la entrega 2 a las que se engancha
+endlegend
+@enduml

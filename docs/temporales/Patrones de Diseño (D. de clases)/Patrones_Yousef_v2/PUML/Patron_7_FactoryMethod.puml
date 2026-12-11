@@ -1,0 +1,77 @@
+@startuml Patron_7_FactoryMethod
+title Patrón Factory Method · creación de facturas (CU-10, CU-15, CU-16, CU-22)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+abstract class CreadorFactura <<Creator>> #FFF1E8 {
+  + preparar(datos : DatosFactura) : Factura
+  # {abstract} crearFactura(datos : DatosFactura) : Factura
+  # {abstract} crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaPuntual <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaRecurrente <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaProrrateo <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorRectificativa <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class Factura <<Product>>
+class FacturaRectificativa <<ConcreteProduct>>
+hide Factura members
+hide FacturaRectificativa members
+interface EstrategiaCuota <<ref>>
+CreadorFactura <|-- CreadorFacturaPuntual
+CreadorFactura <|-- CreadorFacturaRecurrente
+CreadorFactura <|-- CreadorFacturaProrrateo
+CreadorFactura <|-- CreadorRectificativa
+CreadorFactura ..> Factura : crea >
+CreadorRectificativa ..> FacturaRectificativa : crea >
+FacturaRectificativa --|> Factura
+CreadorFacturaRecurrente ..> EstrategiaCuota : importe >
+CreadorFacturaProrrateo ..> EstrategiaCuota : importe >
+note right of CreadorFactura
+  <b>preparar()</b> hace siempre lo mismo: pide la factura al
+  método fábrica crearFactura(), copia los datos fiscales del
+  cliente, añade las líneas, calcula totales y la deja en
+  BORRADOR. Cada creador decide el tipo (PUNTUAL, RECURRENTE,
+  PRORRATEO) y la clase (Factura o FacturaRectificativa).
+end note
+note bottom of CreadorRectificativa
+  CU-22: anulación total = líneas de la
+  original en negativo; parcial = diferencia.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

@@ -1,0 +1,58 @@
+@startuml Patron_1b_MaquinaEstados
+title Patrón State · máquina de estados de la factura (cada estado es una clase EstadoXxx; R4)
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #FFF1E8
+  BorderColor #D9772E
+  ArrowColor #3B6FD8
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+[*] --> Borrador : crear (CU-15, CU-16, CU-10, CU-22)
+Borrador --> Borrador : modificar
+Borrador --> [*] : borrar (solo borradores, FR14)
+Borrador --> PendienteAprobacion : retener (CU-18)
+Borrador --> Emitida : emitir (CU-17)
+PendienteAprobacion --> Aprobada : aprobar (CU-19)
+PendienteAprobacion --> Borrador : rechazar (CU-19 3a)
+Aprobada --> Emitida : emitir (CU-17)
+Emitida --> Enviada : marcarEnviada (CU-20)
+Emitida --> NoNotificada : marcarNoNotificada (CU-26)
+NoNotificada --> Enviada : reenviar con éxito (CU-21)
+Enviada --> Vencida : marcarVencida (CU-27)
+NoNotificada --> Vencida : marcarVencida
+Enviada --> Pagada : registrarPago que cubre el total (CU-30)
+NoNotificada --> Pagada : registrarPago
+Vencida --> Pagada : registrarPago
+Pagada --> Vencida : revertirPago, si ya venció (CU-29 1b)
+Pagada --> Enviada : revertirPago, si no ha vencido
+Enviada --> Rectificada : rectificar (CU-22)
+Vencida --> Rectificada : rectificar
+Pagada --> Rectificada : rectificar
+Enviada --> Anulada : anular (CU-22, anulación total)
+Vencida --> Anulada : anular
+Pagada --> Anulada : anular
+Rectificada --> Pagada : registrarPago del importe corregido
+Anulada --> [*]
+state Borrador : EstadoBorrador
+state PendienteAprobacion : EstadoPendienteAprobacion
+state Aprobada : EstadoAprobada
+state Emitida : EstadoEmitida
+state Enviada : EstadoEnviada
+state NoNotificada : EstadoNoNotificada
+state Vencida : EstadoVencida\n+ admite recordatorios (CU-27)
+state Pagada : EstadoPagada
+state Rectificada : EstadoRectificada
+state Anulada : EstadoAnulada
+note right of Vencida
+  «incobrable» (CU-23) no es un estado:
+  es una marca sobre una factura vencida.
+end note
+note left of Emitida
+  Desde Emitida, ninguna clase de estado
+  redefine modificar(): una factura emitida
+  no se modifica ni se borra (FR15).
+end note
+@enduml

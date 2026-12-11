@@ -1,0 +1,131 @@
+@startuml Patron_1_State
+title Patrón State · estados de la factura (R4, FR14, FR15)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+class Factura <<Context>> {
+  - estado : EstadoFactura
+  - estadoActual : EstadoDeFactura
+  + retener() : void
+  + aprobar() : void
+  + rechazar() : void
+  + emitir(numero : String) : void
+  + marcarEnviada() : void
+  + marcarNoNotificada() : void
+  + marcarVencida() : void
+  + registrarPago(importe : Decimal) : void
+  + revertirPago() : void
+  + rectificar() : void
+  + anular() : void
+  + modificar(lineas : List<LineaFactura>) : void
+  ~ cambiarEstado(nuevo : EstadoDeFactura) : void
+}
+abstract class EstadoDeFactura <<State>> #FFF1E8 {
+  + {abstract} nombre() : EstadoFactura
+  + modificar(f : Factura) : void
+  + retener(f : Factura) : void
+  + aprobar(f : Factura) : void
+  + rechazar(f : Factura) : void
+  + emitir(f : Factura) : void
+  + marcarEnviada(f : Factura) : void
+  + marcarNoNotificada(f : Factura) : void
+  + marcarVencida(f : Factura) : void
+  + registrarPago(f : Factura, importe : Decimal) : void
+  + revertirPago(f : Factura) : void
+  + rectificar(f : Factura) : void
+  + anular(f : Factura) : void
+  + admiteRecordatorios() : Boolean
+}
+class EstadoBorrador <<ConcreteState>> #FFF1E8 {
+  + modificar(f : Factura) : void
+  + retener(f : Factura) : void
+  + emitir(f : Factura) : void
+}
+class EstadoPendienteAprobacion <<ConcreteState>> #FFF1E8 {
+  + aprobar(f : Factura) : void
+  + rechazar(f : Factura) : void
+}
+class EstadoAprobada <<ConcreteState>> #FFF1E8 {
+  + emitir(f : Factura) : void
+}
+class EstadoEmitida <<ConcreteState>> #FFF1E8 {
+  + marcarEnviada(f : Factura) : void
+  + marcarNoNotificada(f : Factura) : void
+}
+class EstadoEnviada <<ConcreteState>> #FFF1E8 {
+  + marcarVencida(f : Factura) : void
+  + registrarPago(f : Factura, importe : Decimal) : void
+  + rectificar(f : Factura) : void
+  + anular(f : Factura) : void
+}
+class EstadoNoNotificada <<ConcreteState>> #FFF1E8 {
+  + marcarEnviada(f : Factura) : void
+  + marcarVencida(f : Factura) : void
+  + registrarPago(f : Factura, importe : Decimal) : void
+}
+class EstadoVencida <<ConcreteState>> #FFF1E8 {
+  + registrarPago(f : Factura, importe : Decimal) : void
+  + rectificar(f : Factura) : void
+  + anular(f : Factura) : void
+  + admiteRecordatorios() : Boolean
+}
+class EstadoPagada <<ConcreteState>> #FFF1E8 {
+  + revertirPago(f : Factura) : void
+  + rectificar(f : Factura) : void
+  + anular(f : Factura) : void
+}
+class EstadoRectificada <<ConcreteState>> #FFF1E8 {
+  + registrarPago(f : Factura, importe : Decimal) : void
+}
+class EstadoAnulada <<ConcreteState>> #FFF1E8
+enum EstadoFactura <<ref>>
+Factura "1" o--> "1" EstadoDeFactura : estadoActual >
+EstadoDeFactura <|-- EstadoBorrador
+EstadoDeFactura <|-- EstadoPendienteAprobacion
+EstadoDeFactura <|-- EstadoAprobada
+EstadoDeFactura <|-- EstadoEmitida
+EstadoDeFactura <|---- EstadoEnviada
+EstadoDeFactura <|---- EstadoNoNotificada
+EstadoDeFactura <|---- EstadoVencida
+EstadoDeFactura <|---- EstadoPagada
+EstadoDeFactura <|---- EstadoRectificada
+EstadoDeFactura <|---- EstadoAnulada
+EstadoDeFactura ..> EstadoFactura : nombre() >
+note right of EstadoDeFactura
+  Por defecto cada operación lanza
+  «operación no permitida en el estado X»;
+  cada estado concreto redefine solo
+  las transiciones que admite (R4).
+end note
+note bottom of Factura
+  Factura delega: emitir() → estadoActual.emitir(this).
+  El atributo estado (enumerado) se sigue guardando en la
+  base de datos; estadoActual se reconstruye a partir de él.
+  Una factura emitida no admite modificar(): FR15.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml
