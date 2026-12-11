@@ -973,7 +973,7 @@ El modelo se divide en seis diagramas por área funcional. Todos comparten actor
 | **Interesados** | Turbine: reflejar también los cobros que no pasan por Stripe y que la contabilidad cuadre al céntimo (NFR9). |
 | **Precondiciones** | R1. |
 | **Disparador** | El administrador dispone del extracto de movimientos del banco o atiende la cola de revisión manual. |
-| **Postcondición** | Los movimientos importados quedan registrados como cobros vinculados a su factura o en la cola de revisión manual; cada cobro revisado queda vinculado a su factura o marcado como no identificado; una conciliación revertida queda deshecha y su factura, en el estado anterior. |
+| **Postcondición** | Los movimientos importados quedan registrados como cobros vinculados a su factura o en la cola de revisión manual; cada cobro revisado queda aplicado a una o varias facturas (conciliaciones) o marcado como no identificado; una conciliación revertida queda marcada como revertida, sin borrarse, y su factura vuelve al estado anterior. |
 | **Garantía mínima** | Un movimiento ya importado nunca genera un segundo cobro y ninguna factura pasa a *pagada* sin un cobro validado. |
 
 **Escenario principal**
@@ -983,20 +983,22 @@ El modelo se divide en seis diagramas por área funcional. Todos comparten actor
 3. El administrador confirma la importación.
 4. Para cada movimiento no procesado antes, el sistema incluye CU-30 (vincular cobro con factura).
 5. El sistema presenta la cola de revisión manual, con cada cobro, el motivo de la discrepancia y las facturas candidatas, precedida, si se ha importado un archivo, del resumen de la importación (cobros vinculados, enviados a revisión y ya importados).
-6. El administrador vincula un cobro pendiente con la factura correcta.
-7. El sistema registra la conciliación manual; si el importe cubre el pendiente, actualiza la factura y notifica al responsable como en los pasos 3 y 4 de CU-30. El caso vuelve al paso 5 mientras queden cobros que el administrador quiera resolver.
+6. El administrador vincula un cobro pendiente con la factura correcta e indica el importe que se aplica.
+7. El sistema registra la conciliación manual con el importe aplicado; si lo aplicado cubre el pendiente, actualiza la factura y notifica al responsable como en los pasos 3 y 4 de CU-30. El caso vuelve al paso 5 mientras queden cobros que el administrador quiera resolver.
 
 **Flujos alternativos**
 
 - **1a. Atender solo la cola de revisión manual** (p. ej., cobros de la pasarela que CU-30 no pudo vincular): el administrador la solicita y el caso continúa en el paso 5.
-- **1b. Revertir una conciliación anterior:** el administrador selecciona una vinculación errónea e indica el motivo; el sistema la deshace y la factura vuelve a su estado anterior.
+- **1b. Revertir una conciliación anterior:** el administrador selecciona una vinculación errónea e indica el motivo; el sistema la marca como revertida, con la fecha, el motivo y quién la revierte, sin borrarla, y la factura vuelve a su estado anterior.
 - **5a. No quedan cobros en revisión:** el sistema lo indica y el caso termina.
 - **6a. Marcar como no identificado:** el administrador indica que el cobro no corresponde a ninguna factura; el sistema lo registra así.
-- **7a. Pago parcial:** el sistema registra el cobro y mantiene la factura pendiente por la diferencia.
+- **6b. Repartir un cobro entre varias facturas:** tras el paso 7, si al cobro le queda importe sin aplicar, el administrador lo aplica a otra factura y el caso vuelve al paso 6.
+- **7a. Pago parcial:** el sistema registra la conciliación por el importe aplicado y mantiene la factura pendiente por la diferencia.
 
 **Flujos de excepción**
 
 - **2a. Archivo con formato no reconocido:** el sistema lo rechaza e indica el motivo.
+- **6c. El importe supera lo que queda del cobro o el pendiente de la factura:** el sistema no lo aplica e indica el importe máximo.
 
 ---
 
@@ -1010,22 +1012,24 @@ El modelo se divide en seis diagramas por área funcional. Todos comparten actor
 | **Interesados** | Turbine: estado de cobro exacto. Responsable: saber que su cliente ha pagado. |
 | **Precondiciones** | Existe un cobro verificado y no procesado antes. |
 | **Disparador** | Inclusión desde CU-28 o CU-29. |
-| **Postcondición** | El cobro está registrado y vinculado; si cubre el pendiente, la factura está *pagada* y sin recordatorios. |
-| **Garantía mínima** | Ninguna factura pasa a *pagada* sin un cobro que cubra su importe. |
+| **Postcondición** | El cobro está registrado y aplicado a su factura mediante una conciliación; si cubre el pendiente, la factura está *pagada* y sin recordatorios; si no, sigue pendiente por la diferencia. |
+| **Garantía mínima** | Ninguna factura pasa a *pagada* sin cobros que cubran su importe, y lo aplicado nunca supera el importe del cobro ni el pendiente de la factura. |
 
 **Escenario principal**
 
 1. El sistema identifica la factura por la referencia del cobro.
-2. El sistema comprueba que el importe coincide con el pendiente de la factura.
-3. El sistema registra el cobro, cambia la factura a *pagada* y detiene sus recordatorios.
+2. El sistema compara el importe del cobro con el pendiente de la factura.
+3. El sistema registra el cobro y la conciliación por el importe aplicado; si cubre el pendiente, cambia la factura a *pagada* y detiene sus recordatorios.
 4. El sistema notifica el cobro al responsable del cliente (R2).
 
-**Flujos alternativos:** ninguno.
+**Flujos alternativos**
+
+- **2a. Pago parcial (importe menor que el pendiente):** el sistema aplica el importe completo, la factura sigue pendiente por la diferencia y el caso continúa en el paso 4.
+- **2b. Importe mayor que el pendiente:** el sistema aplica solo el pendiente (la factura queda *pagada*) y deja el resto del cobro en la cola de revisión manual para repartirlo (CU-29, 6b).
 
 **Flujos de excepción**
 
 - **1a. Referencia dudosa o sin factura identificable:** el sistema registra el cobro en la cola de revisión manual sin cambiar el estado de ninguna factura y notifica a los administradores (véase CU-29).
-- **2a. Importe distinto del pendiente:** el sistema actúa igual que en 1a.
 
 ---
 
@@ -1440,6 +1444,7 @@ Los 28 FR y los 18 UR están cubiertos por al menos un caso de uso. Los NFR no g
 
 1. **Facturas recurrentes.** El usuario no crea las recurrentes una a una: define la suscripción (CU-09) y el sistema las genera (CU-16). Así se cubre UR2 sin duplicar casos.
 2. **Notificaciones como regla transversal (R2), no como caso de uso.** Notificar no aporta por sí mismo un resultado a ningún actor; lo que el empleado hace con las notificaciones está en CU-31.
+3. **Pago parcial mediante conciliación** (corrección del primer parcial). Un cobro se aplica a las facturas mediante conciliaciones con el importe aplicado: puede repartirse entre varias facturas y una factura puede pagarse con varios cobros. Así CU-29 y CU-30 ya no se contradicen: un importe distinto del pendiente se aplica como pago parcial o deja el sobrante en revisión, en lugar de enviarse siempre a la cola manual. Una conciliación errónea se revierte sin borrarse. Coincide con la clase y la tabla *Conciliacion* de la segunda entrega.
 
 **Cuestiones abiertas** (aspectos que el documento de requisitos v3 no fija o deja ambiguos). Para no bloquear la especificación se ha adoptado la decisión indicada, que **no es un requisito aprobado**: debe confirmarse con el cliente antes de implementar o probar ese comportamiento.
 
