@@ -1,0 +1,91 @@
+@startuml
+title Template Method: importacion CSV
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+
+abstract class ImportadorCSV <<Template Method>> #E5F4EE {
+    + proponerMapeo(archivo : Archivo) : MapeoColumnas
+    + previsualizar(archivo : Archivo, mapeo : MapeoColumnas, responsable : Usuario [0..1]) : PrevisualizacionCSV {leaf}
+    + confirmar(vista : PrevisualizacionCSV, solicitante : Usuario) : Importacion {leaf}
+    # columnasEsperadas() : List<String> {abstract}
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String> {abstract}
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void {abstract}
+  }
+class ImportadorClientesCSV #E5F4EE {
+    # columnasEsperadas() : List<String>
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String>
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void
+  }
+class ImportadorHistoricoFacturasCSV #E5F4EE {
+    # columnasEsperadas() : List<String>
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String>
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void
+  }
+class PrevisualizacionCSV <<datos>> #E5F4EE {
+    - tipo : String
+    - mapeo : MapeoColumnas
+    - responsablePorDefecto : Usuario [0..1]
+    - filasValidas : List<FilaCSV>
+    - errores : List<ErrorFila>
+  }
+class Importacion {
+    - tipo : String
+    - fecha : DateTime
+    - filasValidas : Integer
+    - filasErroneas : Integer
+    - informeErrores : String
+  }
+class Cliente {
+    - id : Long
+    - nombreComercial : String
+    - razonSocial : String
+    - identificadorFiscal : String
+    - domicilio : String
+    - pais : String
+    - moneda : String
+    - representanteLegal : String
+    - facturacionAnual : Decimal
+    - fechaAlta : Date
+    - estado : EstadoCliente
+    + datosFiscalesCompletos() : Boolean
+    + calcularDeuda() : Decimal
+    + asignarResponsable(u : Usuario) : void
+    + darDeBaja(motivo : String) : void
+    + reactivar() : void
+  }
+class Factura {
+    - numero : String
+    - fechaEmision : Date
+    - fechaVencimiento : Date
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - periodoServicio : String
+    - moneda : String
+    - subtotal : Decimal
+    - impuestos : Decimal
+    - total : Decimal
+    - migrada : Boolean
+    - incobrable : Boolean
+    - datosFiscalesEmitidos : String
+    + calcularTotales() : Decimal
+    + esImporteAtipico() : Boolean
+    + emitir(numero : String) : void
+    + marcarEnviada() : void
+    + marcarNoNotificada() : void
+    + marcarVencida() : void
+    + registrarPago(importe : Decimal) : void
+    + importePendiente() : Decimal
+    + pausarRecordatorios(hasta : Date, motivo : String) : void
+    + correspondeRecordatorio(hoy : Date) : Boolean
+    + declararIncobrable(motivo : String) : void
+  }
+
+Cliente "1" -- "0..*" Factura : recibe >
+ImportadorClientesCSV --|> ImportadorCSV
+ImportadorHistoricoFacturasCSV --|> ImportadorCSV
+ImportadorCSV ..> PrevisualizacionCSV : prepara y consume >
+ImportadorCSV ..> Importacion : registra resultado >
+ImportadorClientesCSV ..> Cliente : importa >
+ImportadorHistoricoFacturasCSV ..> Factura : importa como migrada >
+@enduml

@@ -1,0 +1,148 @@
+@startuml
+title Observer: alertas internas
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+
+class ServicioCobros <<cliente del Adapter>> #E5F4EE {
+    + recibirAvisoStripe(entrada : EntradaCobro) : void
+    + previsualizarExtracto(entrada : EntradaCobro, origen : OrigenCobro) : List<MovimientoCobro>
+    + registrarMovimiento(movimiento : MovimientoCobro) : void
+    + conciliar(cobro : Cobro, factura : Factura, importe : Decimal) : Conciliacion
+  }
+class ServicioEnvios #E5F4EE {
+    + registrarRebote(idProveedor : String, motivo : String) : void
+  + reenviarFactura(factura : Factura, destinatarios : List<Contacto>, actor : Usuario) : Envio
+  }
+class Envio {
+    - fecha : DateTime
+    - tipo : TipoEnvio
+    - canal : String
+    - destinatarios : String
+    - contenidoEnviado : String
+    - idProveedor : String
+    - reintentos : Integer
+    - resultado : String
+    + registrarRebote(motivo : String) : void
+    + reintentar() : void
+  }
+interface IAlerta #E5F4EE {
+    + publicar(evento : EventoAlerta) : void
+  }
+class PublicadorAlertas <<sujeto Observer>> #E5F4EE {
+    + suscribir(observador : ObservadorAlerta) : void
+    + desuscribir(observador : ObservadorAlerta) : void
+    + publicar(evento : EventoAlerta) : void
+  }
+interface ObservadorAlerta <<Observer>> #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+class ObservadorBandeja #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+class ObservadorCorreoInterno #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+interface IEnvio <<puerto de correo>> #E5F4EE {
+    + enviar(destinatario : String, asunto : String, cuerpo : String) : void
+  }
+class EventoAlerta <<datos>> #E5F4EE {
+    + id : String
+    + tipo : String
+    + fecha : DateTime
+    + mensaje : String
+    + prioridad : String
+  }
+class Usuario {
+    - id : Long
+    - nombre : String
+    - email : String
+    - hashContrasena : String
+    - cuentaMicrosoft : String
+    - rol : Rol
+    - estado : EstadoCuenta
+    - intentosFallidos : Integer
+    - bloqueadoHasta : DateTime
+    + autenticar(contrasena : String) : Boolean
+    + registrarIntentoFallido() : void
+    + cambiarContrasena(nueva : String) : void
+    + activar() : void
+    + desactivar() : void
+    + cambiarRol(nuevoRol : Rol) : void
+    + invalidarSesiones() : void
+  }
+class Factura {
+    - numero : String
+    - fechaEmision : Date
+    - fechaVencimiento : Date
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - periodoServicio : String
+    - moneda : String
+    - subtotal : Decimal
+    - impuestos : Decimal
+    - total : Decimal
+    - migrada : Boolean
+    - incobrable : Boolean
+    - datosFiscalesEmitidos : String
+    + calcularTotales() : Decimal
+    + esImporteAtipico() : Boolean
+    + emitir(numero : String) : void
+    + marcarEnviada() : void
+    + marcarNoNotificada() : void
+    + marcarVencida() : void
+    + registrarPago(importe : Decimal) : void
+    + importePendiente() : Decimal
+    + pausarRecordatorios(hasta : Date, motivo : String) : void
+    + correspondeRecordatorio(hoy : Date) : Boolean
+    + declararIncobrable(motivo : String) : void
+  }
+class Notificacion {
+    - tipo : String
+    - mensaje : String
+    - prioridad : String
+    - fecha : DateTime
+    - leida : Boolean
+    - atendida : Boolean
+    - idEvento : String [0..1]
+    + marcarLeida() : void
+    + marcarAtendida() : void
+  }
+class Configuracion {
+    - vigenteDesde : DateTime
+    - plazoPagoDias : Integer
+    - cadenciaRecordatorios : String
+    - fechaRevisionAnual : Date
+    - umbralDescuento : Decimal
+    - umbralImporteAtipico : Decimal
+    - umbralRectificacion : Decimal
+    - minutosBloqueoAcceso : Integer
+    - retencionExportacionesDias : Integer
+    - impuestosPermitidos : String
+    - correoGestoria : String
+    + validar() : Boolean
+    + canalesNotificacion(tipo : String) : Set<String>
+  }
+
+Factura "0..*" --> "0..1" Usuario : creada por >
+Factura "1" -- "0..*" Envio : se envía en >
+Usuario "1" -- "0..*" Notificacion : recibe >
+Notificacion "0..*" --> "0..1" Factura : sobre >
+ServicioCobros ..> Factura : consulta y actualiza >
+ServicioCobros ..> IAlerta : publica hechos de cobro >
+ServicioEnvios ..> IAlerta : publica rebotes >
+ServicioEnvios ..> Envio : registra rebote >
+PublicadorAlertas ..|> IAlerta
+PublicadorAlertas "1" --> "0..*" ObservadorAlerta : suscriptores >
+ObservadorBandeja ..|> ObservadorAlerta
+ObservadorCorreoInterno ..|> ObservadorAlerta
+IAlerta ..> EventoAlerta : recibe >
+ObservadorAlerta ..> EventoAlerta : consume >
+EventoAlerta "0..*" --> "1..*" Usuario : destinatarios resueltos >
+EventoAlerta "0..*" --> "0..1" Factura : se refiere a >
+ObservadorBandeja ..> Notificacion : crea >
+ObservadorCorreoInterno ..> Configuracion : consulta canal >
+ObservadorCorreoInterno ..> IEnvio : envía correo interno >
+class GestorConfiguracion <<Singleton>> #E5F4EE
+ObservadorCorreoInterno ..> GestorConfiguracion : obtiene configuración vigente >
+@enduml

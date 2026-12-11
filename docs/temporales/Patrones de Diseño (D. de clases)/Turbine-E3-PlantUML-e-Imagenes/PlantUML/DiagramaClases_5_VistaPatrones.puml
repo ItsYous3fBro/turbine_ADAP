@@ -1,0 +1,125 @@
+@startuml
+title TurbineH · Vista general de los ocho patrones
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EFEFEF
+  BorderColor<<ref>> #999999
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> stereotype
+hide <<ref>> circle
+
+package "State" {
+interface EstadoFacturaOperativo <<State>> #E5F4EE
+class ResolutorEstadoFactura #E5F4EE
+class FacturaBorrador #E5F4EE
+class FacturaVencida #E5F4EE
+}
+package "Observer" {
+interface IAlerta #E5F4EE
+class PublicadorAlertas <<sujeto Observer>> #E5F4EE
+interface ObservadorAlerta <<Observer>> #E5F4EE
+class ObservadorBandeja #E5F4EE
+class ObservadorCorreoInterno #E5F4EE
+}
+package "Command" {
+class EjecutorAccionMasiva <<Invoker>> #E5F4EE
+class AccionMasivaPreparada #E5F4EE
+interface ComandoAccion <<Command>> #E5F4EE
+class ReenviarFacturaCommand #E5F4EE
+class PriorizarIncidenciaCommand #E5F4EE
+}
+package "Strategy" {
+class ServicioInformes #E5F4EE
+interface FormateadorInforme <<Strategy>> #E5F4EE
+class FormateadorCSV #E5F4EE
+class FormateadorPDF #E5F4EE
+}
+package "Template Method" {
+abstract class ImportadorCSV <<Template Method>> #E5F4EE
+class ImportadorClientesCSV #E5F4EE
+class ImportadorHistoricoFacturasCSV #E5F4EE
+}
+package "Adapter" {
+class ServicioCobros <<cliente del Adapter>> #E5F4EE
+interface IPagos <<objetivo Adapter>> #E5F4EE
+class AdaptadorStripe <<Adapter>> #E5F4EE
+class AdaptadorRevolut <<Adapter>> #E5F4EE
+class AdaptadorExtractoBancario <<Adapter>> #E5F4EE
+}
+package "Factory Method" {
+abstract class CreadorFactura <<Factory Method>> #E5F4EE
+class CreadorFacturaPuntual #E5F4EE
+class CreadorFacturaRectificativa #E5F4EE
+}
+package "Singleton" {
+class GestorConfiguracion <<Singleton>> #E5F4EE
+interface RepositorioConfiguracion #E5F4EE
+}
+class Factura <<ref>>
+class Notificacion <<ref>>
+class ServicioEnvios <<ref>>
+class Incidencia <<ref>>
+class Exportacion <<ref>>
+class Importacion <<ref>>
+class Cobro <<ref>>
+class FacturaRectificativa <<ref>>
+class Configuracion <<ref>>
+FacturaRectificativa --|> Factura
+FacturaRectificativa "0..*" --> "1" Factura : rectifica >
+Notificacion "0..*" --> "0..1" Factura : sobre >
+Notificacion "0..*" --> "0..1" Incidencia : sobre >
+Incidencia "0..*" --> "0..1" Factura : afecta a >
+ImportadorClientesCSV --|> ImportadorCSV
+ImportadorHistoricoFacturasCSV --|> ImportadorCSV
+ImportadorCSV ..> Importacion : registra resultado >
+ImportadorHistoricoFacturasCSV ..> Factura : importa como migrada >
+ServicioCobros ..> IPagos : usa según el origen >
+AdaptadorStripe ..|> IPagos
+AdaptadorRevolut ..|> IPagos
+AdaptadorExtractoBancario ..|> IPagos
+ServicioCobros ..> Cobro : registra >
+ServicioCobros ..> Factura : consulta y actualiza >
+ServicioCobros ..> IAlerta : publica hechos de cobro >
+ServicioEnvios ..> IAlerta : publica rebotes >
+PublicadorAlertas ..|> IAlerta
+PublicadorAlertas "1" --> "0..*" ObservadorAlerta : suscriptores >
+ObservadorBandeja ..|> ObservadorAlerta
+ObservadorCorreoInterno ..|> ObservadorAlerta
+ObservadorBandeja ..> Notificacion : crea >
+ObservadorCorreoInterno ..> Configuracion : consulta canal >
+ServicioInformes ..> Exportacion : genera con datos autorizados >
+ServicioInformes ..> FormateadorInforme : selecciona por formato >
+Exportacion ..> FormateadorInforme : delega escritura >
+FormateadorCSV ..|> FormateadorInforme
+FormateadorPDF ..|> FormateadorInforme
+Factura ..> ResolutorEstadoFactura : selecciona por estado >
+Factura ..> EstadoFacturaOperativo : delega la transición >
+ResolutorEstadoFactura ..> EstadoFacturaOperativo : devuelve >
+FacturaBorrador ..|> EstadoFacturaOperativo
+FacturaVencida ..|> EstadoFacturaOperativo
+EjecutorAccionMasiva ..> AccionMasivaPreparada : prepara y ejecuta >
+AccionMasivaPreparada "1" *-- "1..*" ComandoAccion : selección >
+ReenviarFacturaCommand ..|> ComandoAccion
+PriorizarIncidenciaCommand ..|> ComandoAccion
+ReenviarFacturaCommand "0..*" --> "1" Factura : factura seleccionada >
+ReenviarFacturaCommand ..> ServicioEnvios : reenvía >
+PriorizarIncidenciaCommand "0..*" --> "1" Incidencia : actualiza prioridad >
+CreadorFacturaPuntual --|> CreadorFactura
+CreadorFacturaRectificativa --|> CreadorFactura
+CreadorFactura ..> Factura : prepara borrador >
+CreadorFacturaRectificativa ..> FacturaRectificativa : crea >
+GestorConfiguracion "1" --> "1" RepositorioConfiguracion : consulta y publica >
+GestorConfiguracion ..> Configuracion : devuelve la versión vigente >
+RepositorioConfiguracion ..> Configuracion : persiste versiones >
+ObservadorCorreoInterno ..> GestorConfiguracion : obtiene configuración vigente >
+legend bottom
+  La vista resume cada patrón. Las clases grises son referencias al resto del modelo.
+endlegend
+@enduml

@@ -1,0 +1,98 @@
+@startuml
+title Adapter: entrada de cobros
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+
+class ServicioCobros <<cliente del Adapter>> #E5F4EE {
+    + recibirAvisoStripe(entrada : EntradaCobro) : void
+    + previsualizarExtracto(entrada : EntradaCobro, origen : OrigenCobro) : List<MovimientoCobro>
+    + registrarMovimiento(movimiento : MovimientoCobro) : void
+    + conciliar(cobro : Cobro, factura : Factura, importe : Decimal) : Conciliacion
+  }
+interface IPagos <<objetivo Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+class MovimientoCobro <<datos>> #E5F4EE {
+    + origen : OrigenCobro
+    + claveOrigen : String
+    + referenciaFactura : String [0..1]
+    + importe : Decimal
+    + moneda : String
+    + fecha : Date
+  }
+class AdaptadorStripe <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+class AdaptadorRevolut <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+class AdaptadorExtractoBancario <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+class PasarelaStripe <<externo>> #E5F4EE
+class FormatoRevolut <<externo>> #E5F4EE
+class FormatoExtractoBancario <<externo>> #E5F4EE
+class Cobro {
+    - importe : Decimal
+    - moneda : String
+    - fecha : Date
+    - origen : OrigenCobro
+    - referencia : String
+    - estado : EstadoCobro
+    - motivoDiscrepancia : String
+    - claveOrigen : String
+    + aplicar(factura : Factura, importe : Decimal) : Conciliacion
+    + importeSinAplicar() : Decimal
+    + marcarNoIdentificado() : void
+  }
+class Conciliacion {
+    - importeAplicado : Decimal
+    - fecha : DateTime
+    - estado : EstadoConciliacion
+    - fechaReversion : DateTime
+    - motivoReversion : String
+    + estaVigente() : Boolean
+    + revertir(usuario : Usuario, motivo : String) : void
+  }
+class Factura {
+    - numero : String
+    - fechaEmision : Date
+    - fechaVencimiento : Date
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - periodoServicio : String
+    - moneda : String
+    - subtotal : Decimal
+    - impuestos : Decimal
+    - total : Decimal
+    - migrada : Boolean
+    - incobrable : Boolean
+    - datosFiscalesEmitidos : String
+    + calcularTotales() : Decimal
+    + esImporteAtipico() : Boolean
+    + emitir(numero : String) : void
+    + marcarEnviada() : void
+    + marcarNoNotificada() : void
+    + marcarVencida() : void
+    + registrarPago(importe : Decimal) : void
+    + importePendiente() : Decimal
+    + pausarRecordatorios(hasta : Date, motivo : String) : void
+    + correspondeRecordatorio(hoy : Date) : Boolean
+    + declararIncobrable(motivo : String) : void
+  }
+
+Cobro "1" -- "0..*" Conciliacion : se aplica en >
+Conciliacion "0..*" --> "1" Factura : salda >
+ServicioCobros ..> IPagos : usa según el origen >
+IPagos ..> MovimientoCobro : devuelve >
+AdaptadorStripe ..|> IPagos
+AdaptadorRevolut ..|> IPagos
+AdaptadorExtractoBancario ..|> IPagos
+AdaptadorStripe ..> PasarelaStripe : traduce avisos >
+AdaptadorRevolut ..> FormatoRevolut : traduce movimientos >
+AdaptadorExtractoBancario ..> FormatoExtractoBancario : traduce movimientos >
+ServicioCobros ..> Cobro : registra >
+ServicioCobros ..> Conciliacion : aplica >
+ServicioCobros ..> Factura : consulta y actualiza >
+@enduml

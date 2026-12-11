@@ -1,0 +1,47 @@
+@startuml
+title Strategy: exportacion de informes
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+
+class ProgramacionInforme {
+    - tipoInforme : String
+    - periodicidad : String
+    - destinatarios : String
+    - proximaEjecucion : DateTime
+    - activa : Boolean
+    + ejecutar() : void
+    + desactivar() : void
+  }
+class ServicioInformes #E5F4EE {
+    + exportar(solicitante : Usuario, tipo : String, filtros : Filtros, formato : String) : Exportacion
+    + regenerar(solicitante : Usuario, exportacion : Exportacion) : Exportacion
+  }
+class Exportacion {
+    - tipoInforme : String
+    - formato : String
+    - filtros : String
+    - fechaGeneracion : DateTime
+    - caducaEl : Date
+    - ruta : String
+    + generar(datos : DatosInforme, formateador : FormateadorInforme) : Archivo
+    + descargar() : void
+  }
+interface FormateadorInforme <<Strategy>> #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+class FormateadorCSV #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+class FormateadorPDF #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+
+ProgramacionInforme "0..1" -- "0..*" Exportacion : genera >
+ProgramacionInforme ..> ServicioInformes : reutiliza exportación >
+ServicioInformes ..> Exportacion : genera con datos autorizados >
+ServicioInformes ..> FormateadorInforme : selecciona por formato >
+Exportacion ..> FormateadorInforme : delega escritura >
+FormateadorCSV ..|> FormateadorInforme
+FormateadorPDF ..|> FormateadorInforme
+@enduml

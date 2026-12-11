@@ -1,0 +1,93 @@
+@startuml
+title Factory Method · Creación de borradores · CU-10, CU-15, CU-16 y CU-22
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EFEFEF
+  BorderColor<<ref>> #999999
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> stereotype
+hide <<ref>> circle
+
+package "Creadores" {
+abstract class CreadorFactura <<Factory Method>> #E5F4EE {
+    + preparar(datos : DatosBorrador) : Factura
+    # crearFactura(datos : DatosBorrador) : Factura {abstract}
+  }
+class CreadorFacturaPuntual #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+class CreadorFacturaRecurrente #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+class CreadorFacturaProrrateo #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+class CreadorFacturaRectificativa #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : FacturaRectificativa
+  }
+}
+package "Productos del dominio" {
+class Factura {
+    - numero : String
+    - fechaEmision : Date
+    - fechaVencimiento : Date
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - periodoServicio : String
+    - moneda : String
+    - subtotal : Decimal
+    - impuestos : Decimal
+    - total : Decimal
+    - migrada : Boolean
+    - incobrable : Boolean
+    - datosFiscalesEmitidos : String
+    + calcularTotales() : Decimal
+    + esImporteAtipico() : Boolean
+    + emitir(numero : String) : void
+    + marcarEnviada() : void
+    + marcarNoNotificada() : void
+    + marcarVencida() : void
+    + registrarPago(importe : Decimal) : void
+    + importePendiente() : Decimal
+    + pausarRecordatorios(hasta : Date, motivo : String) : void
+    + correspondeRecordatorio(hoy : Date) : Boolean
+    + declararIncobrable(motivo : String) : void
+    - resolverEstado : ResolutorEstadoFactura
+    - aplicarEvento(evento : EventoFactura, estadoPrevio : EstadoFactura [0..1]) : void
+  }
+class FacturaRectificativa {
+    - motivo : String
+    - anulaTotalmente : Boolean
+  }
+}
+class Suscripcion <<ref>>
+Suscripcion "0..1" -- "0..*" Factura : genera >
+FacturaRectificativa --|> Factura
+FacturaRectificativa "0..*" --> "1" Factura : rectifica >
+CreadorFacturaPuntual --|> CreadorFactura
+CreadorFacturaRecurrente --|> CreadorFactura
+CreadorFacturaProrrateo --|> CreadorFactura
+CreadorFacturaRectificativa --|> CreadorFactura
+CreadorFactura ..> Factura : prepara borrador >
+CreadorFacturaRectificativa ..> FacturaRectificativa : crea >
+CreadorFacturaRecurrente ..> Suscripcion : usa cuota vigente >
+CreadorFacturaProrrateo ..> Suscripcion : usa prorrateo >
+note bottom of CreadorFactura
+  preparar() valida los datos de entrada y llama al método de creación.
+  Puntual, recurrente y prorrateo construyen Factura con su TipoFactura.
+  La rectificativa es el subtipo FacturaRectificativa y enlaza su original.
+  Los creadores devuelven un borrador, que sigue los controles de
+  aprobación y emisión, numeración, firma y almacenamiento de CU-17.
+end note
+note bottom of CreadorFacturaRecurrente
+  La generación valida la suscripción activa
+  y evita duplicados por suscripción y periodo (CU-16).
+end note
+@enduml

@@ -1,0 +1,906 @@
+@startuml
+title TurbineH · Entrega 3 · Diagrama de clases con ocho patrones
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+}
+hide empty members
+
+package "Usuarios y acceso" {
+  class Usuario {
+    - id : Long
+    - nombre : String
+    - email : String
+    - hashContrasena : String
+    - cuentaMicrosoft : String
+    - rol : Rol
+    - estado : EstadoCuenta
+    - intentosFallidos : Integer
+    - bloqueadoHasta : DateTime
+    + autenticar(contrasena : String) : Boolean
+    + registrarIntentoFallido() : void
+    + cambiarContrasena(nueva : String) : void
+    + activar() : void
+    + desactivar() : void
+    + cambiarRol(nuevoRol : Rol) : void
+    + invalidarSesiones() : void
+  }
+  enum Rol {
+    ESTANDAR
+    ADMINISTRADOR
+    SUPERADMINISTRADOR
+  }
+  enum EstadoCuenta {
+    INVITADA
+    ACTIVA
+    BLOQUEADA
+    DESACTIVADA
+  }
+  class Sesion {
+    - creadaEn : DateTime
+    - ultimaActividad : DateTime
+    - expiraEn : DateTime
+    - activa : Boolean
+    + renovar() : void
+    + invalidar() : void
+  }
+  abstract class TokenTemporal {
+    - tokenHash : String
+    - fechaCaducidad : DateTime
+    - usado : Boolean
+    + estaVigente() : Boolean
+    + invalidar() : void
+  }
+  class Invitacion
+  class EnlaceRecuperacion
+  class CredencialAPI {
+    - sistema : String
+    - hashClave : String
+    - activa : Boolean
+    - ultimoUso : DateTime
+    + autenticar(clave : String) : Boolean
+    + revocar() : void
+  }
+}
+
+package "Clientes y suscripciones" {
+  class Cliente {
+    - id : Long
+    - nombreComercial : String
+    - razonSocial : String
+    - identificadorFiscal : String
+    - domicilio : String
+    - pais : String
+    - moneda : String
+    - representanteLegal : String
+    - facturacionAnual : Decimal
+    - fechaAlta : Date
+    - estado : EstadoCliente
+    + datosFiscalesCompletos() : Boolean
+    + calcularDeuda() : Decimal
+    + asignarResponsable(u : Usuario) : void
+    + darDeBaja(motivo : String) : void
+    + reactivar() : void
+  }
+  enum EstadoCliente {
+    ACTIVO
+    INCOMPLETO
+    BAJA_PENDIENTE
+    DADO_DE_BAJA
+  }
+  class Contacto {
+    - nombre : String
+    - email : String
+    - telefono : String
+    - funcion : FuncionContacto
+    - idioma : String
+    - activo : Boolean
+    + desactivar() : void
+    + anonimizar() : void
+  }
+  enum FuncionContacto {
+    COMERCIAL
+    ADMINISTRACION
+    IMPAGOS
+  }
+  class Delegacion {
+    - fechaInicio : Date
+    - fechaFin : Date
+    - estado : EstadoDelegacion
+    + estaVigente(fecha : Date) : Boolean
+    + revocar() : void
+  }
+  class Suscripcion {
+    - fechaInicio : Date
+    - fechaFin : Date
+    - estado : EstadoSuscripcion
+    - motivoPausa : String
+    - fechaReactivacion : Date
+    + calcularCuotaMensual() : Decimal
+    + calcularProrrateo(fecha : Date) : Decimal
+    + activar() : void
+    + pausar(hasta : Date, motivo : String) : void
+    + reactivar() : void
+    + cancelar() : void
+  }
+  enum EstadoDelegacion {
+    VIGENTE
+    FINALIZADA
+    REVOCADA
+  }
+  enum EstadoSuscripcion {
+    PROGRAMADA
+    ACTIVA
+    PAUSADA
+    CANCELADA
+  }
+  class NivelTarifa {
+    - nombre : String
+    - facturacionMinima : Decimal
+    - facturacionMaxima : Decimal
+    - cuotaMensual : Decimal
+    - vigenteDesde : Date
+    - vigenteHasta : Date
+    + incluye(facturacion : Decimal) : Boolean
+  }
+  class ExcepcionComercial {
+    - tipo : String
+    - valor : Decimal
+    - vigenteDesde : Date
+    - vigenteHasta : Date
+    - motivo : String
+  }
+  class PropuestaCambioNivel {
+    - fecha : Date
+    - facturacionAnual : Decimal
+  }
+  class SolicitudBaja {
+    - origen : String
+    - fechaSolicitud : DateTime
+    - motivo : String
+    - estado : EstadoAprobacion
+    + aprobar(revisor : Usuario) : void
+    + descartar(motivo : String) : void
+  }
+  class Importacion {
+    - tipo : String
+    - fecha : DateTime
+    - filasValidas : Integer
+    - filasErroneas : Integer
+    - informeErrores : String
+  }
+}
+
+package "Facturación y aprobaciones" {
+  interface Aprobable {
+    + requiereAprobacion() : Boolean
+    + aplicarAprobacion() : void
+    + rechazar() : void
+  }
+  class Factura {
+    - numero : String
+    - fechaEmision : Date
+    - fechaVencimiento : Date
+    - tipo : TipoFactura
+    - estado : EstadoFactura
+    - periodoServicio : String
+    - moneda : String
+    - subtotal : Decimal
+    - impuestos : Decimal
+    - total : Decimal
+    - migrada : Boolean
+    - incobrable : Boolean
+    - datosFiscalesEmitidos : String
+    + calcularTotales() : Decimal
+    + esImporteAtipico() : Boolean
+    + emitir(numero : String) : void
+    + marcarEnviada() : void
+    + marcarNoNotificada() : void
+    + marcarVencida() : void
+    + registrarPago(importe : Decimal) : void
+    + importePendiente() : Decimal
+    + pausarRecordatorios(hasta : Date, motivo : String) : void
+    + correspondeRecordatorio(hoy : Date) : Boolean
+    + declararIncobrable(motivo : String) : void
+    - resolverEstado : ResolutorEstadoFactura
+    - aplicarEvento(evento : EventoFactura, estadoPrevio : EstadoFactura [0..1]) : void
+  }
+  class FacturaRectificativa {
+    - motivo : String
+    - anulaTotalmente : Boolean
+  }
+  enum TipoFactura {
+    PUNTUAL
+    RECURRENTE
+    PRORRATEO
+  }
+  enum EstadoFactura {
+    BORRADOR
+    PENDIENTE_APROBACION
+    APROBADA
+    EMITIDA
+    ENVIADA
+    NO_NOTIFICADA
+    VENCIDA
+    PAGADA
+    RECTIFICADA
+    ANULADA
+  }
+  class LineaFactura {
+    - descripcion : String
+    - cantidad : Decimal
+    - precioUnitario : Decimal
+    - descuento : Decimal
+    - impuesto : Decimal
+    + calcularImporte() : Decimal
+  }
+  class Concepto {
+    - nombre : String
+    - precioBase : Decimal
+    - impuesto : Decimal
+  }
+  class SerieFacturacion {
+    - codigo : String
+    - formato : String
+    - ultimoNumero : Integer
+    - activa : Boolean
+    + siguienteNumero() : String
+  }
+  class DocumentoFactura {
+    - rutaLocal : String
+    - rutaNube : String
+    - huella : String
+    - firmado : Boolean
+    - creadoEn : DateTime
+    + descargar() : void
+    + generarEnlaceTemporal() : String
+  }
+  class PeriodoFacturacion {
+    - fechaInicio : Date
+    - fechaFin : Date
+    - estado : EstadoPeriodo
+    - cerradoEn : DateTime
+    + admiteFecha(fecha : Date) : Boolean
+    + marcarIncompleto() : void
+    + cerrar() : void
+  }
+  enum EstadoPeriodo {
+    ABIERTO
+    INCOMPLETO
+    CERRADO
+  }
+  class SolicitudAprobacion {
+    - motivo : String
+    - estado : EstadoAprobacion
+    - fechaSolicitud : DateTime
+    - fechaResolucion : DateTime
+    - motivoDecision : String
+    + aprobar(aprobador : Usuario) : void
+    + rechazar(aprobador : Usuario, motivo : String) : void
+    + reasignar(aprobador : Usuario) : void
+  }
+  enum EstadoAprobacion {
+    PENDIENTE
+    APROBADA
+    RECHAZADA
+  }
+}
+
+package "Envíos y cobros" {
+  class Envio {
+    - fecha : DateTime
+    - tipo : TipoEnvio
+    - canal : String
+    - destinatarios : String
+    - contenidoEnviado : String
+    - idProveedor : String
+    - reintentos : Integer
+    - resultado : String
+    + registrarRebote(motivo : String) : void
+    + reintentar() : void
+  }
+  enum TipoEnvio {
+    FACTURA
+    RECORDATORIO
+    INFORME
+  }
+  class Cobro {
+    - importe : Decimal
+    - moneda : String
+    - fecha : Date
+    - origen : OrigenCobro
+    - referencia : String
+    - estado : EstadoCobro
+    - motivoDiscrepancia : String
+    - claveOrigen : String
+    + aplicar(factura : Factura, importe : Decimal) : Conciliacion
+    + importeSinAplicar() : Decimal
+    + marcarNoIdentificado() : void
+  }
+  class Conciliacion {
+    - importeAplicado : Decimal
+    - fecha : DateTime
+    - estado : EstadoConciliacion
+    - fechaReversion : DateTime
+    - motivoReversion : String
+    + estaVigente() : Boolean
+    + revertir(usuario : Usuario, motivo : String) : void
+  }
+  class PausaRecordatorios {
+    - motivo : String
+    - inicio : DateTime
+    - fechaRevision : Date
+    - fechaReanudacion : DateTime
+    - activa : Boolean
+    + reanudar() : void
+  }
+  enum OrigenCobro {
+    PASARELA
+    TRANSFERENCIA
+    REVOLUT
+  }
+  enum EstadoCobro {
+    VINCULADO
+    EN_REVISION
+    NO_IDENTIFICADO
+  }
+  enum EstadoConciliacion {
+    VIGENTE
+    REVERTIDA
+  }
+}
+
+package "Seguimiento y control" {
+  class Notificacion {
+    - tipo : String
+    - mensaje : String
+    - prioridad : String
+    - fecha : DateTime
+    - leida : Boolean
+    - atendida : Boolean
+    - idEvento : String [0..1]
+    + marcarLeida() : void
+    + marcarAtendida() : void
+  }
+  class Incidencia {
+    - descripcion : String
+    - prioridad : PrioridadIncidencia
+    - estado : EstadoIncidencia
+    - fechaApertura : DateTime
+    - fechaCierre : DateTime
+    + anadirComentario(c : Comentario) : void
+    + reasignar(responsable : Usuario) : void
+    + cerrar() : void
+    + cambiarPrioridad(prioridad : PrioridadIncidencia) : void
+  }
+  enum PrioridadIncidencia {
+    BAJA
+    MEDIA
+    ALTA
+  }
+  enum EstadoIncidencia {
+    ABIERTA
+    CERRADA
+  }
+  class Comentario {
+    - texto : String
+    - fecha : DateTime
+    - privado : Boolean
+    + autorizar(usuario : Usuario) : void
+  }
+  class Adjunto {
+    - nombre : String
+    - formato : String
+    - tamano : Long
+    - ruta : String
+    + validar() : Boolean
+  }
+  class VistaGuardada {
+    - nombre : String
+    - filtros : String
+    - predeterminada : Boolean
+  }
+  class RegistroAuditoria {
+    - fecha : DateTime
+    - accion : String
+    - entidad : String
+    - entidadId : Long
+    - valorAnterior : String
+    - valorNuevo : String
+  }
+  class CopiaSeguridad {
+    - fecha : DateTime
+    - estado : String
+    - ubicacion : String
+    - tamano : Long
+    + verificar() : Boolean
+  }
+  class EjecucionProceso {
+    - proceso : String
+    - inicio : DateTime
+    - fin : DateTime
+    - completa : Boolean
+    - resultado : String
+  }
+}
+
+package "Configuración y análisis" {
+  class Configuracion {
+    - vigenteDesde : DateTime
+    - plazoPagoDias : Integer
+    - cadenciaRecordatorios : String
+    - fechaRevisionAnual : Date
+    - umbralDescuento : Decimal
+    - umbralImporteAtipico : Decimal
+    - umbralRectificacion : Decimal
+    - minutosBloqueoAcceso : Integer
+    - retencionExportacionesDias : Integer
+    - impuestosPermitidos : String
+    - correoGestoria : String
+    + validar() : Boolean
+    + canalesNotificacion(tipo : String) : Set<String>
+  }
+  class PlantillaMensaje {
+    - tipo : String
+    - idioma : String
+    - asunto : String
+    - cuerpo : String
+    - activa : Boolean
+    + validarVariables() : Boolean
+    + renderizar(datos) : String
+  }
+  class ObjetivoFinanciero {
+    - tipo : String
+    - importe : Decimal
+    - moneda : String
+    - vigenteDesde : Date
+  }
+  class Exportacion {
+    - tipoInforme : String
+    - formato : String
+    - filtros : String
+    - fechaGeneracion : DateTime
+    - caducaEl : Date
+    - ruta : String
+    + generar(datos : DatosInforme, formateador : FormateadorInforme) : Archivo
+    + descargar() : void
+  }
+  class ProgramacionInforme {
+    - tipoInforme : String
+    - periodicidad : String
+    - destinatarios : String
+    - proximaEjecucion : DateTime
+    - activa : Boolean
+    + ejecutar() : void
+    + desactivar() : void
+  }
+}
+
+' ===== Usuarios y acceso
+TokenTemporal <|-- Invitacion
+TokenTemporal <|-- EnlaceRecuperacion
+Usuario "1" *-- "0..*" TokenTemporal
+Usuario "1" *-- "0..*" Sesion
+
+' ===== Clientes y suscripciones
+Usuario "1" -- "0..*" Cliente : responsable de >
+Delegacion "0..*" --> "1" Cliente : sobre >
+Delegacion "0..*" --> "1" Usuario : delegado >
+Delegacion "0..*" --> "1" Usuario : autorizada por >
+Cliente "1" *-- "1..*" Contacto
+Cliente "1" -- "0..*" Suscripcion : tiene >
+Suscripcion "0..*" --> "1" NivelTarifa : aplica >
+Suscripcion "1" -- "0..*" ExcepcionComercial : ajustada por >
+Suscripcion "1" -- "0..*" PropuestaCambioNivel : revisada por >
+PropuestaCambioNivel "0..*" --> "1" NivelTarifa : propone >
+Usuario "1" -- "0..*" Importacion : realiza >
+SolicitudBaja "0..*" --> "1" Cliente : sobre >
+SolicitudBaja "0..*" --> "0..1" Usuario : revisada por >
+SolicitudBaja "0..*" --> "0..1" CredencialAPI : recibida de >
+
+' ===== Facturación y aprobaciones
+Cliente "1" -- "0..*" Factura : recibe >
+Suscripcion "0..1" -- "0..*" Factura : genera >
+Factura "1" *-- "1..*" LineaFactura
+LineaFactura "0..*" --> "0..1" Concepto : usa >
+FacturaRectificativa --|> Factura
+FacturaRectificativa "0..*" --> "1" Factura : rectifica >
+PeriodoFacturacion "1" o-- "0..*" Factura
+Factura "0..*" --> "0..1" SerieFacturacion : numerada en >
+Factura "1" *-- "0..1" DocumentoFactura
+EjecucionProceso "0..1" -- "0..*" Factura : genera >
+Factura ..|> Aprobable
+ExcepcionComercial ..|> Aprobable
+PropuestaCambioNivel ..|> Aprobable
+SolicitudAprobacion "0..*" --> "1" Aprobable : retiene >
+SolicitudAprobacion "0..*" --> "1" Usuario : creada por >
+SolicitudAprobacion "0..*" --> "0..1" Usuario : resuelta por >
+SolicitudAprobacion "0..*" --> "0..1" Usuario : asignada a >
+Factura "0..*" --> "0..1" Usuario : creada por >
+PeriodoFacturacion "0..*" --> "0..1" Usuario : cerrado por >
+PausaRecordatorios "0..*" --> "1" Usuario : creada por >
+
+' ===== Envíos y cobros
+Factura "1" -- "0..*" Envio : se envía en >
+Envio "0..*" --> "0..1" PlantillaMensaje : usa >
+Cobro "1" -- "0..*" Conciliacion : se aplica en >
+Conciliacion "0..*" --> "1" Factura : salda >
+Conciliacion "0..*" --> "0..1" Usuario : validada por >
+Conciliacion "0..*" --> "0..1" Usuario : revertida por >
+Envio "0..*" --> "0..1" Contacto : dirigido a >
+Factura "1" *-- "0..*" PausaRecordatorios
+PausaRecordatorios "0..*" --> "0..1" Incidencia : motivada por >
+
+' ===== Seguimiento y control
+Usuario "1" -- "0..*" Notificacion : recibe >
+Notificacion "0..*" --> "0..1" Cliente : sobre >
+Notificacion "0..*" --> "0..1" Factura : sobre >
+Notificacion "0..*" --> "0..1" Incidencia : sobre >
+Notificacion "0..*" --> "0..1" SolicitudBaja : tarea de >
+Incidencia "0..*" --> "1" Cliente : sobre >
+Incidencia "0..*" --> "0..1" Factura : afecta a >
+Incidencia "0..*" --> "1" Usuario : responsable >
+Incidencia "1" *-- "0..*" Comentario
+Incidencia "1" *-- "0..*" Adjunto
+Comentario "0..*" --> "1" Usuario : autor >
+Comentario "0..*" --> "0..1" Usuario : autorizado >
+Usuario "1" *-- "0..*" VistaGuardada
+Usuario "0..1" -- "0..*" RegistroAuditoria : realiza >
+
+' ===== Configuración y análisis
+Usuario "1" -- "0..*" Exportacion : solicita >
+Usuario "1" -- "0..*" ProgramacionInforme : programa >
+ProgramacionInforme "0..1" -- "0..*" Exportacion : genera >
+Usuario "1" -- "0..*" ObjetivoFinanciero : define >
+
+' === Extensión de la Entrega 3 al modelo de la Entrega 2 ===
+package "Importación CSV" {
+  abstract class ImportadorCSV <<Template Method>> #E5F4EE {
+    + proponerMapeo(archivo : Archivo) : MapeoColumnas
+    + previsualizar(archivo : Archivo, mapeo : MapeoColumnas, responsable : Usuario [0..1]) : PrevisualizacionCSV {leaf}
+    + confirmar(vista : PrevisualizacionCSV, solicitante : Usuario) : Importacion {leaf}
+    # columnasEsperadas() : List<String> {abstract}
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String> {abstract}
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void {abstract}
+  }
+  class ImportadorClientesCSV #E5F4EE {
+    # columnasEsperadas() : List<String>
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String>
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void
+  }
+  class ImportadorHistoricoFacturasCSV #E5F4EE {
+    # columnasEsperadas() : List<String>
+    # validarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : List<String>
+    # guardarFila(fila : FilaCSV, vista : PrevisualizacionCSV) : void
+  }
+  class PrevisualizacionCSV <<datos>> #E5F4EE {
+    - tipo : String
+    - mapeo : MapeoColumnas
+    - responsablePorDefecto : Usuario [0..1]
+    - filasValidas : List<FilaCSV>
+    - errores : List<ErrorFila>
+  }
+}
+
+package "Integración de cobros" {
+  class ServicioCobros <<cliente del Adapter>> #E5F4EE {
+    + recibirAvisoStripe(entrada : EntradaCobro) : void
+    + previsualizarExtracto(entrada : EntradaCobro, origen : OrigenCobro) : List<MovimientoCobro>
+    + registrarMovimiento(movimiento : MovimientoCobro) : void
+    + conciliar(cobro : Cobro, factura : Factura, importe : Decimal) : Conciliacion
+  }
+  interface IPagos <<objetivo Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+  class AdaptadorStripe <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+  class AdaptadorRevolut <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+  class AdaptadorExtractoBancario <<Adapter>> #E5F4EE {
+    + normalizar(entrada : EntradaCobro) : List<MovimientoCobro>
+  }
+  class PasarelaStripe <<externo>> #E5F4EE
+  class FormatoRevolut <<externo>> #E5F4EE
+  class FormatoExtractoBancario <<externo>> #E5F4EE
+  class MovimientoCobro <<datos>> #E5F4EE {
+    + origen : OrigenCobro
+    + claveOrigen : String
+    + referenciaFactura : String [0..1]
+    + importe : Decimal
+    + moneda : String
+    + fecha : Date
+  }
+}
+
+package "Publicación de alertas internas" {
+  interface IAlerta #E5F4EE {
+    + publicar(evento : EventoAlerta) : void
+  }
+  class PublicadorAlertas <<sujeto Observer>> #E5F4EE {
+    + suscribir(observador : ObservadorAlerta) : void
+    + desuscribir(observador : ObservadorAlerta) : void
+    + publicar(evento : EventoAlerta) : void
+  }
+  interface ObservadorAlerta <<Observer>> #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+  class ObservadorBandeja #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+  class ObservadorCorreoInterno #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+  class EventoAlerta <<datos>> #E5F4EE {
+    + id : String
+    + tipo : String
+    + fecha : DateTime
+    + mensaje : String
+    + prioridad : String
+  }
+  class ServicioEnvios #E5F4EE {
+    + registrarRebote(idProveedor : String, motivo : String) : void
+    + reenviarFactura(factura : Factura, destinatarios : List<Contacto>, actor : Usuario) : Envio
+  }
+  interface IEnvio <<puerto de correo>> #E5F4EE {
+    + enviar(destinatario : String, asunto : String, cuerpo : String) : void
+  }
+}
+
+package "Generación de informes" {
+  class ServicioInformes #E5F4EE {
+    + exportar(solicitante : Usuario, tipo : String, filtros : Filtros, formato : String) : Exportacion
+    + regenerar(solicitante : Usuario, exportacion : Exportacion) : Exportacion
+  }
+  interface FormateadorInforme <<Strategy>> #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+  class FormateadorCSV #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+  class FormateadorPDF #E5F4EE {
+    + formatear(datos : DatosInforme) : Archivo
+  }
+}
+
+' === Template Method · CU-08
+ImportadorClientesCSV --|> ImportadorCSV
+ImportadorHistoricoFacturasCSV --|> ImportadorCSV
+ImportadorCSV ..> PrevisualizacionCSV : prepara y consume >
+ImportadorCSV ..> Importacion : registra resultado >
+ImportadorClientesCSV ..> Cliente : importa >
+ImportadorHistoricoFacturasCSV ..> Factura : importa como migrada >
+
+' === Adapter · CU-28, CU-29, CU-30
+ServicioCobros ..> IPagos : usa según el origen >
+IPagos ..> MovimientoCobro : devuelve >
+AdaptadorStripe ..|> IPagos
+AdaptadorRevolut ..|> IPagos
+AdaptadorExtractoBancario ..|> IPagos
+AdaptadorStripe ..> PasarelaStripe : traduce avisos >
+AdaptadorRevolut ..> FormatoRevolut : traduce movimientos >
+AdaptadorExtractoBancario ..> FormatoExtractoBancario : traduce movimientos >
+ServicioCobros ..> Cobro : registra >
+ServicioCobros ..> Conciliacion : aplica >
+ServicioCobros ..> Factura : consulta y actualiza >
+
+' === Observer · R2, CU-26, CU-30, CU-31
+ServicioCobros ..> IAlerta : publica hechos de cobro >
+ServicioEnvios ..> IAlerta : publica rebotes >
+ServicioEnvios ..> Envio : registra rebote >
+PublicadorAlertas ..|> IAlerta
+PublicadorAlertas "1" --> "0..*" ObservadorAlerta : suscriptores >
+ObservadorBandeja ..|> ObservadorAlerta
+ObservadorCorreoInterno ..|> ObservadorAlerta
+IAlerta ..> EventoAlerta : recibe >
+ObservadorAlerta ..> EventoAlerta : consume >
+EventoAlerta "0..*" --> "1..*" Usuario : destinatarios resueltos >
+EventoAlerta "0..*" --> "0..1" Factura : se refiere a >
+ObservadorBandeja ..> Notificacion : crea >
+ObservadorCorreoInterno ..> Configuracion : consulta canal >
+ObservadorCorreoInterno ..> IEnvio : envía correo interno >
+
+' === Strategy · CU-39, CU-40
+ProgramacionInforme ..> ServicioInformes : reutiliza exportación >
+ServicioInformes ..> Exportacion : genera con datos autorizados >
+ServicioInformes ..> FormateadorInforme : selecciona por formato >
+Exportacion ..> FormateadorInforme : delega escritura >
+FormateadorCSV ..|> FormateadorInforme
+FormateadorPDF ..|> FormateadorInforme
+
+package "Estados de factura" {
+  enum EventoFactura #E5F4EE {
+    RETENER
+    APROBAR
+    RECHAZAR
+    EMITIR
+    ENVIAR
+    NO_NOTIFICAR
+    VENCER
+    SALDAR
+    REABRIR_POR_REVERSION
+    RECTIFICAR
+    ANULAR
+  }
+  interface EstadoFacturaOperativo <<State>> #E5F4EE {
+    + siguiente(evento : EventoFactura, factura : Factura, estadoPrevio : EstadoFactura [0..1]) : EstadoFactura
+  }
+  class ResolutorEstadoFactura #E5F4EE {
+    + resolver(estado : EstadoFactura) : EstadoFacturaOperativo
+  }
+  class FacturaBorrador #E5F4EE
+  class FacturaPendienteAprobacion #E5F4EE
+  class FacturaAprobada #E5F4EE
+  class FacturaEmitida #E5F4EE
+  class FacturaEnviada #E5F4EE
+  class FacturaNoNotificada #E5F4EE
+  class FacturaVencida #E5F4EE
+  class FacturaPagada #E5F4EE
+  class FacturaRectificada #E5F4EE
+  class FacturaAnulada #E5F4EE
+}
+
+package "Acciones masivas" {
+  class EjecutorAccionMasiva <<Invoker>> #E5F4EE {
+    + preparar(actor : Usuario, comandos : List<ComandoAccion>) : AccionMasivaPreparada
+    + ejecutarConfirmada(actor : Usuario, seleccion : AccionMasivaPreparada) : ResultadoAccionMasiva
+  }
+  class AccionMasivaPreparada #E5F4EE {
+    - id : String
+    - confirmada : Boolean
+    + confirmar(actor : Usuario) : void
+  }
+  interface ComandoAccion <<Command>> #E5F4EE {
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+  class ReenviarFacturaCommand #E5F4EE {
+    - destinatarios : List<Contacto>
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+  class PriorizarIncidenciaCommand #E5F4EE {
+    - prioridad : PrioridadIncidencia
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+  class ResultadoAccionMasiva #E5F4EE {
+    + procesadas : Integer
+    + fallidas : Integer
+    + motivos : List<ResultadoAccion>
+  }
+}
+
+package "Creación de borradores" {
+  abstract class CreadorFactura <<Factory Method>> #E5F4EE {
+    + preparar(datos : DatosBorrador) : Factura
+    # crearFactura(datos : DatosBorrador) : Factura {abstract}
+  }
+  class CreadorFacturaPuntual #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+  class CreadorFacturaRecurrente #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+  class CreadorFacturaProrrateo #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : Factura
+  }
+  class CreadorFacturaRectificativa #E5F4EE {
+    # crearFactura(datos : DatosBorrador) : FacturaRectificativa
+  }
+}
+
+package "Acceso a la configuración vigente" {
+  class GestorConfiguracion <<Singleton>> #E5F4EE {
+    - {static} unicaInstancia : GestorConfiguracion
+    - GestorConfiguracion(repositorio : RepositorioConfiguracion)
+    + {static} inicializar(repositorio : RepositorioConfiguracion) : void
+    + {static} instancia() : GestorConfiguracion
+    + vigente() : Configuracion
+    + publicar(nueva : Configuracion, actor : Usuario) : Configuracion
+  }
+  interface RepositorioConfiguracion #E5F4EE {
+    + obtenerVigente() : Configuracion
+    + publicarConAuditoria(nueva : Configuracion, registro : RegistroAuditoria) : void
+  }
+}
+
+' === State
+Factura ..> ResolutorEstadoFactura : selecciona por estado >
+Factura ..> EstadoFacturaOperativo : delega la transición >
+ResolutorEstadoFactura ..> EstadoFacturaOperativo : devuelve >
+EstadoFacturaOperativo ..> EventoFactura : recibe >
+EstadoFacturaOperativo ..> EstadoFactura : devuelve >
+FacturaBorrador ..|> EstadoFacturaOperativo
+FacturaPendienteAprobacion ..|> EstadoFacturaOperativo
+FacturaAprobada ..|> EstadoFacturaOperativo
+FacturaEmitida ..|> EstadoFacturaOperativo
+FacturaEnviada ..|> EstadoFacturaOperativo
+FacturaNoNotificada ..|> EstadoFacturaOperativo
+FacturaVencida ..|> EstadoFacturaOperativo
+FacturaPagada ..|> EstadoFacturaOperativo
+FacturaRectificada ..|> EstadoFacturaOperativo
+FacturaAnulada ..|> EstadoFacturaOperativo
+
+' === Command
+EjecutorAccionMasiva ..> AccionMasivaPreparada : prepara y ejecuta >
+EjecutorAccionMasiva ..> ResultadoAccionMasiva : devuelve >
+AccionMasivaPreparada "1" *-- "1..*" ComandoAccion : selección >
+AccionMasivaPreparada "0..*" --> "1" Usuario : solicitada por >
+ReenviarFacturaCommand ..|> ComandoAccion
+PriorizarIncidenciaCommand ..|> ComandoAccion
+ReenviarFacturaCommand "0..*" --> "1" Factura : factura seleccionada >
+ReenviarFacturaCommand ..> ServicioEnvios : reenvía >
+PriorizarIncidenciaCommand "0..*" --> "1" Incidencia : actualiza prioridad >
+
+' === Factory Method
+CreadorFacturaPuntual --|> CreadorFactura
+CreadorFacturaRecurrente --|> CreadorFactura
+CreadorFacturaProrrateo --|> CreadorFactura
+CreadorFacturaRectificativa --|> CreadorFactura
+CreadorFactura ..> Factura : prepara borrador >
+CreadorFacturaRectificativa ..> FacturaRectificativa : crea >
+CreadorFacturaRecurrente ..> Suscripcion : usa cuota vigente >
+CreadorFacturaProrrateo ..> Suscripcion : usa prorrateo >
+
+' === Singleton
+GestorConfiguracion "1" --> "1" RepositorioConfiguracion : consulta y publica >
+GestorConfiguracion ..> Configuracion : devuelve la versión vigente >
+RepositorioConfiguracion ..> Configuracion : persiste versiones >
+RepositorioConfiguracion ..> RegistroAuditoria : registra la publicación >
+ObservadorCorreoInterno ..> GestorConfiguracion : obtiene configuración vigente >
+
+
+note bottom of EstadoFacturaOperativo
+  Solo acepta transiciones válidas en el estado actual.
+  RETENER: borrador → pendiente; APROBAR: pendiente → aprobada.
+  RECHAZAR: pendiente → borrador; EMITIR: borrador o aprobada → emitida.
+  VENCER: enviada o no notificada → vencida, si hay saldo y pasó el plazo.
+  SALDAR: tras una conciliación validada que cubre todo el pendiente.
+  Si se revierte, se restaura el estado anterior cuando vuelve a haber saldo.
+  Rectificar o anular la original requiere emitir antes su rectificativa.
+end note
+note right of Factura
+  Se persiste el enum EstadoFactura.
+  La factura resuelve el comportamiento al cargar y tras cada transición.
+  Los requisitos de emisión, conciliación y auditoría se validan
+  en el flujo de negocio. Migrada e incobrable siguen siendo marcas.
+end note
+
+note bottom of EjecutorAccionMasiva
+  Prepara la selección con su solicitante y exige confirmación.
+  Revalida permisos y estado por elemento al ejecutar.
+  Registra éxitos y fallos con su motivo y continúa con el resto.
+  La confirmación identifica una ejecución para evitar repetir efectos.
+end note
+note right of ReenviarFacturaCommand
+  Aplica las validaciones de CU-21 y registra un nuevo Envio
+  sobre la factura existente. Respeta los destinatarios confirmados.
+end note
+
+note bottom of CreadorFactura
+  preparar() valida los datos de entrada y llama al método de creación.
+  Puntual, recurrente y prorrateo construyen Factura con su TipoFactura.
+  La rectificativa es el subtipo FacturaRectificativa y enlaza su original.
+  Los creadores devuelven un borrador, que sigue los controles de
+  aprobación y emisión, numeración, firma y almacenamiento de CU-17.
+end note
+note bottom of CreadorFacturaRecurrente
+  La generación valida la suscripción activa
+  y evita duplicados por suscripción y periodo (CU-16).
+end note
+
+note bottom of GestorConfiguracion
+  Una instancia del gestor por proceso, inicializada al arrancar.
+  Consulta la versión vigente en el repositorio compartido.
+  Publicar requiere permiso de superadministrador y validación.
+  Cada publicación añade versión y auditoría en la misma operación.
+  Las versiones anteriores se conservan (FR27).
+end note
+
+legend bottom
+  Azul: dominio de la Entrega 2. Verde: clases de diseño de la Entrega 3.
+  Las vistas 1 a 5 y los ocho diagramas de patrones forman parte del mismo modelo.
+endlegend
+@enduml

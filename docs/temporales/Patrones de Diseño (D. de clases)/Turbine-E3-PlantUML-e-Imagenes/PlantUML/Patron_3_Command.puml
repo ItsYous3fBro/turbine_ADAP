@@ -1,0 +1,71 @@
+@startuml
+title Command · Acciones masivas · CU-35
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EFEFEF
+  BorderColor<<ref>> #999999
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> stereotype
+hide <<ref>> circle
+
+package "Preparación, confirmación y ejecución" {
+class EjecutorAccionMasiva <<Invoker>> #E5F4EE {
+    + preparar(actor : Usuario, comandos : List<ComandoAccion>) : AccionMasivaPreparada
+    + ejecutarConfirmada(actor : Usuario, seleccion : AccionMasivaPreparada) : ResultadoAccionMasiva
+  }
+class AccionMasivaPreparada #E5F4EE {
+    - id : String
+    - confirmada : Boolean
+    + confirmar(actor : Usuario) : void
+  }
+interface ComandoAccion <<Command>> #E5F4EE {
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+class ReenviarFacturaCommand #E5F4EE {
+    - destinatarios : List<Contacto>
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+class PriorizarIncidenciaCommand #E5F4EE {
+    - prioridad : PrioridadIncidencia
+    + ejecutar(actor : Usuario) : ResultadoAccion
+  }
+class ResultadoAccionMasiva #E5F4EE {
+    + procesadas : Integer
+    + fallidas : Integer
+    + motivos : List<ResultadoAccion>
+  }
+}
+class Factura <<ref>>
+class Incidencia <<ref>>
+class ServicioEnvios <<ref>>
+class Usuario <<ref>>
+Factura "0..*" --> "0..1" Usuario : creada por >
+Incidencia "0..*" --> "0..1" Factura : afecta a >
+Incidencia "0..*" --> "1" Usuario : responsable >
+EjecutorAccionMasiva ..> AccionMasivaPreparada : prepara y ejecuta >
+EjecutorAccionMasiva ..> ResultadoAccionMasiva : devuelve >
+AccionMasivaPreparada "1" *-- "1..*" ComandoAccion : selección >
+AccionMasivaPreparada "0..*" --> "1" Usuario : solicitada por >
+ReenviarFacturaCommand ..|> ComandoAccion
+PriorizarIncidenciaCommand ..|> ComandoAccion
+ReenviarFacturaCommand "0..*" --> "1" Factura : factura seleccionada >
+ReenviarFacturaCommand ..> ServicioEnvios : reenvía >
+PriorizarIncidenciaCommand "0..*" --> "1" Incidencia : actualiza prioridad >
+note bottom of EjecutorAccionMasiva
+  Prepara la selección con su solicitante y exige confirmación.
+  Revalida permisos y estado por elemento al ejecutar.
+  Registra éxitos y fallos con su motivo y continúa con el resto.
+  La confirmación identifica una ejecución para evitar repetir efectos.
+end note
+note right of ReenviarFacturaCommand
+  Aplica las validaciones de CU-21 y registra un nuevo Envio
+  sobre la factura existente. Respeta los destinatarios confirmados.
+end note
+@enduml

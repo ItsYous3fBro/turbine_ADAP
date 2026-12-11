@@ -1,0 +1,52 @@
+@startuml
+title Singleton · Acceso a la configuración vigente · CU-42
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EFEFEF
+  BorderColor<<ref>> #999999
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> stereotype
+hide <<ref>> circle
+
+package "Gestor y persistencia" {
+class GestorConfiguracion <<Singleton>> #E5F4EE {
+    - {static} unicaInstancia : GestorConfiguracion
+    - GestorConfiguracion(repositorio : RepositorioConfiguracion)
+    + {static} inicializar(repositorio : RepositorioConfiguracion) : void
+    + {static} instancia() : GestorConfiguracion
+    + vigente() : Configuracion
+    + publicar(nueva : Configuracion, actor : Usuario) : Configuracion
+  }
+interface RepositorioConfiguracion #E5F4EE {
+    + obtenerVigente() : Configuracion
+    + publicarConAuditoria(nueva : Configuracion, registro : RegistroAuditoria) : void
+  }
+}
+package "Consumidor de ejemplo" {
+class ObservadorCorreoInterno #E5F4EE {
+    + actualizar(evento : EventoAlerta) : void
+  }
+}
+class Configuracion <<ref>>
+class RegistroAuditoria <<ref>>
+ObservadorCorreoInterno ..> Configuracion : consulta canal >
+GestorConfiguracion "1" --> "1" RepositorioConfiguracion : consulta y publica >
+GestorConfiguracion ..> Configuracion : devuelve la versión vigente >
+RepositorioConfiguracion ..> Configuracion : persiste versiones >
+RepositorioConfiguracion ..> RegistroAuditoria : registra la publicación >
+ObservadorCorreoInterno ..> GestorConfiguracion : obtiene configuración vigente >
+note bottom of GestorConfiguracion
+  Una instancia del gestor por proceso, inicializada al arrancar.
+  Consulta la versión vigente en el repositorio compartido.
+  Publicar requiere permiso de superadministrador y validación.
+  Cada publicación añade versión y auditoría en la misma operación.
+  Las versiones anteriores se conservan (FR27).
+end note
+@enduml

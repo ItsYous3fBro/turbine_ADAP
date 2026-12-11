@@ -1,0 +1,94 @@
+@startuml
+title State · Ciclo de vida de una factura · CU-17 a CU-30
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EFEFEF
+  BorderColor<<ref>> #999999
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> stereotype
+hide <<ref>> circle
+
+package "Comportamiento por estado" {
+interface EstadoFacturaOperativo <<State>> #E5F4EE {
+    + siguiente(evento : EventoFactura, factura : Factura, estadoPrevio : EstadoFactura [0..1]) : EstadoFactura
+  }
+class ResolutorEstadoFactura #E5F4EE {
+    + resolver(estado : EstadoFactura) : EstadoFacturaOperativo
+  }
+class FacturaBorrador #E5F4EE
+class FacturaPendienteAprobacion #E5F4EE
+class FacturaAprobada #E5F4EE
+class FacturaEmitida #E5F4EE
+class FacturaEnviada #E5F4EE
+class FacturaNoNotificada #E5F4EE
+class FacturaVencida #E5F4EE
+class FacturaPagada #E5F4EE
+class FacturaRectificada #E5F4EE
+class FacturaAnulada #E5F4EE
+}
+package "Valores persistidos y eventos" {
+enum EstadoFactura {
+    BORRADOR
+    PENDIENTE_APROBACION
+    APROBADA
+    EMITIDA
+    ENVIADA
+    NO_NOTIFICADA
+    VENCIDA
+    PAGADA
+    RECTIFICADA
+    ANULADA
+  }
+enum EventoFactura #E5F4EE {
+    RETENER
+    APROBAR
+    RECHAZAR
+    EMITIR
+    ENVIAR
+    NO_NOTIFICAR
+    VENCER
+    SALDAR
+    REABRIR_POR_REVERSION
+    RECTIFICAR
+    ANULAR
+  }
+}
+class Factura <<ref>>
+Factura ..> ResolutorEstadoFactura : selecciona por estado >
+Factura ..> EstadoFacturaOperativo : delega la transición >
+ResolutorEstadoFactura ..> EstadoFacturaOperativo : devuelve >
+EstadoFacturaOperativo ..> EventoFactura : recibe >
+EstadoFacturaOperativo ..> EstadoFactura : devuelve >
+FacturaBorrador ..|> EstadoFacturaOperativo
+FacturaPendienteAprobacion ..|> EstadoFacturaOperativo
+FacturaAprobada ..|> EstadoFacturaOperativo
+FacturaEmitida ..|> EstadoFacturaOperativo
+FacturaEnviada ..|> EstadoFacturaOperativo
+FacturaNoNotificada ..|> EstadoFacturaOperativo
+FacturaVencida ..|> EstadoFacturaOperativo
+FacturaPagada ..|> EstadoFacturaOperativo
+FacturaRectificada ..|> EstadoFacturaOperativo
+FacturaAnulada ..|> EstadoFacturaOperativo
+note bottom of EstadoFacturaOperativo
+  Solo acepta transiciones válidas en el estado actual.
+  RETENER: borrador → pendiente; APROBAR: pendiente → aprobada.
+  RECHAZAR: pendiente → borrador; EMITIR: borrador o aprobada → emitida.
+  VENCER: enviada o no notificada → vencida, si hay saldo y pasó el plazo.
+  SALDAR: tras una conciliación validada que cubre todo el pendiente.
+  Si se revierte, se restaura el estado anterior cuando vuelve a haber saldo.
+  Rectificar o anular la original requiere emitir antes su rectificativa.
+end note
+note right of Factura
+  Se persiste el enum EstadoFactura.
+  La factura resuelve el comportamiento al cargar y tras cada transición.
+  Los requisitos de emisión, conciliación y auditoría se validan
+  en el flujo de negocio. Migrada e incobrable siguen siendo marcas.
+end note
+@enduml
