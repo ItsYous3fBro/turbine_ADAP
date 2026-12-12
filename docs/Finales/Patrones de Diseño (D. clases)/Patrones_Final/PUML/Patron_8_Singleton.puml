@@ -1,0 +1,57 @@
+@startuml Patron_8_Singleton
+title Patrón Singleton · acceso único a la configuración vigente (CU-42)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+class ProveedorConfiguracion <<Singleton>> #FFF1E8 {
+  - {static} instancia : ProveedorConfiguracion
+  - vigente : Configuracion
+  - ProveedorConfiguracion()
+  + {static} getInstancia() : ProveedorConfiguracion
+  + vigente() : Configuracion
+  + recargar() : void
+}
+interface RepositorioConfiguracion #FFF1E8 {
+  + vigenteEn(fecha : DateTime) : Configuracion
+  + guardarNuevaVersion(c : Configuracion) : void
+}
+class Configuracion <<ref>>
+ProveedorConfiguracion "1" --> "1" Configuracion : vigente >
+ProveedorConfiguracion --> "1" RepositorioConfiguracion : carga de >
+RepositorioConfiguracion ..> Configuracion : versiones >
+note right of ProveedorConfiguracion
+  Una sola instancia en toda la aplicación: todos los
+  componentes leen los mismos plazos, umbrales e impuestos.
+  La configuración está versionada (vigenteDesde): al guardar
+  una nueva en CU-42 se llama a recargar() y la anterior
+  se conserva en la base de datos.
+  Guardar una versión exige superadministrador,
+  se audita (R3) y nunca sobrescribe la anterior (FR27).
+  En Spring equivale a un bean de ámbito singleton.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

@@ -1,0 +1,130 @@
+@startuml Patron_3_Command
+title Patrón Command · operaciones retenidas y acciones masivas (CU-18, CU-19, CU-35)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+interface ComandoOperacion <<Command>> #FFF1E8 {
+  + ejecutar() : void
+  + descripcion() : String
+  + importe() : Decimal
+}
+class ComandoEmitirFactura <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoEmitirRectificativa <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoAplicarExcepcion <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoCambiarNivel <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoReenviarFactura <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoExportarFactura <<ConcreteCommand>> #FFF1E8 {
+  + ejecutar() : void
+}
+class ComandoPriorizarIncidencia <<ConcreteCommand>> #FFF1E8 {
+  - prioridad : PrioridadIncidencia
+  + ejecutar() : void
+}
+class SolicitudAprobacion <<Invoker>> {
+  - motivo : String
+  - estado : EstadoAprobacion
+  - fechaSolicitud : DateTime
+  - fechaResolucion : DateTime
+  - motivoDecision : String
+  + aprobar(aprobador : Usuario) : void
+  + rechazar(aprobador : Usuario, motivo : String) : void
+  + reasignar(aprobador : Usuario) : void
+}
+class AccionMasiva <<Invoker>> #FFF1E8 {
+  - confirmada : Boolean
+  + anadir(c : ComandoOperacion) : void
+  + confirmar(actor : Usuario) : void
+  + ejecutarTodas() : ResultadoAccionMasiva
+}
+class ResultadoAccionMasiva #FFF1E8 {
+  - procesadas : Integer
+  - fallidas : Integer
+  - motivos : List<String>
+}
+class Incidencia <<Receiver>>
+hide Incidencia members
+class FachadaFacturacion <<ref>>
+interface Aprobable <<ref>>
+class Factura <<Receiver>>
+class FacturaRectificativa <<Receiver>>
+class ExcepcionComercial <<Receiver>>
+class PropuestaCambioNivel <<Receiver>>
+class Usuario <<ref>>
+hide Factura members
+hide FacturaRectificativa members
+hide ExcepcionComercial members
+hide PropuestaCambioNivel members
+ComandoOperacion <|.. ComandoEmitirFactura
+ComandoOperacion <|.. ComandoEmitirRectificativa
+ComandoOperacion <|.. ComandoAplicarExcepcion
+ComandoOperacion <|.. ComandoCambiarNivel
+ComandoOperacion <|.. ComandoReenviarFactura
+ComandoOperacion <|.. ComandoExportarFactura
+ComandoOperacion <|.. ComandoPriorizarIncidencia
+AccionMasiva ..> ResultadoAccionMasiva : devuelve >
+AccionMasiva "0..*" --> "1" Usuario : solicitada por >
+ComandoPriorizarIncidencia --> "1" Incidencia : receptor >
+ComandoEmitirFactura ..> FachadaFacturacion : emite con (Facade) >
+ComandoEmitirRectificativa ..> FachadaFacturacion : rectifica con (Facade) >
+SolicitudAprobacion "0..*" --> "1" ComandoOperacion : retiene >
+AccionMasiva "1" o--> "1..*" ComandoOperacion : ejecuta >
+SolicitudAprobacion "0..*" --> "1" Usuario : creada por >
+ComandoEmitirFactura --> "1" Factura : receptor >
+ComandoEmitirRectificativa --> "1" FacturaRectificativa : receptor >
+ComandoAplicarExcepcion --> "1" ExcepcionComercial : receptor >
+ComandoCambiarNivel --> "1" PropuestaCambioNivel : receptor >
+ComandoReenviarFactura --> "1" Factura : receptor >
+ComandoExportarFactura --> "1" Factura : receptor >
+Factura ..|> Aprobable
+ExcepcionComercial ..|> Aprobable
+PropuestaCambioNivel ..|> Aprobable
+note right of SolicitudAprobacion
+  La operación sensible se guarda como comando y
+  NO se ejecuta hasta que otro administrador la aprueba:
+  aprobar() comprueba los cuatro ojos y llama a
+  comando.ejecutar() (acción diferida, CU-19).
+  rechazar() descarta el comando sin efectos (CU-18).
+end note
+note right of AccionMasiva
+  CU-35: la selección se convierte en una lista de
+  comandos y exige confirmar() antes de ejecutar.
+  Cada comando pasa las mismas comprobaciones que la
+  acción individual (P8); si uno falla se anota el
+  motivo y se sigue con el resto (ResultadoAccionMasiva).
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

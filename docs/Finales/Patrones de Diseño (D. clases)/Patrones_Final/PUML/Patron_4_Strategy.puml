@@ -1,0 +1,98 @@
+@startuml Patron_4_Strategy
+title Patrón Strategy · cálculo de la cuota y formato de exportación (CU-10, CU-16, CU-39)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+class Suscripcion <<Context>> {
+  - fechaInicio : Date
+  - fechaFin : Date
+  - estado : EstadoSuscripcion
+  + importeDelPeriodo(desde : Date, hasta : Date) : Decimal
+  ~ elegirEstrategia(desde : Date, hasta : Date) : EstrategiaCuota
+}
+interface EstrategiaCuota <<Strategy>> #FFF1E8 {
+  + calcular(s : Suscripcion, desde : Date, hasta : Date) : Decimal
+}
+class CuotaMensualCompleta <<ConcreteStrategy>> #FFF1E8 {
+  + calcular(s : Suscripcion, desde : Date, hasta : Date) : Decimal
+}
+class CuotaProrrateada <<ConcreteStrategy>> #FFF1E8 {
+  + calcular(s : Suscripcion, desde : Date, hasta : Date) : Decimal
+}
+class CuotaConExcepcion <<ConcreteStrategy>> #FFF1E8 {
+  - base : EstrategiaCuota
+  + calcular(s : Suscripcion, desde : Date, hasta : Date) : Decimal
+}
+class NivelTarifa <<ref>>
+class ExcepcionComercial <<ref>>
+Suscripcion "0..*" --> "1" NivelTarifa : tarifa >
+Suscripcion ..> EstrategiaCuota : usa >
+EstrategiaCuota <|.. CuotaMensualCompleta
+EstrategiaCuota <|.. CuotaProrrateada
+EstrategiaCuota <|.. CuotaConExcepcion
+CuotaConExcepcion --> "1" EstrategiaCuota : base >
+CuotaConExcepcion ..> ExcepcionComercial : aplica >
+note bottom of CuotaProrrateada
+  Alta a mitad de mes (CU-10):
+  cuota × días del periodo / días del mes,
+  redondeo al céntimo (P4, NFR9).
+end note
+note bottom of CuotaConExcepcion
+  Descuento o ajuste aprobado (FR10):
+  calcula con la estrategia base y aplica la excepción.
+end note
+
+class Exportacion <<Context>> {
+  - tipoInforme : String
+  - formato : String
+  - fechaGeneracion : DateTime
+  + generar(datos : List<FilaInforme>) : Archivo
+}
+interface FormatoExportacion <<Strategy>> #FFF1E8 {
+  + generar(datos : List<FilaInforme>) : Archivo
+  + extension() : String
+}
+class ExportacionCSV <<ConcreteStrategy>> #FFF1E8 {
+  + generar(datos : List<FilaInforme>) : Archivo
+}
+class ExportacionPDF <<ConcreteStrategy>> #FFF1E8 {
+  + generar(datos : List<FilaInforme>) : Archivo
+}
+class ExportacionPaqueteZIP <<ConcreteStrategy>> #FFF1E8 {
+  + generar(datos : List<FilaInforme>) : Archivo
+}
+Exportacion "0..*" --> "1" FormatoExportacion : formato >
+FormatoExportacion <|.. ExportacionCSV
+FormatoExportacion <|.. ExportacionPDF
+FormatoExportacion <|.. ExportacionPaqueteZIP
+note bottom of ExportacionCSV
+  CU-39: CSV en UTF-8 o PDF. CU-40: paquete ZIP
+  para la gestoría (FR25). Añadir otro formato
+  no cambia Exportacion.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

@@ -1,0 +1,83 @@
+@startuml Patron_1c_StateSuscripcion
+title Patrón State · estados de la suscripción (CU-09, CU-10, CU-16, CU-36)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+class Suscripcion <<Context>> {
+  - estado : EstadoSuscripcion
+  - estadoActual : EstadoDeSuscripcion
+  + activar() : void
+  + pausar(hasta : Date, motivo : String) : void
+  + reactivar() : void
+  + cancelar() : void
+  + admiteFacturacion() : Boolean
+  ~ cambiarEstado(nuevo : EstadoDeSuscripcion) : void
+}
+abstract class EstadoDeSuscripcion <<State>> #FFF1E8 {
+  + {abstract} nombre() : EstadoSuscripcion
+  + activar(s : Suscripcion) : void
+  + pausar(s : Suscripcion, hasta : Date, motivo : String) : void
+  + reactivar(s : Suscripcion) : void
+  + cancelar(s : Suscripcion) : void
+  + admiteFacturacion() : Boolean
+}
+class EstadoProgramada <<ConcreteState>> #FFF1E8 {
+  + activar(s : Suscripcion) : void
+  + cancelar(s : Suscripcion) : void
+}
+class EstadoActiva <<ConcreteState>> #FFF1E8 {
+  + pausar(s : Suscripcion, hasta : Date, motivo : String) : void
+  + cancelar(s : Suscripcion) : void
+  + admiteFacturacion() : Boolean
+}
+class EstadoPausada <<ConcreteState>> #FFF1E8 {
+  + reactivar(s : Suscripcion) : void
+  + cancelar(s : Suscripcion) : void
+}
+class EstadoCancelada <<ConcreteState>> #FFF1E8
+enum EstadoSuscripcion <<ref>>
+abstract class ProcesoProgramado <<ref>>
+Suscripcion "1" o--> "1" EstadoDeSuscripcion : estadoActual >
+EstadoDeSuscripcion <|-- EstadoProgramada
+EstadoDeSuscripcion <|-- EstadoActiva
+EstadoDeSuscripcion <|-- EstadoPausada
+EstadoDeSuscripcion <|-- EstadoCancelada
+EstadoDeSuscripcion ..> EstadoSuscripcion : nombre() >
+ProcesoProgramado ..> Suscripcion : admiteFacturacion() (CU-16) >
+note right of EstadoDeSuscripcion
+  Mismo esquema que la factura: por defecto cada
+  operación se rechaza y cada estado redefine solo
+  sus transiciones. PROGRAMADA → ACTIVA (activar, CU-10);
+  ACTIVA ⇄ PAUSADA (pausar / reactivar, CU-09, CU-36);
+  cualquiera → CANCELADA (cancelar, baja CU-07).
+end note
+note bottom of EstadoActiva
+  Solo una suscripción activa
+  se factura el día 1 (CU-16).
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

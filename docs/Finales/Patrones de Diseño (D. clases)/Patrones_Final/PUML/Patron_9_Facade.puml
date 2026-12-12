@@ -1,0 +1,76 @@
+@startuml Patron_9_Facade
+title Patrón Facade · emisión de facturas y cobros tras las interfaces IFacturacion e ICobros (CU-17, CU-24, CU-29, CU-30)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+interface IFacturacion <<componente>>
+interface ICobros <<componente>>
+class FachadaFacturacion <<Facade>> #FFF1E8 {
+  + emitirFactura(f : Factura, u : Usuario) : DocumentoFactura
+  + rectificarFactura(original : Factura, motivo : String, u : Usuario) : FacturaRectificativa
+  + cerrarPeriodo(p : PeriodoFacturacion, u : Usuario) : void
+}
+class FachadaCobros <<Facade>> #FFF1E8 {
+  + registrarYConciliar(c : Cobro, f : Factura, importe : Decimal, u : Usuario) : Conciliacion
+  + revertirConciliacion(c : Conciliacion, motivo : String, u : Usuario) : void
+}
+class Cliente <<ref>>
+class PeriodoFacturacion <<ref>>
+class SerieFacturacion <<ref>>
+class Factura <<ref>>
+class DocumentoFactura <<ref>>
+class Envio <<ref>>
+class Cobro <<ref>>
+class Conciliacion <<ref>>
+class PublicadorEventos <<ref>>
+IFacturacion <|.. FachadaFacturacion
+ICobros <|.. FachadaCobros
+FachadaFacturacion ..> Cliente : 1 valida datos fiscales >
+FachadaFacturacion ..> PeriodoFacturacion : 2 comprueba que está abierto >
+FachadaFacturacion ..> SerieFacturacion : 3 siguienteNumero() >
+FachadaFacturacion ..> Factura : 4 emitir(numero) >
+FachadaFacturacion ..> DocumentoFactura : 5 genera y firma el PDF >
+FachadaFacturacion ..> Envio : 6 solicita el envío (CU-20) >
+FachadaFacturacion ..> PublicadorEventos : publica >
+FachadaCobros ..> Cobro : aplica el importe >
+FachadaCobros ..> Conciliacion : crea / revierte >
+FachadaCobros ..> Factura : registrarPago() / revertirPago() >
+note right of FachadaFacturacion
+  Una operación = una transacción (NFR7). Si un paso
+  falla (por ejemplo, el estado no admite emitir), se
+  deshace todo y la serie no pierde el número (FR14).
+  Las reglas de cada paso siguen en su clase: la
+  fachada solo coordina. La usan la WebApi, los
+  comandos (Command) y los procesos (Template Method).
+end note
+note bottom of FachadaCobros
+  CU-29 y CU-30: la conciliación y el pago
+  de la factura se confirman juntos o no
+  se confirma ninguno.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

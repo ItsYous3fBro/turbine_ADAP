@@ -1,0 +1,112 @@
+@startuml DiagramaClases_5_VistaPatrones
+title Diagrama de clases · 5 · Vista de los patrones de diseño (mapa: dónde se engancha cada patrón)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 35
+skinparam ranksep 60
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<patron>> #FFF1E8
+  BorderColor<<patron>> #D9772E
+}
+hide members
+hide <<patron>> stereotype
+left to right direction
+
+package "Modelo de la entrega 2 (clases afectadas)" {
+  class Factura
+  class FacturaRectificativa
+  class SolicitudAprobacion
+  interface Aprobable
+  class Suscripcion
+  class Exportacion
+  class Cobro
+  class Envio
+  class Usuario
+  class Notificacion
+  class RegistroAuditoria
+  class EjecucionProceso
+  class Configuracion
+  class Importacion
+  class DocumentoFactura
+  abstract class TokenTemporal
+  class Conciliacion
+}
+package "Comportamiento" #FFFAF5 {
+  abstract class EstadoDeFactura <<patron>>
+  abstract class EstadoDeSuscripcion <<patron>>
+  note right of EstadoDeFactura : <b>State</b> · 10 estados de la factura (R4)\ny 4 de la suscripción
+  class PublicadorEventos <<patron>>
+  interface ObservadorEventos <<patron>>
+  note right of ObservadorEventos : <b>Observer</b> · notificaciones (bandeja y correo),\nauditoría, recordatorios y bajas pendientes
+  interface ComandoOperacion <<patron>>
+  class AccionMasiva <<patron>>
+  note right of ComandoOperacion : <b>Command</b> · emitir, rectificar, aplicar\nexcepción, cambiar nivel, reenviar, exportar,\npriorizar incidencia
+  interface EstrategiaCuota <<patron>>
+  interface FormatoExportacion <<patron>>
+  note right of EstrategiaCuota : <b>Strategy</b> · cuota completa, prorrateada,\ncon excepción · CSV, PDF y paquete ZIP
+  abstract class ProcesoProgramado <<patron>>
+  abstract class ImportadorCSV <<patron>>
+  note right of ProcesoProgramado : <b>Template Method</b> · procesos del Planificador\ne importación CSV (clientes e histórico)
+}
+package "Estructurales" #FFFAF5 {
+  interface IPagos <<patron>>
+  interface IEnvio <<patron>>
+  interface IMovimientosBancarios <<patron>>
+  interface IIdentidad <<patron>>
+  note right of IIdentidad : <b>Adapter</b> · Stripe, extractos Revolut y\nde otros bancos, correo SMTP, Microsoft
+  class FachadaFacturacion <<patron>>
+  class FachadaCobros <<patron>>
+  note right of FachadaFacturacion : <b>Facade</b> · emisión y cobros en una\ntransacción (IFacturacion, ICobros)
+  class ProxyDocumentoFactura <<patron>>
+  interface IAccesoDocumento <<patron>>
+  note right of ProxyDocumentoFactura : <b>Proxy</b> · acceso protegido al PDF\n(sesión, permisos, enlace temporal)
+}
+package "Creacionales" #FFFAF5 {
+  abstract class CreadorFactura <<patron>>
+  abstract class FabricaToken <<patron>>
+  note right of CreadorFactura : <b>Factory Method</b> · facturas (puntual, recurrente,\nprorrateo, rectificativa) y tokens
+  class ProveedorConfiguracion <<patron>>
+  note right of ProveedorConfiguracion : <b>Singleton</b>
+}
+Factura o--> EstadoDeFactura
+Factura ..> PublicadorEventos
+Cobro ..> PublicadorEventos
+PublicadorEventos o--> ObservadorEventos
+ObservadorEventos ..> Notificacion
+ObservadorEventos ..> RegistroAuditoria
+SolicitudAprobacion --> ComandoOperacion
+SolicitudAprobacion --> Aprobable
+AccionMasiva o--> ComandoOperacion
+ComandoOperacion --> Aprobable
+Factura ..|> Aprobable
+Suscripcion ..> EstrategiaCuota
+Exportacion --> FormatoExportacion
+ProcesoProgramado ..> EjecucionProceso
+Cobro ..> IPagos
+Cobro ..> IMovimientosBancarios
+Envio ..> IEnvio
+Usuario ..> IIdentidad
+CreadorFactura ..> Factura
+CreadorFactura ..> FacturaRectificativa
+FacturaRectificativa --|> Factura
+CreadorFactura ..> EstrategiaCuota
+ProveedorConfiguracion --> Configuracion
+Suscripcion o--> EstadoDeSuscripcion
+ImportadorCSV ..> Importacion
+FachadaFacturacion ..> Factura
+FachadaCobros ..> Conciliacion
+ComandoOperacion ..> FachadaFacturacion
+ProxyDocumentoFactura ..|> IAccesoDocumento
+DocumentoFactura ..|> IAccesoDocumento
+ProxyDocumentoFactura --> DocumentoFactura
+FabricaToken ..> TokenTemporal
+legend right
+  <b>Leyenda</b>
+  Naranja = clases nuevas de los patrones (solo el rol principal;
+  el detalle de cada patrón está en los diagramas Patron_1 a Patron_10)
+  Azul = clases del diagrama de la entrega 2 a las que se engancha
+endlegend
+@enduml

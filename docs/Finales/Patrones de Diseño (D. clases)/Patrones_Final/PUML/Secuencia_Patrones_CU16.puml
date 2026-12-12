@@ -1,0 +1,46 @@
+@startuml Secuencia_Patrones_CU16
+title Cómo colaboran los patrones · CU-16 facturación recurrente (Template Method + Factory Method + Strategy + Facade + State)
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam participant {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+}
+actor "Temporizador\n(Planificador)" as T
+participant ":FacturacionRecurrente\n«ConcreteClass»" as P
+participant ":EjecucionProceso" as Ej
+participant ":CreadorFacturaRecurrente\n«ConcreteCreator»" as C
+participant ":Suscripcion\n«Context»" as S
+participant ":CuotaConExcepcion\n«ConcreteStrategy»" as E
+participant ":FachadaFacturacion\n«Facade»" as Fac
+
+T -> P : ejecutar()   «método plantilla»
+activate P
+P -> Ej : registrar inicio
+P -> P : seleccionarElementos()\n→ suscripciones con admiteFacturacion() (State)\nsin factura en el periodo
+loop por cada suscripción (cada una en su propia transacción)
+  P -> P : procesarElemento(s)
+  activate P
+  P -> C : preparar(datos de la suscripción)
+  activate C
+  C -> C : crearFactura()   «método fábrica»\n→ Factura RECURRENTE (BORRADOR)
+  C -> S : importeDelPeriodo(desde, hasta)
+  activate S
+  S -> S : elegirEstrategia()\n(excepción comercial vigente → CuotaConExcepcion)
+  S -> E : calcular(s, desde, hasta)
+  E -> E : base CuotaMensualCompleta (149,00 €)\ny aplica el 10 % de descuento
+  E --> S : 134,10 €
+  S --> C : 134,10 €
+  deactivate S
+  C --> P : factura en borrador
+  deactivate C
+  P -> Fac : emitirFactura(f)\n→ Factura.emitir(numero) → EstadoBorrador.emitir() (State)
+  alt la emisión falla (datos fiscales, E2)
+    P -> P : alFallarElemento(s, error)\n→ se deshace solo esta factura y se sigue
+  end
+  deactivate P
+end
+P -> Ej : registrar fin (completa / incompleta)
+P -> P : alFinalizar()   «gancho»\n→ periodo INCOMPLETO si hubo fallos
+deactivate P
+@enduml

@@ -1,0 +1,80 @@
+@startuml Patron_10_Proxy
+title Patrón Proxy (de protección) · acceso al PDF de la factura (CU-25, FR17, NFR4, NFR5)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+interface IAccesoDocumento <<Subject>> #FFF1E8 {
+  + descargar() : Archivo
+}
+class ProxyDocumentoFactura <<Proxy>> #FFF1E8 {
+  - sesion : Sesion [0..1]
+  - token : String [0..1]
+  + descargar() : Archivo
+  - autorizado() : Boolean
+}
+class DocumentoFactura <<RealSubject>> {
+  - rutaLocal : String
+  - rutaNube : String
+  - huella : String
+  - firmado : Boolean
+  - creadoEn : DateTime
+  + descargar() : Archivo
+  + generarEnlaceTemporal() : String
+}
+class ControlAccesoRBAC #FFF1E8 {
+  + puedeAcceder(u : Usuario, c : Cliente) : Boolean
+  + verificarCredencialAPI(clave : String) : Boolean
+}
+class Sesion <<ref>>
+class Usuario <<ref>>
+class Cliente <<ref>>
+class Delegacion <<ref>>
+class CredencialAPI <<ref>>
+IAccesoDocumento <|.. ProxyDocumentoFactura
+IAccesoDocumento <|.. DocumentoFactura
+ProxyDocumentoFactura --> "1" DocumentoFactura : delega si autoriza >
+ProxyDocumentoFactura ..> ControlAccesoRBAC : consulta >
+ProxyDocumentoFactura ..> Sesion : comprueba vigencia >
+ControlAccesoRBAC ..> Usuario : rol >
+ControlAccesoRBAC ..> Delegacion : cartera delegada >
+ControlAccesoRBAC ..> CredencialAPI : clave de la API >
+ControlAccesoRBAC ..> Cliente : cliente pedido >
+note right of ProxyDocumentoFactura
+  Misma interfaz que el documento real: quien
+  descarga no sabe que hay un intermediario.
+  Antes de delegar comprueba que la sesión sigue
+  activa (30 min, NFR5) y que el usuario puede ver
+  ese cliente (FR2), o que el enlace temporal no ha
+  caducado (15 min, NFR4). Si no, deniega (E1).
+end note
+note bottom of ControlAccesoRBAC
+  Punto único de autorización (R1, FR2) para
+  la web y la API; lo usan el proxy y los
+  demás componentes.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

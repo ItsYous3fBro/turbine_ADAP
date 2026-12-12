@@ -1,0 +1,63 @@
+@startuml Secuencia_Patrones_CU19
+title Cómo colaboran los patrones · CU-19 aprobar una factura retenida (Command + Facade + State + Observer)
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam participant {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+}
+actor "Administrador\n(distinto del creador)" as Admin
+participant ":SolicitudAprobacion\n«Invoker»" as Sol
+participant ":ComandoEmitirFactura\n«ConcreteCommand»" as Cmd
+participant ":FachadaFacturacion\n«Facade»" as Fac
+participant ":Factura\n«Context / Receiver»" as F
+participant ":EstadoAprobada\n«ConcreteState»" as EA
+participant ":SerieFacturacion" as Serie
+participant ":PublicadorEventos\n«Subject»" as Pub
+participant ":RegistradorAuditoria\n«Observer»" as Aud
+participant ":NotificadorInterno\n«Observer»" as Not
+
+Admin -> Sol : aprobar(admin)
+activate Sol
+Sol -> Sol : comprobar cuatro ojos\n(admin ≠ creador, FR16)
+Sol -> Pub : publicar(APROBACION_RESUELTA)
+activate Pub
+Pub -> Aud : actualizar(evento)
+Pub -> Not : actualizar(evento)\n→ avisa al creador (R2)
+deactivate Pub
+Sol -> Cmd : ejecutar()
+activate Cmd
+Cmd -> Fac : emitirFactura(f, admin)
+activate Fac
+note right of Fac : una sola transacción (NFR7)
+Fac -> Fac : datos fiscales completos\ny periodo abierto
+Fac -> Serie : siguienteNumero()
+Serie --> Fac : F2026-0042
+Fac -> F : emitir("F2026-0042")
+activate F
+F -> EA : emitir(this)
+activate EA
+EA -> F : cambiarEstado(EstadoEmitida)
+deactivate EA
+F --> Fac
+deactivate F
+Fac -> Fac : genera y firma el PDF\n(DocumentoFactura)
+Fac -> Pub : publicar(FACTURA_EMITIDA)
+activate Pub
+Pub -> Aud : actualizar(evento)\n→ RegistroAuditoria (R3)
+Pub -> Not : actualizar(evento)
+deactivate Pub
+Fac --> Cmd
+deactivate Fac
+Cmd --> Sol
+deactivate Cmd
+Sol --> Admin : operación aprobada y emitida
+deactivate Sol
+note over F, EA
+  Si la factura estuviera en otro estado (p. ej. Borrador),
+  ese estado no admitiría la operación: State impide
+  transiciones ilegales sin ningún if en Factura, y la
+  fachada deshace la transacción: la serie no pierde
+  el número (FR14).
+end note
+@enduml

@@ -1,0 +1,114 @@
+@startuml Patron_7_FactoryMethod
+title Patrón Factory Method · creación de facturas (CU-10, CU-15, CU-16, CU-22) y de tokens (CU-02, CU-03)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+abstract class CreadorFactura <<Creator>> #FFF1E8 {
+  + preparar(datos : DatosFactura) : Factura
+  # {abstract} crearFactura(datos : DatosFactura) : Factura
+  # {abstract} crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaPuntual <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaRecurrente <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorFacturaProrrateo <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class CreadorRectificativa <<ConcreteCreator>> #FFF1E8 {
+  # crearFactura(datos : DatosFactura) : Factura
+  # crearLineas(f : Factura, datos : DatosFactura) : void
+}
+class Factura <<Product>>
+class FacturaRectificativa <<ConcreteProduct>>
+hide Factura members
+hide FacturaRectificativa members
+interface EstrategiaCuota <<ref>>
+CreadorFactura <|-- CreadorFacturaPuntual
+CreadorFactura <|-- CreadorFacturaRecurrente
+CreadorFactura <|-- CreadorFacturaProrrateo
+CreadorFactura <|-- CreadorRectificativa
+CreadorFactura ..> Factura : crea >
+CreadorRectificativa ..> FacturaRectificativa : crea >
+FacturaRectificativa --|> Factura
+CreadorFacturaRecurrente ..> EstrategiaCuota : importe >
+CreadorFacturaProrrateo ..> EstrategiaCuota : importe >
+note right of CreadorFactura
+  <b>preparar()</b> hace siempre lo mismo: pide la factura al
+  método fábrica crearFactura(), copia los datos fiscales del
+  cliente, añade las líneas, calcula totales y la deja en
+  BORRADOR. Cada creador decide el tipo (PUNTUAL, RECURRENTE,
+  PRORRATEO) y la clase (Factura o FacturaRectificativa).
+end note
+note bottom of CreadorFacturaRecurrente
+  CU-16: comprueba que la suscripción
+  admite facturación y que no existe ya
+  una factura de ese periodo (sin duplicados).
+end note
+abstract class FabricaToken <<Creator>> #FFF1E8 {
+  + emitir(u : Usuario) : String
+  # {abstract} crearToken(u : Usuario, hash : String) : TokenTemporal
+  # {abstract} duracion() : Duration
+}
+class FabricaInvitacion <<ConcreteCreator>> #FFF1E8 {
+  # crearToken(u : Usuario, hash : String) : TokenTemporal
+  # duracion() : Duration
+}
+class FabricaEnlaceRecuperacion <<ConcreteCreator>> #FFF1E8 {
+  # crearToken(u : Usuario, hash : String) : TokenTemporal
+  # duracion() : Duration
+}
+abstract class TokenTemporal <<Product>>
+class Invitacion <<ConcreteProduct>>
+class EnlaceRecuperacion <<ConcreteProduct>>
+class Usuario <<ref>>
+hide TokenTemporal members
+FabricaToken <|-- FabricaInvitacion
+FabricaToken <|-- FabricaEnlaceRecuperacion
+FabricaToken ..> TokenTemporal : crea >
+FabricaInvitacion ..> Invitacion : crea >
+FabricaEnlaceRecuperacion ..> EnlaceRecuperacion : crea >
+TokenTemporal <|-- Invitacion
+TokenTemporal <|-- EnlaceRecuperacion
+Usuario "1" *-- "0..*" TokenTemporal
+note bottom of FabricaToken
+  emitir() genera el token aleatorio, guarda solo
+  su hash (tokenHash) con la caducidad de duracion()
+  y devuelve el token en claro para el correo.
+  Invitación: CU-03 · recuperación: CU-02, 15 min (NFR4).
+end note
+note bottom of CreadorRectificativa
+  CU-22: anulación total = líneas de la
+  original en negativo; parcial = diferencia.
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

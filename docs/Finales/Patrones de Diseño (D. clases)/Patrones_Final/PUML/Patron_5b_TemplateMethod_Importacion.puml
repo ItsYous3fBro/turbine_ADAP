@@ -1,0 +1,77 @@
+@startuml Patron_5b_TemplateMethod_Importacion
+title Patrón Template Method · importación de datos desde CSV (CU-08)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+abstract class ImportadorCSV <<AbstractClass>> #FFF1E8 {
+  + proponerMapeo(archivo : Archivo) : MapeoColumnas
+  + {method} previsualizar(archivo : Archivo, mapeo : MapeoColumnas, responsable : Usuario [0..1]) : PrevisualizacionCSV
+  + {method} confirmar(vista : PrevisualizacionCSV, solicitante : Usuario) : Importacion
+  # {abstract} columnasEsperadas() : List<String>
+  # {abstract} validarFila(fila : FilaCSV) : List<String>
+  # {abstract} guardarFila(fila : FilaCSV) : void
+}
+class ImportadorClientesCSV <<ConcreteClass>> #FFF1E8 {
+  # columnasEsperadas() : List<String>
+  # validarFila(fila : FilaCSV) : List<String>
+  # guardarFila(fila : FilaCSV) : void
+}
+class ImportadorHistoricoFacturasCSV <<ConcreteClass>> #FFF1E8 {
+  # columnasEsperadas() : List<String>
+  # validarFila(fila : FilaCSV) : List<String>
+  # guardarFila(fila : FilaCSV) : void
+}
+class PrevisualizacionCSV #FFF1E8 {
+  - filasValidas : List<FilaCSV>
+  - errores : List<String>
+}
+class Importacion <<ref>>
+class Cliente <<ref>>
+class Factura <<ref>>
+class Usuario <<ref>>
+ImportadorCSV <|-- ImportadorClientesCSV
+ImportadorCSV <|-- ImportadorHistoricoFacturasCSV
+ImportadorCSV ..> PrevisualizacionCSV : prepara >
+ImportadorCSV ..> Importacion : registra el resultado >
+ImportadorClientesCSV ..> Cliente : crea >
+ImportadorHistoricoFacturasCSV ..> Factura : crea (migrada = true) >
+note right of ImportadorCSV
+  <b>previsualizar()</b> (plantilla): lee el archivo, aplica el
+  mapeo, valida cada fila con validarFila() (incluidos los
+  duplicados por identificador fiscal, FR7) y devuelve la
+  vista previa con filas válidas y errores; no guarda nada.
+  <b>confirmar()</b> (plantilla): guarda solo las filas válidas
+  con guardarFila() en una transacción y registra la
+  Importacion con el informe de errores (CU-08).
+end note
+note bottom of ImportadorHistoricoFacturasCSV
+  CU-08 1a: las facturas se importan como
+  migradas, conservan su número original y no
+  generan cobros ni recordatorios (FR8).
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml

@@ -1,0 +1,107 @@
+@startuml Patron_6_Adapter
+title Patrón Adapter · sistemas externos tras las interfaces del diagrama de componentes
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam nodesep 45
+skinparam ranksep 55
+skinparam class {
+  BackgroundColor #F5F8FF
+  BorderColor #3B6FD8
+  BackgroundColor<<ref>> #EDEDED
+  BorderColor<<ref>> #9A9A9A
+  FontColor<<ref>> #555555
+  BackgroundColor<<externo>> #F3F3F3
+  BorderColor<<externo>> #7A7A7A
+}
+skinparam note {
+  BackgroundColor #FFFBEA
+  BorderColor #C9B458
+}
+hide empty members
+hide <<ref>> members
+hide <<ref>> circle
+
+interface IPagos <<Target>> #FFF1E8 {
+  + solicitarCobro(f : Factura) : String
+  + verificarAviso(cuerpo : String, firma : String) : AvisoPago
+}
+interface IMovimientosBancarios <<Target>> #FFF1E8 {
+  + leerExtracto(archivo : Archivo) : List<MovimientoBancario>
+}
+interface IEnvio <<Target>> #FFF1E8 {
+  + enviarCorreo(para : String, asunto : String, cuerpo : String, adjunto : Archivo) : String
+}
+interface IIdentidad <<Target>> #FFF1E8 {
+  + autenticar(codigo : String) : String
+}
+class AdaptadorStripe <<Adapter>> #FFF1E8 {
+  + solicitarCobro(f : Factura) : String
+  + verificarAviso(cuerpo : String, firma : String) : AvisoPago
+}
+class AdaptadorExtractoRevolut <<Adapter>> #FFF1E8 {
+  + leerExtracto(archivo : Archivo) : List<MovimientoBancario>
+}
+class AdaptadorExtractoBancario <<Adapter>> #FFF1E8 {
+  + leerExtracto(archivo : Archivo) : List<MovimientoBancario>
+}
+class AdaptadorCorreo <<Adapter>> #FFF1E8 {
+  + enviarCorreo(para : String, asunto : String, cuerpo : String, adjunto : Archivo) : String
+}
+class AdaptadorMicrosoft <<Adapter>> #FFF1E8 {
+  + autenticar(codigo : String) : String
+}
+class StripeWebhookAPI <<externo>> {
+  + constructEvent(payload, sigHeader, secret)
+  + createPaymentIntent(params)
+}
+class FormatoCSVRevolut <<externo>> {
+  + parse(file)
+}
+class FormatoExtractoBancario <<externo>> {
+  + columnas configurables
+}
+class ServidorCorreoSMTP <<externo>> {
+  + send(MimeMessage)
+}
+class MicrosoftEntraID <<externo>> {
+  + acquireTokenByAuthorizationCode(code)
+}
+class Cobro <<ref>>
+class Envio <<ref>>
+class Usuario <<ref>>
+IPagos <|.. AdaptadorStripe
+IMovimientosBancarios <|.. AdaptadorExtractoRevolut
+IMovimientosBancarios <|.. AdaptadorExtractoBancario
+AdaptadorExtractoBancario --> FormatoExtractoBancario : adapta >
+IEnvio <|.. AdaptadorCorreo
+IIdentidad <|.. AdaptadorMicrosoft
+AdaptadorStripe --> StripeWebhookAPI : adapta >
+AdaptadorExtractoRevolut --> FormatoCSVRevolut : adapta >
+AdaptadorCorreo --> ServidorCorreoSMTP : adapta >
+AdaptadorMicrosoft --> MicrosoftEntraID : adapta >
+Cobro ..> IPagos : se crea a partir de >
+Cobro ..> IMovimientosBancarios : se importa con >
+Envio ..> IEnvio : se envía con >
+Usuario ..> IIdentidad : inicia sesión con >
+note bottom of AdaptadorStripe
+  Traduce el aviso de Stripe (JSON firmado) a
+  nuestro AvisoPago: id, importe, moneda, referencia.
+  Si Stripe cambia su API, solo cambia el adaptador (DD8).
+end note
+note bottom of AdaptadorExtractoRevolut
+  IPagos del diagrama de componentes (Stripe / banco)
+  se separa en dos interfaces: la pasarela y el
+  extracto bancario no ofrecen las mismas operaciones.
+end note
+note bottom of AdaptadorCorreo
+  En la demo, la implementación de IEnvio
+  es un correo simulado (misma interfaz).
+end note
+legend right
+<b>Leyenda</b>
+  Naranja = clase nueva del patrón · azul = clase del modelo de la entrega 2
+  Gris = clase definida en otro diagrama (referencia)
+  «Rol» = papel de la clase en el patrón (nombres del GoF)
+endlegend
+@enduml
