@@ -1,0 +1,145 @@
+{
+  "id": "3424cc5e-3328-4d10-a841-184cf5e734b0",
+  "name": "Usuario",
+  "type": "text",
+  "x": 984,
+  "y": 10299,
+  "width": 380,
+  "height": 28.35,
+  "rotation": 0,
+  "selrect": {
+    "x": 984,
+    "y": 10299,
+    "width": 380,
+    "height": 28.35,
+    "x1": 984,
+    "y1": 10299,
+    "x2": 1364,
+    "y2": 10327.35
+  },
+  "points": [
+    {
+      "x": 984,
+      "y": 10299
+    },
+    {
+      "x": 1364,
+      "y": 10299
+    },
+    {
+      "x": 1364,
+      "y": 10327.35
+    },
+    {
+      "x": 984,
+      "y": 10327.35
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "frameId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Usuario"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10323.727273225784,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 69.0227279663086,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 984,
+      "x1": 0,
+      "y2": 24.7272732257843,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 69.0227279663086,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 25.454545974731445,
+      "text": "Usuario"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

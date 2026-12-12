@@ -1,0 +1,158 @@
+{
+  "id": "5d5b8f85-f2a1-8081-8006-1cacee0a910c",
+  "name": "Placeholder|",
+  "type": "text",
+  "x": 1246.0,
+  "y": 22.0,
+  "width": 85,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 1246.0,
+    "y": 22.0,
+    "width": 85,
+    "height": 24,
+    "x1": 1246.0,
+    "y1": 22.0,
+    "x2": 1331.0,
+    "y2": 46.0
+  },
+  "points": [
+    {
+      "x": 1246.0,
+      "y": 22.0
+    },
+    {
+      "x": 1331.0,
+      "y": 22.0
+    },
+    {
+      "x": 1331.0,
+      "y": 46.0
+    },
+    {
+      "x": 1246.0,
+      "y": 46.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "5d5b8f85-f2a1-8081-8006-1cacee0a910a",
+  "frameId": "5d5b8f85-f2a1-8081-8006-1cacee0a910a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "verticalAlign": "top",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.5",
+            "path": "Text md",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.5",
+                "path": "Text md",
+                "fontStyle": "normal",
+                "typographyRefId": "41e47430-96fc-8094-8006-129fbc9cfdd1",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "sourcesanspro",
+                "fontSize": "16",
+                "fontWeight": "400",
+                "typographyRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                "textDirection": "ltr",
+                "modifiedAt": "2025-05-03T08:45:32.093Z",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#1a1a1a",
+                    "fillColorRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                    "fillOpacity": 1,
+                    "fillColorRefId": "6584fa09-65b8-80b2-8006-1287faf8ca29"
+                  }
+                ],
+                "fontFamily": "sourcesanspro",
+                "text": "Placeholder|"
+              }
+            ],
+            "typographyRefId": "41e47430-96fc-8094-8006-129fbc9cfdd1",
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "sourcesanspro",
+            "key": "e6qd0",
+            "fontSize": "16",
+            "fontWeight": "400",
+            "typographyRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "modifiedAt": "2025-05-03T08:45:32.093Z",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#1a1a1a",
+                "fillColorRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                "fillOpacity": 1,
+                "fillColorRefId": "6584fa09-65b8-80b2-8006-1287faf8ca29"
+              }
+            ],
+            "fontFamily": "sourcesanspro"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "positionData": [
+    {
+      "y": 44.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "y1": 2,
+      "width": 84.015625,
+      "textDecoration": "none solid rgb(26, 26, 26)",
+      "letterSpacing": "normal",
+      "x": 1246.0,
+      "x1": 0,
+      "y2": 22,
+      "fills": [
+        {
+          "fillColor": "#1a1a1a",
+          "fillColorRefFile": "91105550-651e-80c4-8009-13137f7f15ac",
+          "fillOpacity": 1,
+          "fillColorRefId": "6584fa09-65b8-80b2-8006-1287faf8ca29"
+        }
+      ],
+      "x2": 84.015625,
+      "direction": "ltr",
+      "fontFamily": "sourcesanspro",
+      "height": 20,
+      "text": "Placeholder|"
+    }
+  ]
+}

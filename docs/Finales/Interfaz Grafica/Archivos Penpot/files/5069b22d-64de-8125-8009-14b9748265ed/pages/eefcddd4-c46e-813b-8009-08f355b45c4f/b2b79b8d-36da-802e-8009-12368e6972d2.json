@@ -1,0 +1,68 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-12368e6972d2",
+  "name": "Bot\u00f3n invitar",
+  "type": "group",
+  "x": 6447,
+  "y": 7783,
+  "width": 218,
+  "height": 61,
+  "rotation": 0,
+  "selrect": {
+    "x": 6447,
+    "y": 7783,
+    "width": 218,
+    "height": 61,
+    "x1": 6447,
+    "y1": 7783,
+    "x2": 6665,
+    "y2": 7844
+  },
+  "points": [
+    {
+      "x": 6447,
+      "y": 7783
+    },
+    {
+      "x": 6665,
+      "y": 7783
+    },
+    {
+      "x": 6665,
+      "y": 7844
+    },
+    {
+      "x": 6447,
+      "y": 7844
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122c3458d601",
+  "frameId": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+  "flipX": null,
+  "flipY": null,
+  "index": 12,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "b2b79b8d-36da-802e-8009-1226d1f2dc15",
+    "b2b79b8d-36da-802e-8009-1226e76b469c"
+  ]
+}

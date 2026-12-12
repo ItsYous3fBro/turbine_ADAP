@@ -1,0 +1,72 @@
+{
+  "id": "5d5b8f85-f2a1-8081-8006-1cacee0a7e56",
+  "name": "Text fields \/ Text Field No icons Focused",
+  "type": "group",
+  "x": 1230.0,
+  "y": 0.0,
+  "width": 295,
+  "height": 73,
+  "rotation": 0,
+  "selrect": {
+    "x": 1230.0,
+    "y": 0.0,
+    "width": 295,
+    "height": 73,
+    "x1": 1230.0,
+    "y1": 0.0,
+    "x2": 1525.0,
+    "y2": 73.0
+  },
+  "points": [
+    {
+      "x": 1230.0,
+      "y": 0.0
+    },
+    {
+      "x": 1525.0,
+      "y": 0.0
+    },
+    {
+      "x": 1525.0,
+      "y": 73.0
+    },
+    {
+      "x": 1230.0,
+      "y": 73.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "5d5b8f85-f2a1-8081-8006-1ccc71b9f706",
+  "frameId": "5d5b8f85-f2a1-8081-8006-1ccc71b9f706",
+  "flipX": false,
+  "flipY": false,
+  "index": 11,
+  "proportionLock": false,
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "5d5b8f85-f2a1-8081-8006-1cacee0a7e57",
+    "5d5b8f85-f2a1-8081-8006-1cacee0a7e58",
+    "5d5b8f85-f2a1-8081-8006-1cacee0a7e59",
+    "5d5b8f85-f2a1-8081-8006-1cacee0a7e5a"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "5508a69a-634b-4b0e-a6f8-661fab671ab1",
+  "name": "Acci\u00f3n",
+  "type": "text",
+  "x": 1819,
+  "y": 10429,
+  "width": 270,
+  "height": 29.700000000000003,
+  "rotation": 0,
+  "selrect": {
+    "x": 1819,
+    "y": 10429,
+    "width": 270,
+    "height": 29.700000000000003,
+    "x1": 1819,
+    "y1": 10429,
+    "x2": 2089,
+    "y2": 10458.7
+  },
+  "points": [
+    {
+      "x": 1819,
+      "y": 10429
+    },
+    {
+      "x": 2089,
+      "y": 10429
+    },
+    {
+      "x": 2089,
+      "y": 10458.7
+    },
+    {
+      "x": 1819,
+      "y": 10458.7
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "frameId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Acci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "22",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10455.181819915771,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 68.6022720336914,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 1819,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 68.6022720336914,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Acci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

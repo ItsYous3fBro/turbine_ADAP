@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed788",
+  "name": "Luc\u00eda Romero",
+  "type": "text",
+  "x": 1685.9999823570251,
+  "y": 6924,
+  "width": 118.99999894380562,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 1685.9999823570251,
+    "y": 6924,
+    "width": 118.99999894380562,
+    "height": 24,
+    "x1": 1685.9999823570251,
+    "y1": 6924,
+    "x2": 1804.9999813008308,
+    "y2": 6948
+  },
+  "points": [
+    {
+      "x": 1685.9999823570251,
+      "y": 6924
+    },
+    {
+      "x": 1804.9999813008308,
+      "y": 6924
+    },
+    {
+      "x": 1804.9999813008308,
+      "y": 6948
+    },
+    {
+      "x": 1685.9999823570251,
+      "y": 6948
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed749",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed736",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Luc\u00eda Romero"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "5c21b",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6948.10009765625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 117.1800537109375,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 1686,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 24.2001953125,
+      "text": "Luc\u00eda Romero"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,215 @@
+{
+  "id": "6bb227af-58b0-8099-8009-11048c777889",
+  "name": "Mi perfil\nControla y gestiona la informaci\u00f3n de tu cuenta",
+  "type": "text",
+  "x": 8878,
+  "y": 7499,
+  "width": 664,
+  "height": 94,
+  "rotation": 0,
+  "selrect": {
+    "x": 8878,
+    "y": 7499,
+    "width": 664,
+    "height": 94,
+    "x1": 8878,
+    "y1": 7499,
+    "x2": 9542,
+    "y2": 7593
+  },
+  "points": [
+    {
+      "x": 8878,
+      "y": 7499
+    },
+    {
+      "x": 9542,
+      "y": 7499
+    },
+    {
+      "x": 9542,
+      "y": 7593
+    },
+    {
+      "x": 8878,
+      "y": 7593
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-11048c777881",
+  "frameId": "6bb227af-58b0-8099-8009-11048c777881",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "50",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Mi perfil"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "f300i",
+            "fontSize": "50",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Controla y gestiona la informaci\u00f3n de tu cuenta"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "6ue39",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7559.363639116287,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "50px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 170.9545440673828,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 8878,
+      "x1": 0,
+      "y2": 60.36363911628723,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 170.9545440673828,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 61.090911865234375,
+      "text": "Mi perfil"
+    },
+    {
+      "y": 7592.454551696777,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 60,
+      "width": 563.5341186523438,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 8878,
+      "x1": 0,
+      "y2": 93.45455169677734,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 563.5341186523438,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.454551696777344,
+      "text": "Controla y gestiona la informaci\u00f3n de tu cuenta"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

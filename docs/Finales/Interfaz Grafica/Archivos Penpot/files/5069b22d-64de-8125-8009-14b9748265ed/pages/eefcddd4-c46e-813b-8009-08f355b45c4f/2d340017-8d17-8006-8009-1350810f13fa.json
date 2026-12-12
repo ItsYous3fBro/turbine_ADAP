@@ -1,0 +1,294 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f13fa",
+  "name": "Cliente",
+  "type": "text",
+  "x": 5301.000054717064,
+  "y": 11816.00001859665,
+  "width": 172.00000280618679,
+  "height": 40.00000004768299,
+  "rotation": 0,
+  "selrect": {
+    "x": 5301.000054717064,
+    "y": 11816.00001859665,
+    "width": 172.00000280618679,
+    "height": 40.00000004768299,
+    "x1": 5301.000054717064,
+    "y1": 11816.00001859665,
+    "x2": 5473.000057523251,
+    "y2": 11856.000018644332
+  },
+  "points": [
+    {
+      "x": 5301.000054717064,
+      "y": 11816.00001859665
+    },
+    {
+      "x": 5473.000057523251,
+      "y": 11816.00001859665
+    },
+    {
+      "x": 5473.000057523251,
+      "y": 11856.000018644332
+    },
+    {
+      "x": 5301.000054717064,
+      "y": 11856.000018644332
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f13e0",
+  "frameId": "2d340017-8d17-8006-8009-1350810f13d1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "11",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#6b7280",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Facturar a"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "8ce5c",
+            "fontSize": "11",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#6b7280",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "12",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#1f2937",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "E\u00f3lica Sur S.A. \u00b7 CIF A29123456"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "d5859",
+            "fontSize": "12",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#1f2937",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "11",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#1f2937",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Av. de Andaluc\u00eda 112, 29007 M\u00e1laga"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "2aa66",
+            "fontSize": "11",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#1f2937",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 11829.0498046875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 49.919921875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 5301,
+      "fills": [
+        {
+          "fillColor": "#6b7280",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 13.2998046875,
+      "text": "Facturar a"
+    },
+    {
+      "y": 11843.0595703125,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "12px",
+      "fontWeight": "600",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 170.06982421875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 5301,
+      "fills": [
+        {
+          "fillColor": "#1f2937",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 14.51953125,
+      "text": "E\u00f3lica Sur S.A. \u00b7 CIF A29123456"
+    },
+    {
+      "y": 11856.0498046875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 166.93994140625,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 5301,
+      "fills": [
+        {
+          "fillColor": "#1f2937",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 13.2998046875,
+      "text": "Av. de Andaluc\u00eda 112, 29007 M\u00e1laga"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

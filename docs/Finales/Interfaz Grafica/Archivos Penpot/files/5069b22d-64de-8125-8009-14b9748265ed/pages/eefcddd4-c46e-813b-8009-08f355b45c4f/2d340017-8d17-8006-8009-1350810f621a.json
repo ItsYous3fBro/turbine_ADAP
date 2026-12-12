@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f621a",
+  "name": "Pendiente aprobaci\u00f3n",
+  "type": "text",
+  "x": 6283.999949932098,
+  "y": 13072.200638604165,
+  "width": 170.0004872667787,
+  "height": 22.000001049042112,
+  "rotation": 0,
+  "selrect": {
+    "x": 6283.999949932098,
+    "y": 13072.200638604165,
+    "width": 170.0004872667787,
+    "height": 22.000001049042112,
+    "x1": 6283.999949932098,
+    "y1": 13072.200638604165,
+    "x2": 6454.000437198877,
+    "y2": 13094.200639653207
+  },
+  "points": [
+    {
+      "x": 6283.999949932098,
+      "y": 13072.200638604165
+    },
+    {
+      "x": 6454.000437198877,
+      "y": 13072.200638604165
+    },
+    {
+      "x": 6454.000437198877,
+      "y": 13094.200639653207
+    },
+    {
+      "x": 6283.999949932098,
+      "y": 13094.200639653207
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f61d5",
+  "frameId": "2d340017-8d17-8006-8009-1350810f6195",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e8ab49",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Pendiente aprobaci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "c2b36",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e8ab49",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13094.2900390625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 168.6298828125,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 6284,
+      "fills": [
+        {
+          "fillColor": "#e8ab49",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 21.7802734375,
+      "text": "Pendiente aprobaci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

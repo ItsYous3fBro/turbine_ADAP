@@ -1,0 +1,158 @@
+{
+  "id": "41e47430-96fc-8094-8006-12a305fd8137",
+  "name": "Label",
+  "type": "text",
+  "x": 435.0000000000001,
+  "y": 9.5,
+  "width": 33,
+  "height": 21,
+  "rotation": 0,
+  "selrect": {
+    "x": 435.0000000000001,
+    "y": 9.5,
+    "width": 33,
+    "height": 21,
+    "x1": 435.0000000000001,
+    "y1": 9.5,
+    "x2": 468.0000000000001,
+    "y2": 30.5
+  },
+  "points": [
+    {
+      "x": 435.0000000000001,
+      "y": 9.5
+    },
+    {
+      "x": 468.0000000000001,
+      "y": 9.5
+    },
+    {
+      "x": 468.0000000000001,
+      "y": 30.5
+    },
+    {
+      "x": 435.0000000000001,
+      "y": 30.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "41e47430-96fc-8094-8006-12a305fd8136",
+  "frameId": "41e47430-96fc-8094-8006-12a305fd8136",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "verticalAlign": "center",
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.5",
+            "path": "Text sm",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.5",
+                "path": "Text sm",
+                "fontStyle": "normal",
+                "typographyRefId": "41e47430-96fc-8094-8006-129f5c73e66e",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "sourcesanspro",
+                "fontSize": "14",
+                "fontWeight": "400",
+                "typographyRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                "textDirection": "ltr",
+                "modifiedAt": "2025-04-22T12:16:11.134Z",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e6f0f9",
+                    "fillColorRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                    "fillOpacity": 1,
+                    "fillColorRefId": "6584fa09-65b8-80b2-8006-12881d337b8c"
+                  }
+                ],
+                "fontFamily": "sourcesanspro",
+                "text": "Label"
+              }
+            ],
+            "typographyRefId": "41e47430-96fc-8094-8006-129f5c73e66e",
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "sourcesanspro",
+            "key": "dpb6h",
+            "fontSize": "14",
+            "fontWeight": "400",
+            "typographyRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "modifiedAt": "2025-04-22T12:16:11.134Z",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e6f0f9",
+                "fillColorRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+                "fillOpacity": 1,
+                "fillColorRefId": "6584fa09-65b8-80b2-8006-12881d337b8c"
+              }
+            ],
+            "fontFamily": "sourcesanspro"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "positionData": [
+    {
+      "y": 28.5,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "y1": 1,
+      "width": 32.25,
+      "textDecoration": "none solid rgb(230, 240, 249)",
+      "letterSpacing": "normal",
+      "x": 435.0000000000001,
+      "x1": 0,
+      "y2": 19,
+      "fills": [
+        {
+          "fillColor": "#e6f0f9",
+          "fillColorRefFile": "91105550-651e-80c4-8009-13137f7f15ac",
+          "fillOpacity": 1,
+          "fillColorRefId": "6584fa09-65b8-80b2-8006-12881d337b8c"
+        }
+      ],
+      "x2": 32.25,
+      "direction": "ltr",
+      "fontFamily": "sourcesanspro",
+      "height": 18,
+      "text": "Label"
+    }
+  ]
+}

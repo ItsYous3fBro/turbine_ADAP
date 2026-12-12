@@ -1,0 +1,215 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-1233278ae8e2",
+  "name": "8\nInvitadas",
+  "type": "text",
+  "x": 6017,
+  "y": 8882,
+  "width": 204,
+  "height": 85,
+  "rotation": 0,
+  "selrect": {
+    "x": 6017,
+    "y": 8882,
+    "width": 204,
+    "height": 85,
+    "x1": 6017,
+    "y1": 8882,
+    "x2": 6221,
+    "y2": 8967
+  },
+  "points": [
+    {
+      "x": 6017,
+      "y": 8882
+    },
+    {
+      "x": 6221,
+      "y": 8882
+    },
+    {
+      "x": 6221,
+      "y": 8967
+    },
+    {
+      "x": 6017,
+      "y": 8967
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-1233278ae8e1",
+  "frameId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "40",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "8"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "7rckc",
+            "fontSize": "40",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Invitadas"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "d8ft8",
+            "fontSize": "26",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8930,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 22.65909194946289,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 6017,
+      "x1": 0,
+      "y2": 48,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 22.65909194946289,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 48,
+      "text": "8"
+    },
+    {
+      "y": 8961.272727966309,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "y1": 47.272727966308594,
+      "width": 99.46591186523438,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 6017,
+      "x1": 0,
+      "y2": 79.2727279663086,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 99.46591186523438,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 32,
+      "text": "Invitadas"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f62ac",
+  "name": "Suscripciones activas",
+  "type": "text",
+  "x": 8439.000122368336,
+  "y": 13109,
+  "width": 187.00000422000812,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 8439.000122368336,
+    "y": 13109,
+    "width": 187.00000422000812,
+    "height": 24,
+    "x1": 8439.000122368336,
+    "y1": 13109,
+    "x2": 8626.000126588344,
+    "y2": 13133
+  },
+  "points": [
+    {
+      "x": 8439.000122368336,
+      "y": 13109
+    },
+    {
+      "x": 8626.000126588344,
+      "y": 13109
+    },
+    {
+      "x": 8626.000126588344,
+      "y": 13133
+    },
+    {
+      "x": 8439.000122368336,
+      "y": 13133
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f6281",
+  "frameId": "2d340017-8d17-8006-8009-1350810f626d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e8ab49",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Suscripciones activas"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "1d3bd",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e8ab49",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13133.099609375,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 185.099609375,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 8439,
+      "fills": [
+        {
+          "fillColor": "#e8ab49",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 24.19921875,
+      "text": "Suscripciones activas"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

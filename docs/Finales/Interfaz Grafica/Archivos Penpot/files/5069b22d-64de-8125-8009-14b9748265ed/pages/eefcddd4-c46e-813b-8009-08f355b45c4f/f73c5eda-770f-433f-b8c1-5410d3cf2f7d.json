@@ -1,0 +1,102 @@
+{
+  "id": "f73c5eda-770f-433f-b8c1-5410d3cf2f7d",
+  "name": "15.1 - Baja pendiente",
+  "type": "frame",
+  "x": -7037,
+  "y": 15404,
+  "width": 1920,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": -7037,
+    "y": 15404,
+    "width": 1920,
+    "height": 1080,
+    "x1": -7037,
+    "y1": 15404,
+    "x2": -5117,
+    "y2": 16484
+  },
+  "points": [
+    {
+      "x": -7037,
+      "y": 15404
+    },
+    {
+      "x": -5117,
+      "y": 15404
+    },
+    {
+      "x": -5117,
+      "y": 16484
+    },
+    {
+      "x": -7037,
+      "y": 16484
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#FFFFFF",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "decde381-82b5-42a3-baeb-b9ea90eef2e3",
+    "d0730140-0e35-4e90-9385-69ea45066ca7",
+    "e5218126-b211-4775-84bd-b8d359b1e07a",
+    "59200b08-0c84-43a1-b392-467a7f612090",
+    "b8d0744b-ff3b-4b50-92cf-757f23f60647",
+    "f2d08afd-2d09-4ebc-a587-dd09e94d4e69",
+    "e6a1e34c-4db5-404c-9284-ae2d010bad7d",
+    "0cec4933-e11c-40d9-acaa-1e5dc733def3",
+    "224cfc6f-eac1-4d1f-8dab-3137245d6b90",
+    "4c1b8012-8ce1-4f11-882f-58e66373c636",
+    "65b4645e-d458-4feb-bdc8-e54820e1daf4",
+    "d6be9e0a-e3d2-4682-8cc8-ccb16a273324",
+    "245c224c-b724-47c2-8cc6-912608d4c525",
+    "9a9a35b2-8ca5-48f2-9df0-742146b1b362",
+    "7ee4304c-1bd3-40b3-86d8-489fcb242e8b",
+    "312cfcd8-fc9f-4717-800c-a10644d84922",
+    "d316f2e4-1925-4f66-a699-f36d1dff61b1",
+    "8d6b3c29-5ac1-4b16-8115-b88ec31617bc",
+    "a10487b7-f203-4e7e-8a47-5a8a3861d940",
+    "d0328098-69de-4d4c-9899-1b256db43f70",
+    "5cd81070-e2dd-4e14-b99f-dc827ca6be5c",
+    "eb00c5bc-a6a6-493c-bc95-36f638e0c875",
+    "282d24cd-3f20-4e27-8bef-1ab66d4e6959",
+    "ae241c85-178c-4bee-90eb-c752778ca18b",
+    "b83b9a79-1b79-46c2-bd41-f57b9361b2a2",
+    "20ae08b8-40f7-4503-ac99-173d4ed33734"
+  ]
+}

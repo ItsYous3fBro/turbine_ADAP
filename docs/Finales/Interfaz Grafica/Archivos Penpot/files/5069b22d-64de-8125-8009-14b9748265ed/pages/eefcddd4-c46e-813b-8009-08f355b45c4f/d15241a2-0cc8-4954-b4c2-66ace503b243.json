@@ -1,0 +1,74 @@
+{
+  "id": "d15241a2-0cc8-4954-b4c2-66ace503b243",
+  "name": "Barra Nivel 1",
+  "type": "rect",
+  "x": 14334,
+  "y": 16827,
+  "width": 163,
+  "height": 16,
+  "rotation": 0,
+  "selrect": {
+    "x": 14334,
+    "y": 16827,
+    "width": 163,
+    "height": 16,
+    "x1": 14334,
+    "y1": 16827,
+    "x2": 14497,
+    "y2": 16843
+  },
+  "points": [
+    {
+      "x": 14334,
+      "y": 16827
+    },
+    {
+      "x": 14497,
+      "y": 16827
+    },
+    {
+      "x": 14497,
+      "y": 16843
+    },
+    {
+      "x": 14334,
+      "y": 16843
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 8,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 8,
+  "r1": 8,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 8,
+  "fills": [
+    {
+      "fillColor": "#0875F9",
+      "fillOpacity": 1
+    }
+  ]
+}

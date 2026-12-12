@@ -1,0 +1,217 @@
+{
+  "id": "60cd6e7b-2111-8094-8009-0a267ae2eb7a",
+  "name": "Genera facturas recurrentes, env\u00eda recordatorios de cobro y sigue a cada cliente desde un \u00fanico panel. \nAccede con tu cuenta corporativa.",
+  "type": "text",
+  "x": 1718,
+  "y": 710.4491876609673,
+  "width": 2195.9999999999995,
+  "height": 164.18349760848935,
+  "rotation": 0,
+  "selrect": {
+    "x": 1718,
+    "y": 710.4491876609673,
+    "width": 2195.9999999999995,
+    "height": 164.18349760848935,
+    "x1": 1718,
+    "y1": 710.4491876609673,
+    "x2": 3913.9999999999995,
+    "y2": 874.6326852694566
+  },
+  "points": [
+    {
+      "x": 1718,
+      "y": 710.4491876609671
+    },
+    {
+      "x": 3913.9999999999995,
+      "y": 710.4491876609671
+    },
+    {
+      "x": 3913.9999999999995,
+      "y": 874.6326852694565
+    },
+    {
+      "x": 1718,
+      "y": 874.6326852694565
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "frameId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b1b2b5",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Genera facturas recurrentes, env\u00eda recordatorios de cobro y sigue a cada cliente desde un \u00fanico panel. "
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "dq2pk",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b1b2b5",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b1b2b5",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Accede con tu cuenta corporativa."
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "dd83e",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b1b2b5",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 743.9037355430473,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 1231.9659423828125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2200.0113830566406,
+      "x1": 482.0113830566406,
+      "y2": 33.45454788208008,
+      "fills": [
+        {
+          "fillColor": "#b1b2b5",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 1713.9773254394531,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.45454788208008,
+      "text": "Genera facturas recurrentes, env\u00eda recordatorios de cobro y sigue a cada cliente desde un \u00fanico panel. "
+    },
+    {
+      "y": 777.4946435935844,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 33.590911865234375,
+      "width": 412.4886474609375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2609.75,
+      "x1": 891.75,
+      "y2": 67.04545593261719,
+      "fills": [
+        {
+          "fillColor": "#b1b2b5",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 1304.2386474609375,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.45454406738281,
+      "text": "Accede con tu cuenta corporativa."
+    }
+  ]
+}

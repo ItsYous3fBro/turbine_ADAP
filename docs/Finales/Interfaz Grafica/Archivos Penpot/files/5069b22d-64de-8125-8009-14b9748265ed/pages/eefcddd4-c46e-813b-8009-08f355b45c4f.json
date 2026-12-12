@@ -1,0 +1,12 @@
+{
+  "id": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "name": "Page 1",
+  "flows": {
+    "a99ce616-b7e4-4eff-93d8-d6584f4d26c0": {
+      "id": "a99ce616-b7e4-4eff-93d8-d6584f4d26c0",
+      "name": "Acceso completo",
+      "startingFrame": "6ca8fc0a-31e2-805d-8009-08f37e03c164"
+    }
+  },
+  "index": 0
+}

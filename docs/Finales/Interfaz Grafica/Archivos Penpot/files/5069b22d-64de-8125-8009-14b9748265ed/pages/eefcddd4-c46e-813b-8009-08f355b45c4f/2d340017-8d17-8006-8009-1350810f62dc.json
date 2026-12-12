@@ -1,0 +1,270 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f62dc",
+  "name": "Metal\u00fargica Ronda",
+  "type": "text",
+  "x": 7863.9998898506165,
+  "y": 13398.000074625015,
+  "width": 363.99999703824506,
+  "height": 44.00000023841858,
+  "rotation": 0,
+  "selrect": {
+    "x": 7863.9998898506165,
+    "y": 13398.000074625015,
+    "width": 363.99999703824506,
+    "height": 44.00000023841858,
+    "x1": 7863.9998898506165,
+    "y1": 13398.000074625015,
+    "x2": 8227.999886888862,
+    "y2": 13442.000074863434
+  },
+  "points": [
+    {
+      "x": 7863.9998898506165,
+      "y": 13398.000074625015
+    },
+    {
+      "x": 8227.999886888862,
+      "y": 13398.000074625015
+    },
+    {
+      "x": 8227.999886888862,
+      "y": 13442.000074863434
+    },
+    {
+      "x": 7863.9998898506165,
+      "y": 13442.000074863434
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f628a",
+  "frameId": "2d340017-8d17-8006-8009-1350810f626d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Metal\u00fargica Ronda"
+              },
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "  \u00b7  Plan Pro \u00b7 189,00 \u20ac\/mes"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "ae72f",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e8ab49",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Pausada el 12\/11 por una incidencia"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "cf061",
+            "fontSize": "17",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e8ab49",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13422.099609375,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 160.43017578125,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 7864,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 24.19921875,
+      "text": "Metal\u00fargica Ronda"
+    },
+    {
+      "y": 13421.6201171875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 202.27001953125,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 8024.43017578125,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 21.7802734375,
+      "text": "  \u00b7  Plan Pro \u00b7 189,00 \u20ac\/mes"
+    },
+    {
+      "y": 13442.080078125,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 252.6298828125,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 7864,
+      "fills": [
+        {
+          "fillColor": "#e8ab49",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 20.560546875,
+      "text": "Pausada el 12\/11 por una incidencia"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

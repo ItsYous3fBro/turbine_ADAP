@@ -1,0 +1,145 @@
+{
+  "id": "49a446aa-ec7e-4f02-aa36-9bd9c93a0547",
+  "name": "Revisi\u00f3n anual de tarifas",
+  "type": "text",
+  "x": -936,
+  "y": 10316,
+  "width": 650,
+  "height": 33.75,
+  "rotation": 0,
+  "selrect": {
+    "x": -936,
+    "y": 10316,
+    "width": 650,
+    "height": 33.75,
+    "x1": -936,
+    "y1": 10316,
+    "x2": -286,
+    "y2": 10349.75
+  },
+  "points": [
+    {
+      "x": -936,
+      "y": 10316
+    },
+    {
+      "x": -286,
+      "y": 10316
+    },
+    {
+      "x": -286,
+      "y": 10349.75
+    },
+    {
+      "x": -936,
+      "y": 10349.75
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "944cd692-7a07-4e62-ac37-0cc5dbd014c0",
+  "frameId": "944cd692-7a07-4e62-ac37-0cc5dbd014c0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Revisi\u00f3n anual de tarifas"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10345.818181991577,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 270.9659118652344,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -936,
+      "x1": 0,
+      "y2": 29.81818199157715,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 270.9659118652344,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.81818199157715,
+      "text": "Revisi\u00f3n anual de tarifas"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

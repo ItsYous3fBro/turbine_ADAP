@@ -1,0 +1,145 @@
+{
+  "id": "1d5ee1b0-4b04-479c-bf55-a14ff74b9985",
+  "name": "Laura M.",
+  "type": "text",
+  "x": 17374,
+  "y": 15555,
+  "width": 300,
+  "height": 33,
+  "rotation": 0,
+  "selrect": {
+    "x": 17374,
+    "y": 15555,
+    "width": 300,
+    "height": 33,
+    "x1": 17374,
+    "y1": 15555,
+    "x2": 17674,
+    "y2": 15588
+  },
+  "points": [
+    {
+      "x": 17374,
+      "y": 15555
+    },
+    {
+      "x": 17674,
+      "y": 15555
+    },
+    {
+      "x": 17674,
+      "y": 15588
+    },
+    {
+      "x": 17374,
+      "y": 15588
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "frameId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Laura M."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "71df7",
+            "fontSize": "22",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15581.4,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 96.80000000000001,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 17374,
+      "x1": 0,
+      "y2": 26.4,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 96.80000000000001,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.4,
+      "text": "Laura M."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

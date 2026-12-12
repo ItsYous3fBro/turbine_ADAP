@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f13fe",
+  "name": "Precio",
+  "type": "text",
+  "x": 5602.0001410245895,
+  "y": 11911,
+  "width": 30.00000112831549,
+  "height": 12,
+  "rotation": 0,
+  "selrect": {
+    "x": 5602.0001410245895,
+    "y": 11911,
+    "width": 30.00000112831549,
+    "height": 12,
+    "x1": 5602.0001410245895,
+    "y1": 11911,
+    "x2": 5632.000142152905,
+    "y2": 11923
+  },
+  "points": [
+    {
+      "x": 5602.0001410245895,
+      "y": 11911
+    },
+    {
+      "x": 5632.000142152905,
+      "y": 11911
+    },
+    {
+      "x": 5632.000142152905,
+      "y": 11923
+    },
+    {
+      "x": 5602.0001410245895,
+      "y": 11923
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f13e0",
+  "frameId": "2d340017-8d17-8006-8009-1350810f13d1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "10",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#1f2937",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Precio"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "0ae71",
+            "fontSize": "10",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#1f2937",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 11923.0498046875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 28.31005859375,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 5602,
+      "fills": [
+        {
+          "fillColor": "#1f2937",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 12.099609375,
+      "text": "Precio"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

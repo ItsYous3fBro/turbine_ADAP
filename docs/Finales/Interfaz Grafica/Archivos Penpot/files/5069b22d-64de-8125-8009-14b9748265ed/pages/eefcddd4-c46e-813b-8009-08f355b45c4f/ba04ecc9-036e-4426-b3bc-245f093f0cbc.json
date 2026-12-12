@@ -1,0 +1,145 @@
+{
+  "id": "ba04ecc9-036e-4426-b3bc-245f093f0cbc",
+  "name": "Confirmar nueva versi\u00f3n",
+  "type": "text",
+  "x": -2551,
+  "y": 10249,
+  "width": 800,
+  "height": 45.900000000000006,
+  "rotation": 0,
+  "selrect": {
+    "x": -2551,
+    "y": 10249,
+    "width": 800,
+    "height": 45.900000000000006,
+    "x1": -2551,
+    "y1": 10249,
+    "x2": -1751,
+    "y2": 10294.9
+  },
+  "points": [
+    {
+      "x": -2551,
+      "y": 10249
+    },
+    {
+      "x": -1751,
+      "y": 10249
+    },
+    {
+      "x": -1751,
+      "y": 10294.9
+    },
+    {
+      "x": -2551,
+      "y": 10294.9
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "frameId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "34",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Confirmar nueva versi\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "34",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10289.727272033691,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "34px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 374.3863830566406,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -2551,
+      "x1": 0,
+      "y2": 40.727272033691406,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 374.3863830566406,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 40.727272033691406,
+      "text": "Confirmar nueva versi\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

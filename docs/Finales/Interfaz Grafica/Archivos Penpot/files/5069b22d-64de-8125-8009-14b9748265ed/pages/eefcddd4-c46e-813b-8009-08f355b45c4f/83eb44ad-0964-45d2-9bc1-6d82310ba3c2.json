@@ -1,0 +1,145 @@
+{
+  "id": "83eb44ad-0964-45d2-9bc1-6d82310ba3c2",
+  "name": "Pausados hasta 15\/12",
+  "type": "text",
+  "x": 18474,
+  "y": 15655,
+  "width": 230,
+  "height": 26,
+  "rotation": 0,
+  "selrect": {
+    "x": 18474,
+    "y": 15655,
+    "width": 230,
+    "height": 26,
+    "x1": 18474,
+    "y1": 15655,
+    "x2": 18704,
+    "y2": 15681
+  },
+  "points": [
+    {
+      "x": 18474,
+      "y": 15655
+    },
+    {
+      "x": 18704,
+      "y": 15655
+    },
+    {
+      "x": 18704,
+      "y": 15681
+    },
+    {
+      "x": 18474,
+      "y": 15681
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "frameId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#F5B94A",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Pausados hasta 15\/12"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "fa975",
+            "fontSize": "17",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#F5B94A",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15675.4,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 187.00000000000003,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 18495.5,
+      "x1": 0,
+      "y2": 20.4,
+      "fills": [
+        {
+          "fillColor": "#F5B94A",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 187.00000000000003,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 20.4,
+      "text": "Pausados hasta 15\/12"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

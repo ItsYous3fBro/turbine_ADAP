@@ -1,0 +1,145 @@
+{
+  "id": "8aaf93b4-4369-411b-bb75-90c932cc7b73",
+  "name": "Contactos por funci\u00f3n",
+  "type": "text",
+  "x": 1441.9999999999982,
+  "y": 8121.0001220703125,
+  "width": 1550,
+  "height": 45.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 1441.9999999999982,
+    "y": 8121.0001220703125,
+    "width": 1550,
+    "height": 45.0,
+    "x1": 1441.9999999999982,
+    "y1": 8121.0001220703125,
+    "x2": 2991.999999999998,
+    "y2": 8166.0001220703125
+  },
+  "points": [
+    {
+      "x": 1441.9999999999982,
+      "y": 8121.0001220703125
+    },
+    {
+      "x": 2991.999999999998,
+      "y": 8121.0001220703125
+    },
+    {
+      "x": 2991.999999999998,
+      "y": 8166.0001220703125
+    },
+    {
+      "x": 1441.9999999999982,
+      "y": 8166.0001220703125
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "frameId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "30",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Contactos por funci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "30",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8156.636485338211,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 286.2159118652344,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 1441.9999999999982,
+      "x1": 0,
+      "y2": 35.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 286.2159118652344,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 36.3636360168457,
+      "text": "Contactos por funci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

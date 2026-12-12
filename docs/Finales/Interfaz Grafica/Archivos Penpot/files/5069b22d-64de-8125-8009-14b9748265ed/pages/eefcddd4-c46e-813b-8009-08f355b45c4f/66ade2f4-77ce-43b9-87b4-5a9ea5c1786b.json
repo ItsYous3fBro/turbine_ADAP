@@ -1,0 +1,145 @@
+{
+  "id": "66ade2f4-77ce-43b9-87b4-5a9ea5c1786b",
+  "name": "Revertir conciliaci\u00f3n",
+  "type": "text",
+  "x": 5254,
+  "y": 15283,
+  "width": 1002,
+  "height": 42.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 5254,
+    "y": 15283,
+    "width": 1002,
+    "height": 42,
+    "x1": 5254,
+    "y1": 15283,
+    "x2": 6256,
+    "y2": 15325
+  },
+  "points": [
+    {
+      "x": 5254,
+      "y": 15283
+    },
+    {
+      "x": 6256,
+      "y": 15283
+    },
+    {
+      "x": 6256,
+      "y": 15325
+    },
+    {
+      "x": 5254,
+      "y": 15325
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "frameId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Revertir conciliaci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15316.45454788208,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 261.8295593261719,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5254,
+      "x1": 0,
+      "y2": 33.45454788208008,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 261.8295593261719,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.45454788208008,
+      "text": "Revertir conciliaci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

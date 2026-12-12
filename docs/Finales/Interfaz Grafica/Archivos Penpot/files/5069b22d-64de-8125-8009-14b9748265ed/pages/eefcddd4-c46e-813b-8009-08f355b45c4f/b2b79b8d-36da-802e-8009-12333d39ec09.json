@@ -1,0 +1,145 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-12333d39ec09",
+  "name": "Buscar por nombre o correo...",
+  "type": "text",
+  "x": 6928.999999999998,
+  "y": 9040,
+  "width": 564,
+  "height": 18,
+  "rotation": 0,
+  "selrect": {
+    "x": 6928.999999999998,
+    "y": 9040,
+    "width": 564,
+    "height": 18,
+    "x1": 6928.999999999998,
+    "y1": 9040,
+    "x2": 7492.999999999998,
+    "y2": 9058
+  },
+  "points": [
+    {
+      "x": 6928.999999999998,
+      "y": 9040
+    },
+    {
+      "x": 7492.999999999998,
+      "y": 9040
+    },
+    {
+      "x": 7492.999999999998,
+      "y": 9058
+    },
+    {
+      "x": 6928.999999999998,
+      "y": 9058
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-12333d39ebbd",
+  "frameId": "b2b79b8d-36da-802e-8009-12333d39ebac",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Buscar por nombre o correo..."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "cu01k",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b8b8b8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 9063.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 254.0681915283203,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 6928.999999999998,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 254.0681915283203,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Buscar por nombre o correo..."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

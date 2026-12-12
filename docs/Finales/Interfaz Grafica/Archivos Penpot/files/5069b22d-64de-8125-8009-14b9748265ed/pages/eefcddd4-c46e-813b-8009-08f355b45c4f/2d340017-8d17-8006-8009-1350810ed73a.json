@@ -1,0 +1,86 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed73a",
+  "name": "clientes_edificio",
+  "type": "rect",
+  "x": 844,
+  "y": 6139,
+  "width": 47,
+  "height": 47,
+  "rotation": 0,
+  "selrect": {
+    "x": 844,
+    "y": 6139,
+    "width": 47,
+    "height": 47,
+    "x1": 844,
+    "y1": 6139,
+    "x2": 891,
+    "y2": 6186
+  },
+  "points": [
+    {
+      "x": 844,
+      "y": 6139
+    },
+    {
+      "x": 891,
+      "y": 6139
+    },
+    {
+      "x": 891,
+      "y": 6186
+    },
+    {
+      "x": 844,
+      "y": 6186
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed736",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed736",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "18e292c0-1fc9-80d5-8009-1317cd803689",
+      "preserveScroll": false
+    }
+  ],
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 256,
+        "height": 256,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf22950",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "3d8e8a5d-b2f7-4582-b630-426de21c9e12",
+  "name": "Hist\u00f3rico de suscripciones",
+  "type": "text",
+  "x": -10247,
+  "y": 13524,
+  "width": 1550,
+  "height": 40.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -10247,
+    "y": 13524,
+    "width": 1550,
+    "height": 40.5,
+    "x1": -10247,
+    "y1": 13524,
+    "x2": -8697,
+    "y2": 13564.5
+  },
+  "points": [
+    {
+      "x": -10247,
+      "y": 13524
+    },
+    {
+      "x": -8697,
+      "y": 13524
+    },
+    {
+      "x": -8697,
+      "y": 13564.5
+    },
+    {
+      "x": -10247,
+      "y": 13564.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "frameId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "27",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Hist\u00f3rico de suscripciones"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "27",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13555.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "27px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 303.5113830566406,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -10247,
+      "x1": 0,
+      "y2": 31.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 303.5113830566406,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 32.727272033691406,
+      "text": "Hist\u00f3rico de suscripciones"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f62ef",
+  "name": "Facturas  >  Cierre de periodo",
+  "type": "text",
+  "x": 8925.999725818634,
+  "y": 12740,
+  "width": 382.00095067977963,
+  "height": 36,
+  "rotation": 0,
+  "selrect": {
+    "x": 8925.999725818634,
+    "y": 12740,
+    "width": 382.00095067977963,
+    "height": 36,
+    "x1": 8925.999725818634,
+    "y1": 12740,
+    "x2": 9308.000676498414,
+    "y2": 12776
+  },
+  "points": [
+    {
+      "x": 8925.999725818634,
+      "y": 12740
+    },
+    {
+      "x": 9308.000676498414,
+      "y": 12740
+    },
+    {
+      "x": 9308.000676498414,
+      "y": 12776
+    },
+    {
+      "x": 8925.999725818634,
+      "y": 12776
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f62e5",
+  "frameId": "2d340017-8d17-8006-8009-1350810f62e5",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "30",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Facturas  >  Cierre de periodo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "e6094",
+            "fontSize": "30",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 12776.150390625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 380.919921875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 8926,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 36.30078125,
+      "text": "Facturas  >  Cierre de periodo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

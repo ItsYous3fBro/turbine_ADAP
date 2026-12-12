@@ -1,0 +1,145 @@
+{
+  "id": "55c06557-1a3a-409b-8c85-097072e584d0",
+  "name": "Conciliar cobro de 2.450,00 \u20ac",
+  "type": "text",
+  "x": 7903.999998133157,
+  "y": 16752.000736523747,
+  "width": 762,
+  "height": 42.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 7903.999998133157,
+    "y": 16752.000736523747,
+    "width": 762,
+    "height": 42,
+    "x1": 7903.999998133157,
+    "y1": 16752.000736523747,
+    "x2": 8665.999998133157,
+    "y2": 16794.000736523747
+  },
+  "points": [
+    {
+      "x": 7903.999998133157,
+      "y": 16752.000736523747
+    },
+    {
+      "x": 8665.999998133157,
+      "y": 16752.000736523747
+    },
+    {
+      "x": 8665.999998133157,
+      "y": 16794.000736523747
+    },
+    {
+      "x": 7903.999998133157,
+      "y": 16794.000736523747
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "frameId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Conciliar cobro de 2.450,00 \u20ac"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16785.600738812565,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 385.1750183105469,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 7903.999998133157,
+      "x1": 0,
+      "y2": 33.60000228881836,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 385.1750183105469,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.60000228881836,
+      "text": "Conciliar cobro de 2.450,00 \u20ac"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

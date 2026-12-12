@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f1543",
+  "name": "Rechazar",
+  "type": "text",
+  "x": 2546,
+  "y": 13403.200645637513,
+  "width": 132,
+  "height": 22.000001049042112,
+  "rotation": 0,
+  "selrect": {
+    "x": 2546,
+    "y": 13403.200645637513,
+    "width": 132,
+    "height": 22.000001049042112,
+    "x1": 2546,
+    "y1": 13403.200645637513,
+    "x2": 2678,
+    "y2": 13425.200646686555
+  },
+  "points": [
+    {
+      "x": 2546,
+      "y": 13403.200645637513
+    },
+    {
+      "x": 2678,
+      "y": 13403.200645637513
+    },
+    {
+      "x": 2678,
+      "y": 13425.200646686555
+    },
+    {
+      "x": 2546,
+      "y": 13425.200646686555
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f1512",
+  "frameId": "2d340017-8d17-8006-8009-1350810f14c0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#e65b65",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Rechazar"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "082dc",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#e65b65",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13425.2900390625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 72.6201171875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 2575.68994140625,
+      "fills": [
+        {
+          "fillColor": "#e65b65",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 21.7802734375,
+      "text": "Rechazar"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

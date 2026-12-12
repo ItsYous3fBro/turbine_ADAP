@@ -1,0 +1,69 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bc135160e2c",
+  "name": "Tarjeta corporativo",
+  "type": "group",
+  "x": 4504,
+  "y": 693,
+  "width": 574,
+  "height": 104,
+  "rotation": 0,
+  "selrect": {
+    "x": 4504,
+    "y": 693,
+    "width": 574,
+    "height": 104,
+    "x1": 4504,
+    "y1": 693,
+    "x2": 5078,
+    "y2": 797
+  },
+  "points": [
+    {
+      "x": 4504,
+      "y": 693
+    },
+    {
+      "x": 5078,
+      "y": 693
+    },
+    {
+      "x": 5078,
+      "y": 797
+    },
+    {
+      "x": 4504,
+      "y": 797
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "614abba9-c3f5-8079-8009-0a82e4321369",
+  "frameId": "614abba9-c3f5-8079-8009-0a82e4321369",
+  "flipX": false,
+  "flipY": false,
+  "index": 12,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "1e88b67e-2b2e-80f1-8009-0bc08a9f0024",
+    "1e88b67e-2b2e-80f1-8009-0bc09a5ddce4",
+    "1e88b67e-2b2e-80f1-8009-0bc0f41b5907"
+  ]
+}

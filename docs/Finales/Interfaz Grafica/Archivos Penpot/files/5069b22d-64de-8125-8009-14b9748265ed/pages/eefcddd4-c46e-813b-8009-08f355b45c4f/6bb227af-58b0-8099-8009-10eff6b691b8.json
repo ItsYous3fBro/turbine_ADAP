@@ -1,0 +1,217 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10eff6b691b8",
+  "name": "100\nFacturas",
+  "type": "text",
+  "x": 3935,
+  "y": 6723,
+  "width": 160,
+  "height": 102,
+  "rotation": 0,
+  "selrect": {
+    "x": 3935,
+    "y": 6723,
+    "width": 160,
+    "height": 102,
+    "x1": 3935,
+    "y1": 6723,
+    "x2": 4095,
+    "y2": 6825
+  },
+  "points": [
+    {
+      "x": 3935,
+      "y": 6723
+    },
+    {
+      "x": 4095,
+      "y": 6723
+    },
+    {
+      "x": 4095,
+      "y": 6825
+    },
+    {
+      "x": 3935,
+      "y": 6825
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-10f13881fb0f",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "50",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "700",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "100"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "cjbj4",
+            "fontSize": "50",
+            "fontWeight": "700",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "700",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Facturas"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "86rpc",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b8b8b8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6783.363639116287,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "50px",
+      "fontWeight": "700",
+      "y1": -0.7272727489471436,
+      "width": 85.5,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3972.25,
+      "x1": 37.25,
+      "y2": 60.36363911628723,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 122.75,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 61.090911865234375,
+      "text": "100"
+    },
+    {
+      "y": 6816.454551696777,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 60,
+      "width": 104.76136016845703,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3962.6136379241943,
+      "x1": 27.613637924194336,
+      "y2": 93.45455169677734,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 132.37499809265137,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.454551696777344,
+      "text": "Facturas"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bd7584638d9",
+  "name": "Esta cuenta no tiene permisos para acceder al rol seleccionado.",
+  "type": "text",
+  "x": 5492.999999999998,
+  "y": 6511,
+  "width": 498,
+  "height": 49,
+  "rotation": 0,
+  "selrect": {
+    "x": 5492.999999999998,
+    "y": 6511,
+    "width": 498,
+    "height": 49,
+    "x1": 5492.999999999998,
+    "y1": 6511,
+    "x2": 5990.999999999998,
+    "y2": 6560
+  },
+  "points": [
+    {
+      "x": 5492.999999999998,
+      "y": 6511
+    },
+    {
+      "x": 5990.999999999998,
+      "y": 6511
+    },
+    {
+      "x": 5990.999999999998,
+      "y": 6560
+    },
+    {
+      "x": 5492.999999999998,
+      "y": 6560
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd7584638d3",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd7584638d3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Esta cuenta no tiene permisos para acceder al rol seleccionado."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "eq25c",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6539.363637208939,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 478.9545593261719,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5502.522727966307,
+      "x1": 9.522727966308594,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 488.47728729248047,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Esta cuenta no tiene permisos para acceder al "
+    },
+    {
+      "y": 6568.159091949463,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": 28.06818199157715,
+      "width": 172.5795440673828,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5655.704544067381,
+      "x1": 162.7045440673828,
+      "y2": 57.15909194946289,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 335.2840881347656,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "rol seleccionado."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

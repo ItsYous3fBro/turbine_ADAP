@@ -1,0 +1,74 @@
+{
+  "id": "103d42e4-e897-4912-ab27-3df6cb61a8e5",
+  "name": "Objetivo Sep",
+  "type": "rect",
+  "x": 13884,
+  "y": 16934,
+  "width": 64,
+  "height": 4,
+  "rotation": 0,
+  "selrect": {
+    "x": 13884,
+    "y": 16934,
+    "width": 64,
+    "height": 4,
+    "x1": 13884,
+    "y1": 16934,
+    "x2": 13948,
+    "y2": 16938
+  },
+  "points": [
+    {
+      "x": 13884,
+      "y": 16934
+    },
+    {
+      "x": 13948,
+      "y": 16934
+    },
+    {
+      "x": 13948,
+      "y": 16938
+    },
+    {
+      "x": 13884,
+      "y": 16938
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 2,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 2,
+  "r1": 2,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 2,
+  "fills": [
+    {
+      "fillColor": "#F5B94A",
+      "fillOpacity": 1
+    }
+  ]
+}

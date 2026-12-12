@@ -1,0 +1,115 @@
+{
+  "id": "fb44a7c3-061f-4475-9ee5-4a09fbe44e0a",
+  "name": "14.2 - Proponer cambio de nivel",
+  "type": "frame",
+  "x": -9137,
+  "y": 13004,
+  "width": 1920,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": -9137,
+    "y": 13004,
+    "width": 1920,
+    "height": 1080,
+    "x1": -9137,
+    "y1": 13004,
+    "x2": -7217,
+    "y2": 14084
+  },
+  "points": [
+    {
+      "x": -9137,
+      "y": 13004
+    },
+    {
+      "x": -7217,
+      "y": 13004
+    },
+    {
+      "x": -7217,
+      "y": 14084
+    },
+    {
+      "x": -9137,
+      "y": 14084
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#FFFFFF",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "e7acc74c-3986-420f-bd84-08836d43ccb6",
+    "9444b3d7-9076-43e4-abf4-e6200561a506",
+    "33ae126f-a65b-425c-b0d7-dec04eced445",
+    "d028b297-ae16-40a5-9d42-16930f931eb4",
+    "c083abe8-98e8-4092-ab08-11258267e7f6",
+    "ab6d4c98-aa62-4f9c-ba69-c7d4269d1a29",
+    "786a207d-9158-4770-8bad-3166bd2d7042",
+    "181acaab-f219-482a-9118-72e1b6b2010e",
+    "a58e36b5-0f6b-4046-86e5-13c74cef445e",
+    "c0cc80c4-b399-4947-81db-3abc5b8fb272",
+    "34f82c90-85e8-4473-a0bb-13ae88f671bd",
+    "bfa0be71-736a-4416-a87e-7988dbd2cece",
+    "efbd3181-b27d-45dc-99e3-1f6d2b962c8d",
+    "02c03844-fd87-41ac-81d3-d20e3d8ff011",
+    "862d39a1-ee8b-421e-b307-df8bc93ddcc6",
+    "62b506de-19c8-4e7b-9149-2e1b9e73faa8",
+    "45864259-bcf0-49e1-aee4-644c5ed6d38b",
+    "3d923a97-2975-40ae-a259-9cf2e644cd08",
+    "407e57d9-5838-45f3-9aae-a204ccf9789d",
+    "4ae53248-6921-4219-bbeb-e2732ddab24a",
+    "9440e8e1-6dcd-41b9-b714-56554ccdfb67",
+    "9d6ae8cb-062d-4b17-b232-ba4e671e369c",
+    "2eab8414-1e31-4533-b88b-45d4f2217743",
+    "d3d26f3e-58ae-4fcd-8e03-eef886f9dda2",
+    "fa603e34-eb93-459e-b132-df871518ee24",
+    "a1115914-c2ba-4489-95de-656d0b24b7aa",
+    "1eef08ef-8985-49c7-8509-080113ef841e",
+    "4607a91b-bd5c-4353-bc96-20158e2f559c",
+    "02f20692-3f73-4d3b-898b-73ddf71a197a",
+    "1af0fc4e-caf3-4976-b0ed-449aa5986a4e",
+    "e3fb2ef9-aef6-4e85-82de-affcba2f3f0e",
+    "33e31bab-30ab-4376-a859-1d4960382f61",
+    "740e7c7f-19e0-4cbd-b6e6-473a5706d5af",
+    "6fc6a766-e198-48bd-8446-67cc3958dfa2",
+    "2a78bc18-bc2d-4849-8270-b6a54a6560ed",
+    "1d1af593-c7d1-4f72-81ca-144c3cf995eb",
+    "bc200e12-bf89-40c8-af4f-92f4be519c2a",
+    "b163e86a-bcc2-4e8a-9cb0-81f23830f9ae",
+    "02d74411-2a37-4329-89ad-8e969d10dfda"
+  ]
+}

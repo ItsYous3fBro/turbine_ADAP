@@ -1,0 +1,145 @@
+{
+  "id": "49c9a006-ba89-4e53-b7b3-a80c579d0e56",
+  "name": "Revisi\u00f3n y excepciones",
+  "type": "text",
+  "x": -10247,
+  "y": 13254,
+  "width": 1550,
+  "height": 45.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -10247,
+    "y": 13254,
+    "width": 1550,
+    "height": 45,
+    "x1": -10247,
+    "y1": 13254,
+    "x2": -8697,
+    "y2": 13299
+  },
+  "points": [
+    {
+      "x": -10247,
+      "y": 13254
+    },
+    {
+      "x": -8697,
+      "y": 13254
+    },
+    {
+      "x": -8697,
+      "y": 13299
+    },
+    {
+      "x": -10247,
+      "y": 13299
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "frameId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "30",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Revisi\u00f3n y excepciones"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "30",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13289.636363267899,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 297.852294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -10247,
+      "x1": 0,
+      "y2": 35.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 297.852294921875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 36.3636360168457,
+      "text": "Revisi\u00f3n y excepciones"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

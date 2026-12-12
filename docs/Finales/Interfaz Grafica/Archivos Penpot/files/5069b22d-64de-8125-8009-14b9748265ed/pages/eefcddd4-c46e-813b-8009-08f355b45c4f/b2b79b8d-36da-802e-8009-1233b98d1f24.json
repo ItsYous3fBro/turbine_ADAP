@@ -1,0 +1,145 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-1233b98d1f24",
+  "name": "Acciones",
+  "type": "text",
+  "x": 8475,
+  "y": 9314,
+  "width": 106,
+  "height": 19,
+  "rotation": 0,
+  "selrect": {
+    "x": 8475,
+    "y": 9314,
+    "width": 106,
+    "height": 19,
+    "x1": 8475,
+    "y1": 9314,
+    "x2": 8581,
+    "y2": 9333
+  },
+  "points": [
+    {
+      "x": 8475,
+      "y": 9314
+    },
+    {
+      "x": 8581,
+      "y": 9314
+    },
+    {
+      "x": 8581,
+      "y": 9333
+    },
+    {
+      "x": 8475,
+      "y": 9333
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-12333d39ebac",
+  "frameId": "b2b79b8d-36da-802e-8009-12333d39ebac",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Acciones"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "5td3m",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 9337.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 78.93182373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 8475,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 78.93182373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Acciones"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

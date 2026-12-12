@@ -1,0 +1,172 @@
+{
+  "id": "1b0afbfa-f280-80c7-8009-13365c0d509d",
+  "name": "Configura los principales par\u00e1metros de facturaci\u00f3n y cobro.",
+  "type": "text",
+  "x": 5898.999411122852,
+  "y": 16897.000026855498,
+  "width": 405.0001162805693,
+  "height": 14.000008050024917,
+  "rotation": 0,
+  "selrect": {
+    "x": 5898.999411122852,
+    "y": 16897.000026855498,
+    "width": 405.0001162805693,
+    "height": 14.000008050024917,
+    "x1": 5898.999411122852,
+    "y1": 16897.000026855498,
+    "x2": 6303.999527403421,
+    "y2": 16911.000034905523
+  },
+  "points": [
+    {
+      "x": 5898.999411122852,
+      "y": 16897.000026855498
+    },
+    {
+      "x": 6303.999527403421,
+      "y": 16897.000026855498
+    },
+    {
+      "x": 6303.999527403421,
+      "y": 16911.000034905523
+    },
+    {
+      "x": 5898.999411122852,
+      "y": 16911.000034905523
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Configura los principales par\u00e1metros de facturaci\u00f3n y cobro."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "y": 16921.800027999907,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 361.70001220703125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5898.999411122852,
+      "x1": 0,
+      "y2": 24.80000114440918,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 361.70001220703125,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.80000114440918,
+      "text": "Configura los principales par\u00e1metros de "
+    },
+    {
+      "y": 16947.000026855498,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 25.200000762939453,
+      "width": 178.875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5898.999411122852,
+      "x1": 0,
+      "y2": 50,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 178.875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.799999237060547,
+      "text": "facturaci\u00f3n y cobro."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

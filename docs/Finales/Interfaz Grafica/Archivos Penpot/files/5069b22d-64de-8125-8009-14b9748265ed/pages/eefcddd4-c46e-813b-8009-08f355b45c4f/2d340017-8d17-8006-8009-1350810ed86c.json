@@ -1,0 +1,69 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed86c",
+  "name": "Punto",
+  "type": "circle",
+  "x": 299,
+  "y": 12307,
+  "width": 8,
+  "height": 8,
+  "rotation": 0,
+  "selrect": {
+    "x": 299,
+    "y": 12307,
+    "width": 8,
+    "height": 8,
+    "x1": 299,
+    "y1": 12307,
+    "x2": 307,
+    "y2": 12315
+  },
+  "points": [
+    {
+      "x": 299,
+      "y": 12307
+    },
+    {
+      "x": 307,
+      "y": 12307
+    },
+    {
+      "x": 307,
+      "y": 12315
+    },
+    {
+      "x": 299,
+      "y": 12315
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed83d",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed7bc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [
+    {
+      "fillColor": "#e65b65",
+      "fillOpacity": 1
+    }
+  ]
+}

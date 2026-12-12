@@ -1,0 +1,145 @@
+{
+  "id": "a3ca690e-0fc0-44a3-8bc2-1cf1a5a01a18",
+  "name": "Nordik SL  \u00b7  F-2026-0121  \u00b7  Prioridad ",
+  "type": "text",
+  "x": 17330,
+  "y": 15136,
+  "width": 1450,
+  "height": 34,
+  "rotation": 0,
+  "selrect": {
+    "x": 17330,
+    "y": 15136,
+    "width": 1450,
+    "height": 34,
+    "x1": 17330,
+    "y1": 15136,
+    "x2": 18780,
+    "y2": 15170
+  },
+  "points": [
+    {
+      "x": 17330,
+      "y": 15136
+    },
+    {
+      "x": 18780,
+      "y": 15136
+    },
+    {
+      "x": 18780,
+      "y": 15170
+    },
+    {
+      "x": 17330,
+      "y": 15170
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "frameId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nordik SL  \u00b7  F-2026-0121  \u00b7  Prioridad alta"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "e4205",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15163.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 506.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 17330,
+      "x1": 0,
+      "y2": 27.599999999999998,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 506.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 27.599999999999998,
+      "text": "Nordik SL  \u00b7  F-2026-0121  \u00b7  Prioridad alta"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "2a50eff8-b2b5-80ce-8006-17a4d2a3c61b",
+  "name": "Avatars \/ Avatar Icon lg",
+  "type": "frame",
+  "x": 0.0,
+  "y": 0.0,
+  "width": 56,
+  "height": 56,
+  "rotation": 0,
+  "selrect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 56,
+    "height": 56,
+    "x1": 0.0,
+    "y1": 0.0,
+    "x2": 56.0,
+    "y2": 56.0
+  },
+  "points": [
+    {
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "x": 56.0,
+      "y": 0.0
+    },
+    {
+      "x": 56.0,
+      "y": 56.0
+    },
+    {
+      "x": 0.0,
+      "y": 56.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "hideInViewer": true,
+  "r2": 0,
+  "componentRoot": true,
+  "showContent": true,
+  "proportionLock": false,
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "r3": 0,
+  "r1": 0,
+  "componentId": "2a50eff8-b2b5-80ce-8006-17a4d2a41cd8",
+  "strokes": [],
+  "mainInstance": true,
+  "proportion": 1,
+  "r4": 0,
+  "fills": [],
+  "componentFile": "5069b22d-64de-8125-8009-14b9748265ed",
+  "shapes": [
+    "0604c1ca-bdd0-801c-8006-0c3d8cfc759b"
+  ]
+}

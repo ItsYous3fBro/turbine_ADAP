@@ -1,0 +1,145 @@
+{
+  "id": "60cd6e7b-2111-8094-8009-0a24363cacdf",
+  "name": "Iniciar sesi\u00f3n",
+  "type": "text",
+  "x": 3478.180722891567,
+  "y": 240.86070418853217,
+  "width": 159.99428571428598,
+  "height": 25.258999632075245,
+  "rotation": 0,
+  "selrect": {
+    "x": 3478.180722891567,
+    "y": 240.86070418853217,
+    "width": 159.99428571428598,
+    "height": 25.258999632075245,
+    "x1": 3478.180722891567,
+    "y1": 240.86070418853217,
+    "x2": 3638.175008605853,
+    "y2": 266.1197038206074
+  },
+  "points": [
+    {
+      "x": 3478.180722891567,
+      "y": 240.86070418853217
+    },
+    {
+      "x": 3638.175008605853,
+      "y": 240.86070418853217
+    },
+    {
+      "x": 3638.175008605853,
+      "y": 266.1197038206074
+    },
+    {
+      "x": 3478.180722891567,
+      "y": 266.1197038206074
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "dc8a97a6-3072-8006-8009-0a3a77604f37",
+  "frameId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Iniciar sesi\u00f3n"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "4v757",
+            "fontSize": "26",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 272.133431439585,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 142.80682373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3478.180722891567,
+      "x1": 0,
+      "y2": 31.272727251052856,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 142.80682373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 32,
+      "text": "Iniciar sesi\u00f3n"
+    }
+  ]
+}

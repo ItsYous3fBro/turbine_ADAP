@@ -1,0 +1,74 @@
+{
+  "id": "cd25315a-f64a-44e8-8c9a-a1b80aa18890",
+  "name": "Barra Abr",
+  "type": "rect",
+  "x": 13472,
+  "y": 16996,
+  "width": 48,
+  "height": 225,
+  "rotation": 0,
+  "selrect": {
+    "x": 13472,
+    "y": 16996,
+    "width": 48,
+    "height": 225,
+    "x1": 13472,
+    "y1": 16996,
+    "x2": 13520,
+    "y2": 17221
+  },
+  "points": [
+    {
+      "x": 13472,
+      "y": 16996
+    },
+    {
+      "x": 13520,
+      "y": 16996
+    },
+    {
+      "x": 13520,
+      "y": 17221
+    },
+    {
+      "x": 13472,
+      "y": 17221
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 6,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 6,
+  "r1": 6,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 6,
+  "fills": [
+    {
+      "fillColor": "#0875F9",
+      "fillOpacity": 1
+    }
+  ]
+}

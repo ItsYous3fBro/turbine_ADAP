@@ -1,0 +1,153 @@
+{
+  "id": "526820bb-f333-43ca-8bb6-2dce0ff1c8b4",
+  "name": "Guardar cliente",
+  "type": "text",
+  "x": -2710.0001220703125,
+  "y": 6873.000244140625,
+  "width": 275,
+  "height": 33.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -2710.0001220703125,
+    "y": 6873.000244140625,
+    "width": 275,
+    "height": 33.0,
+    "x1": -2710.0001220703125,
+    "y1": 6873.000244140625,
+    "x2": -2435.0001220703125,
+    "y2": 6906.000244140625
+  },
+  "points": [
+    {
+      "x": -2710.0001220703125,
+      "y": 6873.000244140625
+    },
+    {
+      "x": -2435.0001220703125,
+      "y": 6873.000244140625
+    },
+    {
+      "x": -2435.0001220703125,
+      "y": 6906.000244140625
+    },
+    {
+      "x": -2710.0001220703125,
+      "y": 6906.000244140625
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-1320b051107d",
+  "frameId": "18e292c0-1fc9-80d5-8009-1320b051107d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Guardar cliente"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "18e292c0-1fc9-80d5-8009-131c224a5118",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 6899.1820640563965,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 143.1704559326172,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -2710.0001220703125,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 143.1704559326172,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Guardar cliente"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

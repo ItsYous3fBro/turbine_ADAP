@@ -1,0 +1,68 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-12369fdbc4b7",
+  "name": "Bot\u00f3n promover",
+  "type": "group",
+  "x": 6385,
+  "y": 8184,
+  "width": 238,
+  "height": 36,
+  "rotation": 0,
+  "selrect": {
+    "x": 6385,
+    "y": 8184,
+    "width": 238,
+    "height": 36,
+    "x1": 6385,
+    "y1": 8184,
+    "x2": 6623,
+    "y2": 8220
+  },
+  "points": [
+    {
+      "x": 6385,
+      "y": 8184
+    },
+    {
+      "x": 6623,
+      "y": 8184
+    },
+    {
+      "x": 6623,
+      "y": 8220
+    },
+    {
+      "x": 6385,
+      "y": 8220
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+  "frameId": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+  "flipX": null,
+  "flipY": null,
+  "index": 46,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "b2b79b8d-36da-802e-8009-12303c32726b",
+    "b2b79b8d-36da-802e-8009-122f97e43d72"
+  ]
+}

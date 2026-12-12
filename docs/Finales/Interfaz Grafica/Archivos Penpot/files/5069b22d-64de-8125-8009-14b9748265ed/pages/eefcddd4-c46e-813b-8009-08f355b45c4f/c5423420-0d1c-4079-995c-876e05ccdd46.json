@@ -1,0 +1,145 @@
+{
+  "id": "c5423420-0d1c-4079-995c-876e05ccdd46",
+  "name": "Cobros y conciliaci\u00f3n",
+  "type": "text",
+  "x": 4884.999616616868,
+  "y": 16586.999924309137,
+  "width": 1200,
+  "height": 60.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 4884.999616616868,
+    "y": 16586.999924309137,
+    "width": 1200,
+    "height": 60,
+    "x1": 4884.999616616868,
+    "y1": 16586.999924309137,
+    "x2": 6084.999616616868,
+    "y2": 16646.999924309137
+  },
+  "points": [
+    {
+      "x": 4884.999616616868,
+      "y": 16586.999924309137
+    },
+    {
+      "x": 6084.999616616868,
+      "y": 16586.999924309137
+    },
+    {
+      "x": 6084.999616616868,
+      "y": 16646.999924309137
+    },
+    {
+      "x": 4884.999616616868,
+      "y": 16646.999924309137
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "40",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cobros y conciliaci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "40",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16634.999924309137,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 393.1499938964844,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4884.999616616868,
+      "x1": 0,
+      "y2": 48,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 393.1499938964844,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 48,
+      "text": "Cobros y conciliaci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

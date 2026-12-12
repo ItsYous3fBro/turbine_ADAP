@@ -1,0 +1,176 @@
+{
+  "id": "0f14d90d-0f09-478a-8df8-d86bc9e5538e",
+  "name": "MP",
+  "type": "text",
+  "x": -3775.0001220703125,
+  "y": 6963.000244140625,
+  "width": 19,
+  "height": 15,
+  "rotation": 0,
+  "selrect": {
+    "x": -3775.0001220703125,
+    "y": 6963.000244140625,
+    "width": 19,
+    "height": 15,
+    "x1": -3775.0001220703125,
+    "y1": 6963.000244140625,
+    "x2": -3756.0001220703125,
+    "y2": 6978.000244140625
+  },
+  "points": [
+    {
+      "x": -3775.0001220703125,
+      "y": 6963.000244140625
+    },
+    {
+      "x": -3756.0001220703125,
+      "y": 6963.000244140625
+    },
+    {
+      "x": -3756.0001220703125,
+      "y": 6978.000244140625
+    },
+    {
+      "x": -3775.0001220703125,
+      "y": 6978.000244140625
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "397bddee-eddc-4da5-9d55-d6513f40c604",
+  "frameId": "18e292c0-1fc9-80d5-8009-1320b051107d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "sourcesanspro",
+                "fontSize": "24",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "sourcesanspro",
+                "text": "MP"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "sourcesanspro",
+            "key": "61dr2",
+            "fontSize": "24",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "sourcesanspro"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7154.1201171875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "sourcesanspro",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 18.27978515625,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": -7016,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "sourcesanspro",
+      "height": 33.0400390625,
+      "text": "M"
+    },
+    {
+      "y": 7183.1201171875,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "sourcesanspro",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 14.5400390625,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": -7016,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "sourcesanspro",
+      "height": 33.0400390625,
+      "text": "P"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

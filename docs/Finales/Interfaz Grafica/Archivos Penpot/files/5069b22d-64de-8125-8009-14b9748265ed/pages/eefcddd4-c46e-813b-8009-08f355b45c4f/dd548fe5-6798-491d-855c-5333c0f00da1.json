@@ -1,0 +1,145 @@
+{
+  "id": "dd548fe5-6798-491d-855c-5333c0f00da1",
+  "name": "Cobro no identificado",
+  "type": "text",
+  "x": 9394,
+  "y": 15283,
+  "width": 1002,
+  "height": 42.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 9394,
+    "y": 15283,
+    "width": 1002,
+    "height": 42,
+    "x1": 9394,
+    "y1": 15283,
+    "x2": 10396,
+    "y2": 15325
+  },
+  "points": [
+    {
+      "x": 9394,
+      "y": 15283
+    },
+    {
+      "x": 10396,
+      "y": 15283
+    },
+    {
+      "x": 10396,
+      "y": 15325
+    },
+    {
+      "x": 9394,
+      "y": 15325
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f869151b-bc4c-4c8a-9dda-a22f59253844",
+  "frameId": "f869151b-bc4c-4c8a-9dda-a22f59253844",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cobro no identificado"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15316.45454788208,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 276.2613830566406,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 9394,
+      "x1": 0,
+      "y2": 33.45454788208008,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 276.2613830566406,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.45454788208008,
+      "text": "Cobro no identificado"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

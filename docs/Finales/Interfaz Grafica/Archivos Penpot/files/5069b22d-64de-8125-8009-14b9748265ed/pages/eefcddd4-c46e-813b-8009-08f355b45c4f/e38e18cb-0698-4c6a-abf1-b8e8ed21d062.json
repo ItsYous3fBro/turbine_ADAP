@@ -1,0 +1,145 @@
+{
+  "id": "e38e18cb-0698-4c6a-abf1-b8e8ed21d062",
+  "name": "Enviar recordatorio",
+  "type": "text",
+  "x": 11730,
+  "y": 15895.0,
+  "width": 340,
+  "height": 32,
+  "rotation": 0,
+  "selrect": {
+    "x": 11730,
+    "y": 15895.0,
+    "width": 340,
+    "height": 32,
+    "x1": 11730,
+    "y1": 15895.0,
+    "x2": 12070,
+    "y2": 15927.0
+  },
+  "points": [
+    {
+      "x": 11730,
+      "y": 15895.0
+    },
+    {
+      "x": 12070,
+      "y": 15895.0
+    },
+    {
+      "x": 12070,
+      "y": 15927.0
+    },
+    {
+      "x": 11730,
+      "y": 15927.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bce9d66-b604-4685-acfd-95be99d19fb7",
+  "frameId": "6bce9d66-b604-4685-acfd-95be99d19fb7",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Enviar recordatorio"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "66672",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15920.2,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 199.5,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 11800.25,
+      "x1": 0,
+      "y2": 25.2,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 199.5,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 25.2,
+      "text": "Enviar recordatorio"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

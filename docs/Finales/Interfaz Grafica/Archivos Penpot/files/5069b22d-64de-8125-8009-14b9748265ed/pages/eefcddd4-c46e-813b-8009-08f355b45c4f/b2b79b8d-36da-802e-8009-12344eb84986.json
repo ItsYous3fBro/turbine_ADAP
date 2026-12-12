@@ -1,0 +1,222 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-12344eb84986",
+  "name": "Introduce el correo corporativo del usuario que deseas invitar, se le enviar\u00e1 un enlace para crear su cuenta inicializada c\u00f3mo usuario est\u00e1ndar con posibilidad a promover a administrador por un superadministrador",
+  "type": "text",
+  "x": 5489.999999999999,
+  "y": 9130,
+  "width": 504,
+  "height": 73,
+  "rotation": 0,
+  "selrect": {
+    "x": 5489.999999999999,
+    "y": 9130,
+    "width": 504,
+    "height": 73,
+    "x1": 5489.999999999999,
+    "y1": 9130,
+    "x2": 5993.999999999999,
+    "y2": 9203
+  },
+  "points": [
+    {
+      "x": 5489.999999999999,
+      "y": 9130
+    },
+    {
+      "x": 5993.999999999999,
+      "y": 9130
+    },
+    {
+      "x": 5993.999999999999,
+      "y": 9203
+    },
+    {
+      "x": 5489.999999999999,
+      "y": 9203
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "frameId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#d2d2d2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Introduce el correo corporativo del usuario que deseas invitar, se le enviar\u00e1 un enlace para crear su cuenta inicializada c\u00f3mo usuario est\u00e1ndar con posibilidad a promover a administrador por un superadministrador"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "b69d4",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#d2d2d2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "y": 9153.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 469.65911865234375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5507.170455932616,
+      "x1": 17.170455932617188,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 486.82957458496094,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Introduce el correo corporativo del usuario que deseas "
+    },
+    {
+      "y": 9178,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 23.272727966308594,
+      "width": 438.69317626953125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5522.647727966308,
+      "x1": 32.647727966308594,
+      "y2": 48,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 471.34090423583984,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "invitar, se le enviar\u00e1 un enlace para crear su cuenta "
+    },
+    {
+      "y": 9202,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 47.272727966308594,
+      "width": 445.55682373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5519.215909957885,
+      "x1": 29.215909957885742,
+      "y2": 72,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 474.7727336883545,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "inicializada c\u00f3mo usuario est\u00e1ndar con posibilidad a "
+    },
+    {
+      "y": 9226,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 71.2727279663086,
+      "width": 450.7727355957031,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5516.613637924193,
+      "x1": 26.613637924194336,
+      "y2": 96,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 477.38637351989746,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "promover a administrador por un superadministrador"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

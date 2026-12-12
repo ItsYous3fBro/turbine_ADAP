@@ -1,0 +1,145 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bd46c8096cc",
+  "name": "Superadministrador",
+  "type": "text",
+  "x": 3107,
+  "y": 3594,
+  "width": 324.5895595550537,
+  "height": 101,
+  "rotation": 0,
+  "selrect": {
+    "x": 3107,
+    "y": 3594,
+    "width": 324.5895595550537,
+    "height": 101,
+    "x1": 3107,
+    "y1": 3594,
+    "x2": 3431.5895595550537,
+    "y2": 3695
+  },
+  "points": [
+    {
+      "x": 3107,
+      "y": 3594
+    },
+    {
+      "x": 3431.5895595550537,
+      "y": 3594
+    },
+    {
+      "x": 3431.5895595550537,
+      "y": 3695
+    },
+    {
+      "x": 3107,
+      "y": 3695
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd46c8096ca",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd3527df2fb",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "38",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Superadministrador"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "15a3t",
+            "fontSize": "38",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 3639.81818318367,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "38px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 320.6704406738281,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3108.9545454978943,
+      "x1": 1.954545497894287,
+      "y2": 45.818183183670044,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 322.6249861717224,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 46.54545593261719,
+      "text": "Superadministrador"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,145 @@
+{
+  "id": "0fb66ca2-0f3f-4ba8-b734-3b975fdeb65d",
+  "name": "Hist\u00f3rico de objetivos",
+  "type": "text",
+  "x": 15284,
+  "y": 16853,
+  "width": 770,
+  "height": 42,
+  "rotation": 0,
+  "selrect": {
+    "x": 15284,
+    "y": 16853,
+    "width": 770,
+    "height": 42,
+    "x1": 15284,
+    "y1": 16853,
+    "x2": 16054,
+    "y2": 16895
+  },
+  "points": [
+    {
+      "x": 15284,
+      "y": 16853
+    },
+    {
+      "x": 16054,
+      "y": 16853
+    },
+    {
+      "x": 16054,
+      "y": 16895
+    },
+    {
+      "x": 15284,
+      "y": 16895
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "21215d13-d040-4789-9d49-69650e5ea44c",
+  "frameId": "21215d13-d040-4789-9d49-69650e5ea44c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Hist\u00f3rico de objetivos"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "a93cf",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16886.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 338.8,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 15284,
+      "x1": 0,
+      "y2": 33.6,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 338.8,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.6,
+      "text": "Hist\u00f3rico de objetivos"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10e16bd6045d",
+  "name": "Bot\u00f3n perfil",
+  "type": "group",
+  "x": 2812,
+  "y": 6987,
+  "width": 50,
+  "height": 50,
+  "rotation": 0,
+  "selrect": {
+    "x": 2812,
+    "y": 6987,
+    "width": 50,
+    "height": 50,
+    "x1": 2812,
+    "y1": 6987,
+    "x2": 2862,
+    "y2": 7037
+  },
+  "points": [
+    {
+      "x": 2812,
+      "y": 6987
+    },
+    {
+      "x": 2862,
+      "y": 6987
+    },
+    {
+      "x": 2862,
+      "y": 7037
+    },
+    {
+      "x": 2812,
+      "y": 7037
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "flipX": null,
+  "flipY": null,
+  "index": 11,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "6bb227af-58b0-8099-8009-10f20fa4e2b7",
+      "preserveScroll": false
+    }
+  ],
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "ea3f16d2-2778-8065-8009-0e932a88157d",
+    "ea3f16d2-2778-8065-8009-0e94905428b8"
+  ]
+}

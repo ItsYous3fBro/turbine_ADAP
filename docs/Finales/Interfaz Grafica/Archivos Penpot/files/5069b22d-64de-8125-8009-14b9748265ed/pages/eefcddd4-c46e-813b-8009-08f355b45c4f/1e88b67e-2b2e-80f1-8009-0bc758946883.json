@@ -1,0 +1,78 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bc758946883",
+  "name": "Fondo tecnol\u00f3gico azul futurista",
+  "type": "rect",
+  "x": 3831,
+  "y": 185,
+  "width": 1921,
+  "height": 1089,
+  "rotation": 0,
+  "selrect": {
+    "x": 3831,
+    "y": 185,
+    "width": 1921,
+    "height": 1089,
+    "x1": 3831,
+    "y1": 185,
+    "x2": 5752,
+    "y2": 1274
+  },
+  "points": [
+    {
+      "x": 3831,
+      "y": 185
+    },
+    {
+      "x": 5752,
+      "y": 185
+    },
+    {
+      "x": 5752,
+      "y": 1274
+    },
+    {
+      "x": 3831,
+      "y": 1274
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "614abba9-c3f5-8079-8009-0a82e4321369",
+  "frameId": "614abba9-c3f5-8079-8009-0a82e4321369",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1.7768331562167907,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 1672,
+        "height": 941,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf2294a",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

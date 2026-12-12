@@ -1,0 +1,72 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10f120fe7146",
+  "name": "Estad\u00edsticas",
+  "type": "group",
+  "x": 4197,
+  "y": 6673,
+  "width": 475,
+  "height": 181,
+  "rotation": 0,
+  "selrect": {
+    "x": 4197,
+    "y": 6673,
+    "width": 475,
+    "height": 181,
+    "x1": 4197,
+    "y1": 6673,
+    "x2": 4672,
+    "y2": 6854
+  },
+  "points": [
+    {
+      "x": 4197,
+      "y": 6673
+    },
+    {
+      "x": 4672,
+      "y": 6673
+    },
+    {
+      "x": 4672,
+      "y": 6854
+    },
+    {
+      "x": 4197,
+      "y": 6854
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "flipX": false,
+  "flipY": false,
+  "index": 46,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6bb227af-58b0-8099-8009-10f03d45ecd5",
+    "6bb227af-58b0-8099-8009-10f08cbfe214",
+    "6bb227af-58b0-8099-8009-10f096c61a8c",
+    "6bb227af-58b0-8099-8009-10f0d3c8ab5b",
+    "6bb227af-58b0-8099-8009-10f0efd7f2fc",
+    "6bb227af-58b0-8099-8009-10f0fbeb9a2d"
+  ]
+}

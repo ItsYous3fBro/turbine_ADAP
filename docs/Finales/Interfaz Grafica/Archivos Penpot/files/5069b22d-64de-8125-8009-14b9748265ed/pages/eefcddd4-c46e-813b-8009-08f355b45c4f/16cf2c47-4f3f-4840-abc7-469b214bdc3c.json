@@ -1,0 +1,145 @@
+{
+  "id": "16cf2c47-4f3f-4840-abc7-469b214bdc3c",
+  "name": "Rebote de env\u00edo",
+  "type": "text",
+  "x": 13230,
+  "y": 15297,
+  "width": 900,
+  "height": 39,
+  "rotation": 0,
+  "selrect": {
+    "x": 13230,
+    "y": 15297,
+    "width": 900,
+    "height": 39,
+    "x1": 13230,
+    "y1": 15297,
+    "x2": 14130,
+    "y2": 15336
+  },
+  "points": [
+    {
+      "x": 13230,
+      "y": 15297
+    },
+    {
+      "x": 14130,
+      "y": 15297
+    },
+    {
+      "x": 14130,
+      "y": 15336
+    },
+    {
+      "x": 13230,
+      "y": 15336
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "frameId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Rebote de env\u00edo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "45dca",
+            "fontSize": "26",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15328.2,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 214.50000000000003,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 13230,
+      "x1": 0,
+      "y2": 31.2,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 214.50000000000003,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 31.2,
+      "text": "Rebote de env\u00edo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

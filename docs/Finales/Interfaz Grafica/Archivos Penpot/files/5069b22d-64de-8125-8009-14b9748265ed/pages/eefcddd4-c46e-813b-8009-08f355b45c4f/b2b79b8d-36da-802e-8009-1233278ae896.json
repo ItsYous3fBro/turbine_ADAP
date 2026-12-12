@@ -1,0 +1,216 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-1233278ae896",
+  "name": "Gesti\u00f3n de usuarios\nGestiona las cuentas de la plataforma, su estdo y rol asignado",
+  "type": "text",
+  "x": 4898,
+  "y": 8739,
+  "width": 751,
+  "height": 94,
+  "rotation": 0,
+  "selrect": {
+    "x": 4898,
+    "y": 8739,
+    "width": 751,
+    "height": 94,
+    "x1": 4898,
+    "y1": 8739,
+    "x2": 5649,
+    "y2": 8833
+  },
+  "points": [
+    {
+      "x": 4898,
+      "y": 8739
+    },
+    {
+      "x": 5649,
+      "y": 8739
+    },
+    {
+      "x": 5649,
+      "y": 8833
+    },
+    {
+      "x": 4898,
+      "y": 8833
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "frameId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "flipX": null,
+  "flipY": null,
+  "lastResizeDirection": "horizontal",
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "50",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Gesti\u00f3n de usuarios"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "f300i",
+            "fontSize": "50",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Gestiona las cuentas de la plataforma, su estdo y rol asignado"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "6ue39",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8799.363639116287,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "50px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 423.3409118652344,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4898,
+      "x1": 0,
+      "y2": 60.36363911628723,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 423.3409118652344,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 61.090911865234375,
+      "text": "Gesti\u00f3n de usuarios"
+    },
+    {
+      "y": 8832.454551696777,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 60,
+      "width": 737.9204711914062,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4898,
+      "x1": 0,
+      "y2": 93.45455169677734,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 737.9204711914062,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.454551696777344,
+      "text": "Gestiona las cuentas de la plataforma, su estdo y rol asignado"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

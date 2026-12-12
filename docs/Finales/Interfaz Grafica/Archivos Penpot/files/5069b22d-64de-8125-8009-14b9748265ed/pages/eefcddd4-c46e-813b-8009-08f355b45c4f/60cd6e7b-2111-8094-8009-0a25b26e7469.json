@@ -1,0 +1,191 @@
+{
+  "id": "60cd6e7b-2111-8094-8009-0a25b26e7469",
+  "name": "Automatiza lo repetitivo. Controla lo importante.",
+  "type": "text",
+  "x": 2089.7514285714287,
+  "y": 438.9149416161578,
+  "width": 1452.4971428571425,
+  "height": 565.1701167676847,
+  "rotation": 0,
+  "selrect": {
+    "x": 2089.7514285714287,
+    "y": 438.9149416161578,
+    "width": 1452.4971428571425,
+    "height": 565.1701167676847,
+    "x1": 2089.7514285714287,
+    "y1": 438.9149416161578,
+    "x2": 3542.2485714285713,
+    "y2": 1004.0850583838426
+  },
+  "points": [
+    {
+      "x": 2089.751428571429,
+      "y": 438.91494161615776
+    },
+    {
+      "x": 3542.2485714285713,
+      "y": 438.91494161615776
+    },
+    {
+      "x": 3542.2485714285713,
+      "y": 1004.0850583838426
+    },
+    {
+      "x": 2089.751428571429,
+      "y": 1004.0850583838426
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "frameId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.05",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.05",
+                "fontStyle": "normal",
+                "textTransform": "unset",
+                "textAlign": "center",
+                "fontId": "gfont-stack-sans-headline",
+                "fontSize": "100",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Stack Sans Headline",
+                "text": "Automatiza lo repetitivo. "
+              },
+              {
+                "lineHeight": "1.05",
+                "fontStyle": "normal",
+                "textTransform": "unset",
+                "textAlign": "center",
+                "fontId": "gfont-stack-sans-headline",
+                "fontSize": "100",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#0f73fb",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Stack Sans Headline",
+                "text": "Controla lo importante."
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "unset",
+            "textAlign": "center",
+            "fontId": "gfont-stack-sans-headline",
+            "key": "85g0j",
+            "fontSize": "100",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Stack Sans Headline"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 556.0058553887409,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "100px",
+      "fontWeight": "400",
+      "y1": -13.090909957885742,
+      "width": 1125.8067626953125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2253.092340436663,
+      "x1": 163.34091186523438,
+      "y2": 117.09091377258301,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 1289.1476745605469,
+      "direction": "ltr",
+      "fontFamily": "\"Stack Sans Headline\"",
+      "height": 130.18182373046875,
+      "text": "Automatiza lo repetitivo. "
+    },
+    {
+      "y": 661.0058611107868,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "100px",
+      "fontWeight": "400",
+      "y1": 91.90909576416016,
+      "width": 1054.102294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2288.944620099749,
+      "x1": 199.1931915283203,
+      "y2": 222.0909194946289,
+      "fills": [
+        {
+          "fillColor": "#0f73fb",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 1253.2954864501953,
+      "direction": "ltr",
+      "fontFamily": "\"Stack Sans Headline\"",
+      "height": 130.18182373046875,
+      "text": "Controla lo importante."
+    }
+  ]
+}

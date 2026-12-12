@@ -1,0 +1,145 @@
+{
+  "id": "7ec55a10-f274-4e6a-9099-cda94381dd1f",
+  "name": "\u2637   Par\u00e1metros de negocio",
+  "type": "text",
+  "x": 2984,
+  "y": 7639,
+  "width": 360,
+  "height": 33.75,
+  "rotation": 0,
+  "selrect": {
+    "x": 2984,
+    "y": 7639,
+    "width": 360,
+    "height": 33.75,
+    "x1": 2984,
+    "y1": 7639,
+    "x2": 3344,
+    "y2": 7672.75
+  },
+  "points": [
+    {
+      "x": 2984,
+      "y": 7639
+    },
+    {
+      "x": 3344,
+      "y": 7639
+    },
+    {
+      "x": 3344,
+      "y": 7672.75
+    },
+    {
+      "x": 2984,
+      "y": 7672.75
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "frameId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "\u2637   Par\u00e1metros de negocio"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7668.818181991577,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 288.94317626953125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2984,
+      "x1": 0,
+      "y2": 29.81818199157715,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 288.94317626953125,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.81818199157715,
+      "text": "\u2637   Par\u00e1metros de negocio"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

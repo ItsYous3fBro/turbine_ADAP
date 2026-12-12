@@ -1,0 +1,76 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bc30697e190",
+  "name": "Rectangle",
+  "type": "rect",
+  "x": 4504,
+  "y": 969,
+  "width": 574,
+  "height": 68,
+  "rotation": 0,
+  "selrect": {
+    "x": 4504,
+    "y": 969,
+    "width": 574,
+    "height": 68,
+    "x1": 4504,
+    "y1": 969,
+    "x2": 5078,
+    "y2": 1037
+  },
+  "points": [
+    {
+      "x": 4504,
+      "y": 969
+    },
+    {
+      "x": 5078,
+      "y": 969
+    },
+    {
+      "x": 5078,
+      "y": 1037
+    },
+    {
+      "x": 4504,
+      "y": 1037
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd2cbc90c08",
+  "frameId": "614abba9-c3f5-8079-8009-0a82e4321369",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 15,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 15,
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "r1": 15,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 15,
+  "fills": [
+    {
+      "fillColor": "#0f73fb",
+      "fillOpacity": 1
+    }
+  ]
+}

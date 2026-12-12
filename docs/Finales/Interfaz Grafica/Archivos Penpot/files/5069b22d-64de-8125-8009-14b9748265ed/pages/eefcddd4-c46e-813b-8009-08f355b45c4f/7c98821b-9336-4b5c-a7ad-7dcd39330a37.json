@@ -1,0 +1,145 @@
+{
+  "id": "7c98821b-9336-4b5c-a7ad-7dcd39330a37",
+  "name": "Delta SA marcado como baja pendiente  \u00b7 ",
+  "type": "text",
+  "x": 13230,
+  "y": 15716,
+  "width": 1000,
+  "height": 30,
+  "rotation": 0,
+  "selrect": {
+    "x": 13230,
+    "y": 15716,
+    "width": 1000,
+    "height": 30,
+    "x1": 13230,
+    "y1": 15716,
+    "x2": 14230,
+    "y2": 15746
+  },
+  "points": [
+    {
+      "x": 13230,
+      "y": 15716
+    },
+    {
+      "x": 14230,
+      "y": 15716
+    },
+    {
+      "x": 14230,
+      "y": 15746
+    },
+    {
+      "x": 13230,
+      "y": 15746
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "frameId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Delta SA marcado como baja pendiente  \u00b7  Ayer"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "9b13c",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15740.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 450.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 13230,
+      "x1": 0,
+      "y2": 24.0,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 450.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.0,
+      "text": "Delta SA marcado como baja pendiente  \u00b7  Ayer"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

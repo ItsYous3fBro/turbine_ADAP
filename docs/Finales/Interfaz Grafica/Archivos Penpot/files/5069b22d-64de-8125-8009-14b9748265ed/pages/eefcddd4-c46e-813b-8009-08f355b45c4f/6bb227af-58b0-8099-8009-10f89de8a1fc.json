@@ -1,0 +1,78 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10f89de8a1fc",
+  "name": "reloj_azul",
+  "type": "rect",
+  "x": 6909,
+  "y": 8215,
+  "width": 52,
+  "height": 52,
+  "rotation": 0,
+  "selrect": {
+    "x": 6909,
+    "y": 8215,
+    "width": 52,
+    "height": 52,
+    "x1": 6909,
+    "y1": 8215,
+    "x2": 6961,
+    "y2": 8267
+  },
+  "points": [
+    {
+      "x": 6909,
+      "y": 8215
+    },
+    {
+      "x": 6961,
+      "y": 8215
+    },
+    {
+      "x": 6961,
+      "y": 8267
+    },
+    {
+      "x": 6909,
+      "y": 8267
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-10fbd859f1a6",
+  "frameId": "6bb227af-58b0-8099-8009-10f20fa4e2b7",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 256,
+        "height": 256,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf2296d",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

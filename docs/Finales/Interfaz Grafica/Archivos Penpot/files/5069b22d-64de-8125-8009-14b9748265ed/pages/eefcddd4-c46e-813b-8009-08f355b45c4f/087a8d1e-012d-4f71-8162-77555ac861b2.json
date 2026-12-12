@@ -1,0 +1,145 @@
+{
+  "id": "087a8d1e-012d-4f71-8162-77555ac861b2",
+  "name": "Formato no v\u00e1lido",
+  "type": "text",
+  "x": -6202,
+  "y": 15023,
+  "width": 992,
+  "height": 31.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -6202,
+    "y": 15023,
+    "width": 992,
+    "height": 31.5,
+    "x1": -6202,
+    "y1": 15023,
+    "x2": -5210,
+    "y2": 15054.5
+  },
+  "points": [
+    {
+      "x": -6202,
+      "y": 15023
+    },
+    {
+      "x": -5210,
+      "y": 15023
+    },
+    {
+      "x": -5210,
+      "y": 15054.5
+    },
+    {
+      "x": -6202,
+      "y": 15054.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ca57897c-5090-4f62-8a18-4a976e0a9273",
+  "frameId": "ca57897c-5090-4f62-8a18-4a976e0a9273",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Formato no v\u00e1lido"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15047.727273225784,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 160.375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -6202,
+      "x1": 0,
+      "y2": 24.7272732257843,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 160.375,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 25.454545974731445,
+      "text": "Formato no v\u00e1lido"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

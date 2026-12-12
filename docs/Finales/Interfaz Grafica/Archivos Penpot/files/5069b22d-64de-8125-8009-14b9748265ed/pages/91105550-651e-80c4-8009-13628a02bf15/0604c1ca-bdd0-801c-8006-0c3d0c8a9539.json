@@ -1,0 +1,70 @@
+{
+  "id": "0604c1ca-bdd0-801c-8006-0c3d0c8a9539",
+  "name": "Ellipse",
+  "type": "circle",
+  "x": 0.0,
+  "y": 0.0,
+  "width": 56,
+  "height": 56,
+  "rotation": 0,
+  "selrect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 56,
+    "height": 56,
+    "x1": 0.0,
+    "y1": 0.0,
+    "x2": 56.0,
+    "y2": 56.0
+  },
+  "points": [
+    {
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "x": 56.0,
+      "y": 0.0
+    },
+    {
+      "x": 56.0,
+      "y": 56.0
+    },
+    {
+      "x": 0.0,
+      "y": 56.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "0604c1ca-bdd0-801c-8006-0c3d8cfc759b",
+  "frameId": "2a50eff8-b2b5-80ce-8006-17a4d2a3c61b",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "proportionLock": true,
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [
+    {
+      "fillColor": "#cccccc",
+      "fillOpacity": 1
+    }
+  ]
+}

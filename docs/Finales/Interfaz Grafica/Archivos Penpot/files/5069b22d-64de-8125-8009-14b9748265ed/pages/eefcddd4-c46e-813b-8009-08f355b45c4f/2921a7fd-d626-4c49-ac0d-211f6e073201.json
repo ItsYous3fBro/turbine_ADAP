@@ -1,0 +1,145 @@
+{
+  "id": "2921a7fd-d626-4c49-ac0d-211f6e073201",
+  "name": "B \u00b7 Facturaci\u00f3n anual 84.000 \u20ac",
+  "type": "text",
+  "x": -6872,
+  "y": 13369,
+  "width": 725,
+  "height": 34.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -6872,
+    "y": 13369,
+    "width": 725,
+    "height": 34.5,
+    "x1": -6872,
+    "y1": 13369,
+    "x2": -6147,
+    "y2": 13403.5
+  },
+  "points": [
+    {
+      "x": -6872,
+      "y": 13369
+    },
+    {
+      "x": -6147,
+      "y": 13369
+    },
+    {
+      "x": -6147,
+      "y": 13403.5
+    },
+    {
+      "x": -6872,
+      "y": 13403.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "frameId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "B \u00b7 Facturaci\u00f3n anual 84.000 \u20ac"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13396.636363267899,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 300.4090881347656,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -6872,
+      "x1": 0,
+      "y2": 27.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 300.4090881347656,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 28.363636016845703,
+      "text": "B \u00b7 Facturaci\u00f3n anual 84.000 \u20ac"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

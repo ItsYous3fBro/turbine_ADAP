@@ -1,0 +1,145 @@
+{
+  "id": "ac4ae819-b3e2-4aa1-a6ab-8ad232f2412f",
+  "name": "Periodicidad",
+  "type": "text",
+  "x": 12204,
+  "y": 16591,
+  "width": 160,
+  "height": 28,
+  "rotation": 0,
+  "selrect": {
+    "x": 12204,
+    "y": 16591,
+    "width": 160,
+    "height": 28,
+    "x1": 12204,
+    "y1": 16591,
+    "x2": 12364,
+    "y2": 16619
+  },
+  "points": [
+    {
+      "x": 12204,
+      "y": 16591
+    },
+    {
+      "x": 12364,
+      "y": 16591
+    },
+    {
+      "x": 12364,
+      "y": 16619
+    },
+    {
+      "x": 12204,
+      "y": 16619
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Periodicidad"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "d1622",
+            "fontSize": "19",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16613.8,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 125.4,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 12204,
+      "x1": 0,
+      "y2": 22.8,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 125.4,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.8,
+      "text": "Periodicidad"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

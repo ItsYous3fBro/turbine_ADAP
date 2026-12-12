@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed74e",
+  "name": "Cobros sin cuadrar",
+  "type": "text",
+  "x": 2087.9999480247498,
+  "y": 6774,
+  "width": 170.99999511063106,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 2087.9999480247498,
+    "y": 6774,
+    "width": 170.99999511063106,
+    "height": 24,
+    "x1": 2087.9999480247498,
+    "y1": 6774,
+    "x2": 2258.999943135381,
+    "y2": 6798
+  },
+  "points": [
+    {
+      "x": 2087.9999480247498,
+      "y": 6774
+    },
+    {
+      "x": 2258.999943135381,
+      "y": 6774
+    },
+    {
+      "x": 2258.999943135381,
+      "y": 6798
+    },
+    {
+      "x": 2087.9999480247498,
+      "y": 6798
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed736",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed736",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cobros sin cuadrar"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "cae8a",
+            "fontSize": "20",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6798.10009765625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "20px",
+      "fontWeight": "600",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 169.949951171875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 2088,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 24.2001953125,
+      "text": "Cobros sin cuadrar"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

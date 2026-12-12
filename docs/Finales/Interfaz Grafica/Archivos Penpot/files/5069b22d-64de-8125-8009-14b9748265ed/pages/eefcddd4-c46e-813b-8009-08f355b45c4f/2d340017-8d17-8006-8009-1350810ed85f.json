@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed85f",
+  "name": "Rectificada",
+  "type": "text",
+  "x": 313.99998795986176,
+  "y": 12168.200321483611,
+  "width": 87.00003077566635,
+  "height": 22.000976943969363,
+  "rotation": 0,
+  "selrect": {
+    "x": 313.99998795986176,
+    "y": 12168.200321483611,
+    "width": 87.00003077566635,
+    "height": 22.000976943969363,
+    "x1": 313.99998795986176,
+    "y1": 12168.200321483611,
+    "x2": 401.0000187355281,
+    "y2": 12190.20129842758
+  },
+  "points": [
+    {
+      "x": 313.99998795986176,
+      "y": 12168.200321483613
+    },
+    {
+      "x": 401.0000187355281,
+      "y": 12168.200321483613
+    },
+    {
+      "x": 401.0000187355281,
+      "y": 12190.201298427583
+    },
+    {
+      "x": 313.99998795986176,
+      "y": 12190.201298427583
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed82b",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed7bc",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "18",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#38bdf8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Rectificada"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "17cb2",
+            "fontSize": "18",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#38bdf8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 12190.2900390625,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 85.6300048828125,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 314,
+      "fills": [
+        {
+          "fillColor": "#38bdf8",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 21.7802734375,
+      "text": "Rectificada"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

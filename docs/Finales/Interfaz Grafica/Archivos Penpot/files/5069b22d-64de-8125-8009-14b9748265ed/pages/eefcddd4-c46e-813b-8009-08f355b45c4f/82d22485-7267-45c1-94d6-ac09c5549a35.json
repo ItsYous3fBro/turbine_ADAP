@@ -1,0 +1,74 @@
+{
+  "id": "82d22485-7267-45c1-94d6-ac09c5549a35",
+  "name": "Objetivo Jul",
+  "type": "rect",
+  "x": 13716,
+  "y": 16949,
+  "width": 64,
+  "height": 4,
+  "rotation": 0,
+  "selrect": {
+    "x": 13716,
+    "y": 16949,
+    "width": 64,
+    "height": 4,
+    "x1": 13716,
+    "y1": 16949,
+    "x2": 13780,
+    "y2": 16953
+  },
+  "points": [
+    {
+      "x": 13716,
+      "y": 16949
+    },
+    {
+      "x": 13780,
+      "y": 16949
+    },
+    {
+      "x": 13780,
+      "y": 16953
+    },
+    {
+      "x": 13716,
+      "y": 16953
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 2,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 2,
+  "r1": 2,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 2,
+  "fills": [
+    {
+      "fillColor": "#F5B94A",
+      "fillOpacity": 1
+    }
+  ]
+}

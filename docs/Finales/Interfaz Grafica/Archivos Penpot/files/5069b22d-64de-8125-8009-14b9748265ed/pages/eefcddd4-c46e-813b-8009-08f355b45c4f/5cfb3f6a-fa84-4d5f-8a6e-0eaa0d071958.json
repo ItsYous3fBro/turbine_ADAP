@@ -1,0 +1,145 @@
+{
+  "id": "5cfb3f6a-fa84-4d5f-8a6e-0eaa0d071958",
+  "name": "Consulta y gestiona la cartera de empresas clientes.",
+  "type": "text",
+  "x": -1373.9998779296911,
+  "y": 7846.000129699707,
+  "width": 1550,
+  "height": 36.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -1373.9998779296911,
+    "y": 7846.000129699707,
+    "width": 1550,
+    "height": 36.0,
+    "x1": -1373.9998779296911,
+    "y1": 7846.000129699707,
+    "x2": 176.00012207030886,
+    "y2": 7882.000129699707
+  },
+  "points": [
+    {
+      "x": -1373.9998779296911,
+      "y": 7846.000129699707
+    },
+    {
+      "x": 176.00012207030886,
+      "y": 7846.000129699707
+    },
+    {
+      "x": 176.00012207030886,
+      "y": 7882.000129699707
+    },
+    {
+      "x": -1373.9998779296911,
+      "y": 7882.000129699707
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-1317cd803689",
+  "frameId": "18e292c0-1fc9-80d5-8009-1317cd803689",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8C5D2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Consulta y gestiona la cartera de empresas clientes."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8C5D2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7874.363766908646,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 534.5568237304688,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -1373.9998779296911,
+      "x1": 0,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#B8C5D2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 534.5568237304688,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Consulta y gestiona la cartera de empresas clientes."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

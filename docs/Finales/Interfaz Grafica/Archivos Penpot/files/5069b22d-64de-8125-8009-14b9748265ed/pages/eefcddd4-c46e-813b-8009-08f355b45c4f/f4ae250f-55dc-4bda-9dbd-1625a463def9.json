@@ -1,0 +1,74 @@
+{
+  "id": "f4ae250f-55dc-4bda-9dbd-1625a463def9",
+  "name": "Fondo modal",
+  "type": "rect",
+  "x": -3161,
+  "y": 9869,
+  "width": 1920,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": -3161,
+    "y": 9869,
+    "width": 1920,
+    "height": 1080,
+    "x1": -3161,
+    "y1": 9869,
+    "x2": -1241,
+    "y2": 10949
+  },
+  "points": [
+    {
+      "x": -3161,
+      "y": 9869
+    },
+    {
+      "x": -1241,
+      "y": 9869
+    },
+    {
+      "x": -1241,
+      "y": 10949
+    },
+    {
+      "x": -3161,
+      "y": 10949
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "frameId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#030b17",
+      "fillOpacity": 0.82
+    }
+  ]
+}

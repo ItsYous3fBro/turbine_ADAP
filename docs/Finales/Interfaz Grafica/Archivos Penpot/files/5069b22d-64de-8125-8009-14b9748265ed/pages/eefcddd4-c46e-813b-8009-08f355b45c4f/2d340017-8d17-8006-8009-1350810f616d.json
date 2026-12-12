@@ -1,0 +1,148 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f616d",
+  "name": "Diferencia",
+  "type": "text",
+  "x": 3935.9998302459717,
+  "y": 13356.000653743744,
+  "width": 83.00024354279049,
+  "height": 22.000001049042112,
+  "rotation": 0,
+  "selrect": {
+    "x": 3935.9998302459717,
+    "y": 13356.000653743744,
+    "width": 83.00024354279049,
+    "height": 22.000001049042112,
+    "x1": 3935.9998302459717,
+    "y1": 13356.000653743744,
+    "x2": 4019.000073788762,
+    "y2": 13378.000654792786
+  },
+  "points": [
+    {
+      "x": 3935.9998302459717,
+      "y": 13356.000653743744
+    },
+    {
+      "x": 4019.000073788762,
+      "y": 13356.000653743744
+    },
+    {
+      "x": 4019.000073788762,
+      "y": 13378.000654792786
+    },
+    {
+      "x": 3935.9998302459717,
+      "y": 13378.000654792786
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f1578",
+  "frameId": "2d340017-8d17-8006-8009-1350810f1560",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "18",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Diferencia"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "218d5",
+            "fontSize": "18",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b8b8b8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13378.0908203125,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "18px",
+      "fontWeight": "600",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 81.93994140625,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 3935.999755859375,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 21.7802734375,
+      "text": "Diferencia"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

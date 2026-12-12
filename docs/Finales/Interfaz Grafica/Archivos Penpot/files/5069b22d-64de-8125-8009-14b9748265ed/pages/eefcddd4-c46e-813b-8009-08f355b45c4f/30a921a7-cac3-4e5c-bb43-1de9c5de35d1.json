@@ -1,0 +1,74 @@
+{
+  "id": "30a921a7-cac3-4e5c-bb43-1de9c5de35d1",
+  "name": "Barra May",
+  "type": "rect",
+  "x": 13556,
+  "y": 16981,
+  "width": 48,
+  "height": 240,
+  "rotation": 0,
+  "selrect": {
+    "x": 13556,
+    "y": 16981,
+    "width": 48,
+    "height": 240,
+    "x1": 13556,
+    "y1": 16981,
+    "x2": 13604,
+    "y2": 17221
+  },
+  "points": [
+    {
+      "x": 13556,
+      "y": 16981
+    },
+    {
+      "x": 13604,
+      "y": 16981
+    },
+    {
+      "x": 13604,
+      "y": 17221
+    },
+    {
+      "x": 13556,
+      "y": 17221
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 6,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 6,
+  "r1": 6,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 6,
+  "fills": [
+    {
+      "fillColor": "#0875F9",
+      "fillOpacity": 1
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ad14fb35-f843-45cb-ab0e-fca10c3c6c53",
+  "name": "Todos  \u25be",
+  "type": "text",
+  "x": -538.9998779296911,
+  "y": 7966.000129699707,
+  "width": 325,
+  "height": 34.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -538.9998779296911,
+    "y": 7966.000129699707,
+    "width": 325,
+    "height": 34.5,
+    "x1": -538.9998779296911,
+    "y1": 7966.000129699707,
+    "x2": -213.99987792969114,
+    "y2": 8000.500129699707
+  },
+  "points": [
+    {
+      "x": -538.9998779296911,
+      "y": 7966.000129699707
+    },
+    {
+      "x": -213.99987792969114,
+      "y": 7966.000129699707
+    },
+    {
+      "x": -213.99987792969114,
+      "y": 8000.500129699707
+    },
+    {
+      "x": -538.9998779296911,
+      "y": 8000.500129699707
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-1317cd803689",
+  "frameId": "18e292c0-1fc9-80d5-8009-1317cd803689",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Todos  \u25be"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7993.636492967606,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 91.01136779785156,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -538.9998779296911,
+      "x1": 0,
+      "y2": 27.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 91.01136779785156,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 28.363636016845703,
+      "text": "Todos  \u25be"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

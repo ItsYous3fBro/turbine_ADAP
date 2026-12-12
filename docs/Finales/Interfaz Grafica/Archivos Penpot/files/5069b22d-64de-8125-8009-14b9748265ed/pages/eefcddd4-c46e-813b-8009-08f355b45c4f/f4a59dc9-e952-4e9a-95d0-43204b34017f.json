@@ -1,0 +1,145 @@
+{
+  "id": "f4a59dc9-e952-4e9a-95d0-43204b34017f",
+  "name": "Factura vinculada",
+  "type": "text",
+  "x": 15724,
+  "y": 15459,
+  "width": 280,
+  "height": 28,
+  "rotation": 0,
+  "selrect": {
+    "x": 15724,
+    "y": 15459,
+    "width": 280,
+    "height": 28,
+    "x1": 15724,
+    "y1": 15459,
+    "x2": 16004,
+    "y2": 15487
+  },
+  "points": [
+    {
+      "x": 15724,
+      "y": 15459
+    },
+    {
+      "x": 16004,
+      "y": 15459
+    },
+    {
+      "x": 16004,
+      "y": 15487
+    },
+    {
+      "x": 15724,
+      "y": 15487
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "frameId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Factura vinculada"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "035fb",
+            "fontSize": "19",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15481.8,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 177.65,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 15724,
+      "x1": 0,
+      "y2": 22.8,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 177.65,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.8,
+      "text": "Factura vinculada"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

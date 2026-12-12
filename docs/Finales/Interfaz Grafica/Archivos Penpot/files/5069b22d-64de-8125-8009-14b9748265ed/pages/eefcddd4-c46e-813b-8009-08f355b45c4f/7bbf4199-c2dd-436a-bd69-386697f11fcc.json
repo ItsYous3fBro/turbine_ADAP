@@ -1,0 +1,153 @@
+{
+  "id": "7bbf4199-c2dd-436a-bd69-386697f11fcc",
+  "name": "Ver objetivos  \u203a",
+  "type": "text",
+  "x": 14344,
+  "y": 17202.0,
+  "width": 522,
+  "height": 32,
+  "rotation": 0,
+  "selrect": {
+    "x": 14344,
+    "y": 17202.0,
+    "width": 522,
+    "height": 32,
+    "x1": 14344,
+    "y1": 17202.0,
+    "x2": 14866,
+    "y2": 17234.0
+  },
+  "points": [
+    {
+      "x": 14344,
+      "y": 17202.0
+    },
+    {
+      "x": 14866,
+      "y": 17202.0
+    },
+    {
+      "x": 14866,
+      "y": 17234.0
+    },
+    {
+      "x": 14344,
+      "y": 17234.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Ver objetivos  \u203a"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "76b13",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "21215d13-d040-4789-9d49-69650e5ea44c",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 17227.2,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 168.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 14521.0,
+      "x1": 0,
+      "y2": 25.2,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 168.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 25.2,
+      "text": "Ver objetivos  \u203a"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

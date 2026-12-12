@@ -1,0 +1,84 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bc787f2dfb0",
+  "name": "03.1 - Correo enviado contrase\u00f1a",
+  "type": "frame",
+  "x": 4615,
+  "y": -1479,
+  "width": 1919.9999999999982,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": 4615,
+    "y": -1479,
+    "width": 1919.9999999999982,
+    "height": 1080,
+    "x1": 4615,
+    "y1": -1479,
+    "x2": 6534.999999999998,
+    "y2": -399
+  },
+  "points": [
+    {
+      "x": 4615,
+      "y": -1479
+    },
+    {
+      "x": 6534.999999999998,
+      "y": -1479
+    },
+    {
+      "x": 6534.999999999998,
+      "y": -399
+    },
+    {
+      "x": 4615,
+      "y": -399
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#FFFFFF",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb1",
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb2",
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb3",
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb4",
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb5",
+    "1e88b67e-2b2e-80f1-8009-0bc787f2dfb7",
+    "1e88b67e-2b2e-80f1-8009-0bc8f2d997db",
+    "1e88b67e-2b2e-80f1-8009-0bc956a945bd"
+  ]
+}

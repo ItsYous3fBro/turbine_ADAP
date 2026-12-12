@@ -1,0 +1,145 @@
+{
+  "id": "4dddb5ea-8171-4379-af89-3caa78480935",
+  "name": "Ana Garc\u00eda",
+  "type": "text",
+  "x": 1441.9999999999982,
+  "y": 8216.000122070312,
+  "width": 1550,
+  "height": 37.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 1441.9999999999982,
+    "y": 8216.000122070312,
+    "width": 1550,
+    "height": 37.5,
+    "x1": 1441.9999999999982,
+    "y1": 8216.000122070312,
+    "x2": 2991.999999999998,
+    "y2": 8253.500122070312
+  },
+  "points": [
+    {
+      "x": 1441.9999999999982,
+      "y": 8216.000122070312
+    },
+    {
+      "x": 2991.999999999998,
+      "y": 8216.000122070312
+    },
+    {
+      "x": 2991.999999999998,
+      "y": 8253.500122070312
+    },
+    {
+      "x": 1441.9999999999982,
+      "y": 8253.500122070312
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "frameId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Ana Garc\u00eda"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8245.81830406189,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 116.61363983154297,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 1441.9999999999982,
+      "x1": 0,
+      "y2": 29.81818199157715,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 116.61363983154297,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.81818199157715,
+      "text": "Ana Garc\u00eda"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

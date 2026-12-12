@@ -1,0 +1,170 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bd9456360b9",
+  "name": "Representa el flujo incorrecto con acceso inv\u00e1lido.",
+  "type": "text",
+  "x": 875.0000000000018,
+  "y": 5008,
+  "width": 311,
+  "height": 49,
+  "rotation": 0,
+  "selrect": {
+    "x": 875.0000000000018,
+    "y": 5008,
+    "width": 311,
+    "height": 49,
+    "x1": 875.0000000000018,
+    "y1": 5008,
+    "x2": 1186.0000000000018,
+    "y2": 5057
+  },
+  "points": [
+    {
+      "x": 875.0000000000018,
+      "y": 5008
+    },
+    {
+      "x": 1186.0000000000018,
+      "y": 5008
+    },
+    {
+      "x": 1186.0000000000018,
+      "y": 5057
+    },
+    {
+      "x": 875.0000000000018,
+      "y": 5057
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd9456360b1",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd9456360b1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Representa el flujo incorrecto con acceso inv\u00e1lido."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "eq25c",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 5036.363637208939,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 304.3636474609375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 878.318181991579,
+      "x1": 3.3181819915771484,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 307.68182945251465,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Representa el flujo incorrecto "
+    },
+    {
+      "y": 5065.159091949463,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": 28.06818199157715,
+      "width": 207.0795440673828,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 926.9545478820819,
+      "x1": 51.95454788208008,
+      "y2": 57.15909194946289,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 259.0340919494629,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "con acceso inv\u00e1lido."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

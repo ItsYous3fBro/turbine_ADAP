@@ -1,0 +1,68 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10e6cfe207df",
+  "name": "Facturaci\u00f3n",
+  "type": "group",
+  "x": 4292,
+  "y": 6207,
+  "width": 236,
+  "height": 186,
+  "rotation": 0,
+  "selrect": {
+    "x": 4292,
+    "y": 6207,
+    "width": 236,
+    "height": 186,
+    "x1": 4292,
+    "y1": 6207,
+    "x2": 4528,
+    "y2": 6393
+  },
+  "points": [
+    {
+      "x": 4292,
+      "y": 6207
+    },
+    {
+      "x": 4528,
+      "y": 6207
+    },
+    {
+      "x": 4528,
+      "y": 6393
+    },
+    {
+      "x": 4292,
+      "y": 6393
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-10e6cfe207dd",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "flipX": false,
+  "flipY": false,
+  "index": 20,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6bb227af-58b0-8099-8009-10e6cfe207e2",
+    "6bb227af-58b0-8099-8009-10e933420af9"
+  ]
+}

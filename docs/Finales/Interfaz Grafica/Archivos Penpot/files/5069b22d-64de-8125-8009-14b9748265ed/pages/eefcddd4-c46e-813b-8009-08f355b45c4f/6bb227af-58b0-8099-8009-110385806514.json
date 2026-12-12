@@ -1,0 +1,170 @@
+{
+  "id": "6bb227af-58b0-8099-8009-110385806514",
+  "name": "Se cerrara tu sesi\u00f3n actual y tendr\u00e1s que iniciar sesi\u00f3n de nuevo para acceder a tu cuenta.",
+  "type": "text",
+  "x": 9513,
+  "y": 9269,
+  "width": 412,
+  "height": 73,
+  "rotation": 0,
+  "selrect": {
+    "x": 9513,
+    "y": 9269,
+    "width": 412,
+    "height": 73,
+    "x1": 9513,
+    "y1": 9269,
+    "x2": 9925,
+    "y2": 9342
+  },
+  "points": [
+    {
+      "x": 9513,
+      "y": 9269
+    },
+    {
+      "x": 9925,
+      "y": 9269
+    },
+    {
+      "x": 9925,
+      "y": 9342
+    },
+    {
+      "x": 9513,
+      "y": 9342
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-1101b8dd98ea",
+  "frameId": "6bb227af-58b0-8099-8009-1101b8dd98ea",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#d2d2d2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Se cerrara tu sesi\u00f3n actual y tendr\u00e1s que iniciar sesi\u00f3n de nuevo para acceder a tu cuenta."
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "b69d4",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#d2d2d2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 9292.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 407.3409118652344,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 9515.329545497894,
+      "x1": 2.329545497894287,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 409.67045736312866,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Se cerrara tu sesi\u00f3n actual y tendr\u00e1s que iniciar "
+    },
+    {
+      "y": 9317,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 23.272727966308594,
+      "width": 362.17047119140625,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 9537.909091949463,
+      "x1": 24.90909194946289,
+      "y2": 48,
+      "fills": [
+        {
+          "fillColor": "#d2d2d2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 387.07956314086914,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "sesi\u00f3n de nuevo para acceder a tu cuenta."
+    }
+  ]
+}

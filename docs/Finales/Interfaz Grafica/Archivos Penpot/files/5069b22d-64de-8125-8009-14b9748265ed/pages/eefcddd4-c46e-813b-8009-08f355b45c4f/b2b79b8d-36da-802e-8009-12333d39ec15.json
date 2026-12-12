@@ -1,0 +1,145 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-12333d39ec15",
+  "name": "Nombre                                      Correo corporativo                                                          Estado                                                      Rol                                              \u00daltimo acceso                                      ",
+  "type": "text",
+  "x": 6893.999999999998,
+  "y": 9131,
+  "width": 1720,
+  "height": 41,
+  "rotation": 0,
+  "selrect": {
+    "x": 6893.999999999998,
+    "y": 9131,
+    "width": 1720,
+    "height": 41,
+    "x1": 6893.999999999998,
+    "y1": 9131,
+    "x2": 8613.999999999998,
+    "y2": 9172
+  },
+  "points": [
+    {
+      "x": 6893.999999999998,
+      "y": 9131
+    },
+    {
+      "x": 8613.999999999998,
+      "y": 9131
+    },
+    {
+      "x": 8613.999999999998,
+      "y": 9172
+    },
+    {
+      "x": 6893.999999999998,
+      "y": 9172
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-12333d39ebbe",
+  "frameId": "b2b79b8d-36da-802e-8009-12333d39ebac",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "700",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nombre                                      Correo corporativo                                                          Estado                                                      Rol                                              \u00daltimo acceso                                            Acciones"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "cpjb5",
+            "fontSize": "22",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "700",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 9157.181819915771,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 1663.8636474609375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 6893.999999999998,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 1663.8636474609375,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Nombre                                      Correo corporativo                                                          Estado                                                      Rol                                              \u00daltimo acceso                                            Acciones"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

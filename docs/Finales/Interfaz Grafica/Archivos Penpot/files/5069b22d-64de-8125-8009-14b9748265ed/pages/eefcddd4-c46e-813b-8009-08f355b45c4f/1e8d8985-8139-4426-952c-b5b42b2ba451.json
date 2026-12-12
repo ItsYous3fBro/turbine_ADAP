@@ -1,0 +1,145 @@
+{
+  "id": "1e8d8985-8139-4426-952c-b5b42b2ba451",
+  "name": "Dashboard financiero",
+  "type": "text",
+  "x": 13190,
+  "y": 16369,
+  "width": 1200,
+  "height": 60,
+  "rotation": 0,
+  "selrect": {
+    "x": 13190,
+    "y": 16369,
+    "width": 1200,
+    "height": 60,
+    "x1": 13190,
+    "y1": 16369,
+    "x2": 14390,
+    "y2": 16429
+  },
+  "points": [
+    {
+      "x": 13190,
+      "y": 16369
+    },
+    {
+      "x": 14390,
+      "y": 16369
+    },
+    {
+      "x": 14390,
+      "y": 16429
+    },
+    {
+      "x": 13190,
+      "y": 16429
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "40",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Dashboard financiero"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "334e8",
+            "fontSize": "40",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16417.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 440.00000000000006,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 13190,
+      "x1": 0,
+      "y2": 48.0,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 440.00000000000006,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 48.0,
+      "text": "Dashboard financiero"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

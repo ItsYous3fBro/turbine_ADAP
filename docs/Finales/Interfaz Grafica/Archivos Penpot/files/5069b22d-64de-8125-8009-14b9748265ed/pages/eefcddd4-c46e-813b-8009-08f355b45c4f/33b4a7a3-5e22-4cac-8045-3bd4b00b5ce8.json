@@ -1,0 +1,145 @@
+{
+  "id": "33b4a7a3-5e22-4cac-8045-3bd4b00b5ce8",
+  "name": "Atlas Digital, S.L.  \u25be",
+  "type": "text",
+  "x": -5876.000000000002,
+  "y": 4817,
+  "width": 775,
+  "height": 34.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -5876.000000000002,
+    "y": 4817,
+    "width": 775,
+    "height": 34.5,
+    "x1": -5876.000000000002,
+    "y1": 4817,
+    "x2": -5101.000000000002,
+    "y2": 4851.5
+  },
+  "points": [
+    {
+      "x": -5876.000000000002,
+      "y": 4817
+    },
+    {
+      "x": -5101.000000000002,
+      "y": 4817
+    },
+    {
+      "x": -5101.000000000002,
+      "y": 4851.5
+    },
+    {
+      "x": -5876.000000000002,
+      "y": 4851.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-132e3785a6a8",
+  "frameId": "18e292c0-1fc9-80d5-8009-132e3785a6a8",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Atlas Digital, S.L.  \u25be"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 4844.636363267899,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 192.0454559326172,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -5876.000000000002,
+      "x1": 0,
+      "y2": 27.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 192.0454559326172,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 28.363636016845703,
+      "text": "Atlas Digital, S.L.  \u25be"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

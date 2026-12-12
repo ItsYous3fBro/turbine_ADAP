@@ -1,0 +1,74 @@
+{
+  "id": "b742420c-be36-44dc-b358-c36b7d2a50b4",
+  "name": "Barra Dic",
+  "type": "rect",
+  "x": 14144,
+  "y": 16891,
+  "width": 48,
+  "height": 330,
+  "rotation": 0,
+  "selrect": {
+    "x": 14144,
+    "y": 16891,
+    "width": 48,
+    "height": 330,
+    "x1": 14144,
+    "y1": 16891,
+    "x2": 14192,
+    "y2": 17221
+  },
+  "points": [
+    {
+      "x": 14144,
+      "y": 16891
+    },
+    {
+      "x": 14192,
+      "y": 16891
+    },
+    {
+      "x": 14192,
+      "y": 17221
+    },
+    {
+      "x": 14144,
+      "y": 17221
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 6,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 6,
+  "r1": 6,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 6,
+  "fills": [
+    {
+      "fillColor": "#0875F9",
+      "fillOpacity": 1
+    }
+  ]
+}

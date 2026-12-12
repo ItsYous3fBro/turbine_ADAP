@@ -1,0 +1,145 @@
+{
+  "id": "291d507b-7fc8-4b94-9d2d-5857e03352b0",
+  "name": "Tramo",
+  "type": "text",
+  "x": -11087,
+  "y": 13324,
+  "width": 750,
+  "height": 30.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -11087,
+    "y": 13324,
+    "width": 750,
+    "height": 30,
+    "x1": -11087,
+    "y1": 13324,
+    "x2": -10337,
+    "y2": 13354
+  },
+  "points": [
+    {
+      "x": -11087,
+      "y": 13324
+    },
+    {
+      "x": -10337,
+      "y": 13324
+    },
+    {
+      "x": -10337,
+      "y": 13354
+    },
+    {
+      "x": -11087,
+      "y": 13354
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "frameId": "46affee3-0847-4038-a3df-a128c5fcc1cb",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8C5D2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Tramo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8C5D2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13347.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 55.07954788208008,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -11087,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#B8C5D2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 55.07954788208008,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Tramo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

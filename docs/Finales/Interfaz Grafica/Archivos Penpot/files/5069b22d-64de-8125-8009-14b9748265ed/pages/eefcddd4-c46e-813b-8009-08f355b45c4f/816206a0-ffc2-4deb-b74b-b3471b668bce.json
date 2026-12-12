@@ -1,0 +1,153 @@
+{
+  "id": "816206a0-ffc2-4deb-b74b-b3471b668bce",
+  "name": "Cancelar",
+  "type": "text",
+  "x": -9001,
+  "y": 16334,
+  "width": 225,
+  "height": 33.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -9001,
+    "y": 16334,
+    "width": 225,
+    "height": 33,
+    "x1": -9001,
+    "y1": 16334,
+    "x2": -8776,
+    "y2": 16367
+  },
+  "points": [
+    {
+      "x": -9001,
+      "y": 16334
+    },
+    {
+      "x": -8776,
+      "y": 16334
+    },
+    {
+      "x": -8776,
+      "y": 16367
+    },
+    {
+      "x": -9001,
+      "y": 16367
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "e6c6f023-3bfb-4fc3-a2f0-9da0a608042c",
+  "frameId": "e6c6f023-3bfb-4fc3-a2f0-9da0a608042c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cancelar"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "18e292c0-1fc9-80d5-8009-131c224a5118",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 16360.181819915771,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 84.01136779785156,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -9001,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 84.01136779785156,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Cancelar"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

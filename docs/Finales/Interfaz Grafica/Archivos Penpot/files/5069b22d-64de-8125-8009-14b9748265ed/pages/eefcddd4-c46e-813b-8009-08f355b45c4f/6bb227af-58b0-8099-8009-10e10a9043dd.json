@@ -1,0 +1,217 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10e10a9043dd",
+  "name": "Panel de superadministrador\nResumen general del sistema y gesti\u00f3n global",
+  "type": "text",
+  "x": 2916,
+  "y": 6056,
+  "width": 664.0000000000005,
+  "height": 94,
+  "rotation": 0,
+  "selrect": {
+    "x": 2916,
+    "y": 6056,
+    "width": 664.0000000000005,
+    "height": 94,
+    "x1": 2916,
+    "y1": 6056,
+    "x2": 3580.0000000000005,
+    "y2": 6150
+  },
+  "points": [
+    {
+      "x": 2916,
+      "y": 6056
+    },
+    {
+      "x": 3580.0000000000005,
+      "y": 6056
+    },
+    {
+      "x": 3580.0000000000005,
+      "y": 6150
+    },
+    {
+      "x": 2916,
+      "y": 6150
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd808215785",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-height",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "50",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Panel de superadministrador"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "f300i",
+            "fontSize": "50",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          },
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Resumen general del sistema y gesti\u00f3n global"
+              }
+            ],
+            "typographyRefId": null,
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "6ue39",
+            "fontSize": "28",
+            "fontWeight": "400",
+            "typographyRefFile": null,
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6116.363639116287,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "50px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 612.75,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2916,
+      "x1": 0,
+      "y2": 60.36363911628723,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 612.75,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 61.090911865234375,
+      "text": "Panel de superadministrador"
+    },
+    {
+      "y": 6149.454551696777,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "400",
+      "y1": 60,
+      "width": 545.8409423828125,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2916,
+      "x1": 0,
+      "y2": 93.45455169677734,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 545.8409423828125,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.454551696777344,
+      "text": "Resumen general del sistema y gesti\u00f3n global"
+    }
+  ]
+}

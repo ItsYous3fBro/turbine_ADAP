@@ -1,0 +1,74 @@
+{
+  "id": "b10acde3-bd86-43e1-a4dd-5fc5a9ab430c",
+  "name": "Objetivo Feb",
+  "type": "rect",
+  "x": 13296,
+  "y": 17024,
+  "width": 64,
+  "height": 4,
+  "rotation": 0,
+  "selrect": {
+    "x": 13296,
+    "y": 17024,
+    "width": 64,
+    "height": 4,
+    "x1": 13296,
+    "y1": 17024,
+    "x2": 13360,
+    "y2": 17028
+  },
+  "points": [
+    {
+      "x": 13296,
+      "y": 17024
+    },
+    {
+      "x": 13360,
+      "y": 17024
+    },
+    {
+      "x": 13360,
+      "y": 17028
+    },
+    {
+      "x": 13296,
+      "y": 17028
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 2,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 2,
+  "r1": 2,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 2,
+  "fills": [
+    {
+      "fillColor": "#F5B94A",
+      "fillOpacity": 1
+    }
+  ]
+}

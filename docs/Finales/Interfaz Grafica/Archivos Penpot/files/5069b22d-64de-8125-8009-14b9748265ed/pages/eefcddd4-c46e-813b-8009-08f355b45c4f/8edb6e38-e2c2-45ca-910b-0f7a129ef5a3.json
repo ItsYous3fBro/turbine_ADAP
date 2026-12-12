@@ -1,0 +1,145 @@
+{
+  "id": "8edb6e38-e2c2-45ca-910b-0f7a129ef5a3",
+  "name": "Motivo",
+  "type": "text",
+  "x": -6047,
+  "y": 13444,
+  "width": 800,
+  "height": 30.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -6047,
+    "y": 13444,
+    "width": 800,
+    "height": 30,
+    "x1": -6047,
+    "y1": 13444,
+    "x2": -5247,
+    "y2": 13474
+  },
+  "points": [
+    {
+      "x": -6047,
+      "y": 13444
+    },
+    {
+      "x": -5247,
+      "y": 13444
+    },
+    {
+      "x": -5247,
+      "y": 13474
+    },
+    {
+      "x": -6047,
+      "y": 13474
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "frameId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8C5D2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Motivo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8C5D2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13467.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 58.86363983154297,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -6047,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#B8C5D2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 58.86363983154297,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Motivo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f630b",
+  "name": "Mensual activo",
+  "type": "rect",
+  "x": 8930,
+  "y": 12904,
+  "width": 160,
+  "height": 48,
+  "rotation": 0,
+  "selrect": {
+    "x": 8930,
+    "y": 12904,
+    "width": 160,
+    "height": 48,
+    "x1": 8930,
+    "y1": 12904,
+    "x2": 9090,
+    "y2": 12952
+  },
+  "points": [
+    {
+      "x": 8930,
+      "y": 12904
+    },
+    {
+      "x": 9090,
+      "y": 12904
+    },
+    {
+      "x": 9090,
+      "y": 12952
+    },
+    {
+      "x": 8930,
+      "y": 12952
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f62f1",
+  "frameId": "2d340017-8d17-8006-8009-1350810f62e5",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "r2": 10,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 10,
+  "r1": 10,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 10,
+  "fills": [
+    {
+      "fillColor": "#0f73fb",
+      "fillOpacity": 1
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "b56d0876-157d-4ccb-b6df-0156d8acda11",
+  "name": "Conciliaci\u00f3n confirmada",
+  "type": "text",
+  "x": 6980,
+  "y": 15069,
+  "width": 1200,
+  "height": 60.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 6980,
+    "y": 15069,
+    "width": 1200,
+    "height": 60,
+    "x1": 6980,
+    "y1": 15069,
+    "x2": 8180,
+    "y2": 15129
+  },
+  "points": [
+    {
+      "x": 6980,
+      "y": 15069
+    },
+    {
+      "x": 8180,
+      "y": 15069
+    },
+    {
+      "x": 8180,
+      "y": 15129
+    },
+    {
+      "x": 6980,
+      "y": 15129
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7aa56470-0fcf-4918-8a4e-fea461f156f3",
+  "frameId": "7aa56470-0fcf-4918-8a4e-fea461f156f3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "40",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Conciliaci\u00f3n confirmada"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "40",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15117,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 446.43182373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 6980,
+      "x1": 0,
+      "y2": 48,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 446.43182373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 48,
+      "text": "Conciliaci\u00f3n confirmada"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

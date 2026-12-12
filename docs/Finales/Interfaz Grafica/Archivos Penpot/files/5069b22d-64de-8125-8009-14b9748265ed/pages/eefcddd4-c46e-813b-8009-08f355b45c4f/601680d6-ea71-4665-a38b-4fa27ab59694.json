@@ -1,0 +1,145 @@
+{
+  "id": "601680d6-ea71-4665-a38b-4fa27ab59694",
+  "name": "Transferencia \u00b7 800,00 \u20ac",
+  "type": "text",
+  "x": 7024.999998133157,
+  "y": 17033.000736523747,
+  "width": 790,
+  "height": 37.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 7024.999998133157,
+    "y": 17033.000736523747,
+    "width": 790,
+    "height": 37.5,
+    "x1": 7024.999998133157,
+    "y1": 17033.000736523747,
+    "x2": 7814.999998133157,
+    "y2": 17070.500736523747
+  },
+  "points": [
+    {
+      "x": 7024.999998133157,
+      "y": 17033.000736523747
+    },
+    {
+      "x": 7814.999998133157,
+      "y": 17033.000736523747
+    },
+    {
+      "x": 7814.999998133157,
+      "y": 17070.500736523747
+    },
+    {
+      "x": 7024.999998133157,
+      "y": 17070.500736523747
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "frameId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Transferencia \u00b7 800,00 \u20ac"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 17062.600736130356,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "700",
+      "y1": -0.800000011920929,
+      "width": 285.7375183105469,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 7024.999998133157,
+      "x1": 0,
+      "y2": 29.599999606609344,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 285.7375183105469,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 30.399999618530273,
+      "text": "Transferencia \u00b7 800,00 \u20ac"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

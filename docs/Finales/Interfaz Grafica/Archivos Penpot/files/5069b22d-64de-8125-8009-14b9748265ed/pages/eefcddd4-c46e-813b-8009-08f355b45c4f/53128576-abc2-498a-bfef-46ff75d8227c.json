@@ -1,0 +1,145 @@
+{
+  "id": "53128576-abc2-498a-bfef-46ff75d8227c",
+  "name": "Incidencias abiertas y cerradas de factu",
+  "type": "text",
+  "x": 15260,
+  "y": 15136,
+  "width": 1450,
+  "height": 34,
+  "rotation": 0,
+  "selrect": {
+    "x": 15260,
+    "y": 15136,
+    "width": 1450,
+    "height": 34,
+    "x1": 15260,
+    "y1": 15136,
+    "x2": 16710,
+    "y2": 15170
+  },
+  "points": [
+    {
+      "x": 15260,
+      "y": 15136
+    },
+    {
+      "x": 16710,
+      "y": 15136
+    },
+    {
+      "x": 16710,
+      "y": 15170
+    },
+    {
+      "x": 15260,
+      "y": 15170
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "frameId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Incidencias abiertas y cerradas de facturaci\u00f3n y cobro"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "a819f",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15163.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 621.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 15260,
+      "x1": 0,
+      "y2": 27.599999999999998,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 621.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 27.599999999999998,
+      "text": "Incidencias abiertas y cerradas de facturaci\u00f3n y cobro"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

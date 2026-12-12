@@ -1,0 +1,145 @@
+{
+  "id": "793d630b-d078-4e67-9cc0-6e9eeedc40ca",
+  "name": "Cambios",
+  "type": "text",
+  "x": -1571,
+  "y": 10319,
+  "width": 150,
+  "height": 27.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -1571,
+    "y": 10319,
+    "width": 150,
+    "height": 27.0,
+    "x1": -1571,
+    "y1": 10319,
+    "x2": -1421,
+    "y2": 10346.0
+  },
+  "points": [
+    {
+      "x": -1571,
+      "y": 10319
+    },
+    {
+      "x": -1421,
+      "y": 10319
+    },
+    {
+      "x": -1421,
+      "y": 10346.0
+    },
+    {
+      "x": -1571,
+      "y": 10346.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "frameId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cambios"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "20",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10342.999999284744,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "600",
+      "y1": -0.7272727489471436,
+      "width": 79.98863983154297,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -1571,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 79.98863983154297,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Cambios"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

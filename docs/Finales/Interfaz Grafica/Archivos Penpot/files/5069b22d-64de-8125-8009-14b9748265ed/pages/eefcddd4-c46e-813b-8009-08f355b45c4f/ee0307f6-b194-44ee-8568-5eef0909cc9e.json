@@ -1,0 +1,145 @@
+{
+  "id": "ee0307f6-b194-44ee-8568-5eef0909cc9e",
+  "name": "Entidad",
+  "type": "text",
+  "x": 1574,
+  "y": 10429,
+  "width": 270,
+  "height": 29.700000000000003,
+  "rotation": 0,
+  "selrect": {
+    "x": 1574,
+    "y": 10429,
+    "width": 270,
+    "height": 29.700000000000003,
+    "x1": 1574,
+    "y1": 10429,
+    "x2": 1844,
+    "y2": 10458.7
+  },
+  "points": [
+    {
+      "x": 1574,
+      "y": 10429
+    },
+    {
+      "x": 1844,
+      "y": 10429
+    },
+    {
+      "x": 1844,
+      "y": 10458.7
+    },
+    {
+      "x": 1574,
+      "y": 10458.7
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "frameId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Entidad"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "22",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10455.181819915771,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 75.2727279663086,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 1574,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 75.2727279663086,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Entidad"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

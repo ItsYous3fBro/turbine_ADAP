@@ -1,0 +1,145 @@
+{
+  "id": "0d38ef93-d86b-44f3-bc1b-c79931cf87af",
+  "name": "La factura F-2026-0121 no se pudo entreg",
+  "type": "text",
+  "x": 13230,
+  "y": 15341,
+  "width": 1000,
+  "height": 30,
+  "rotation": 0,
+  "selrect": {
+    "x": 13230,
+    "y": 15341,
+    "width": 1000,
+    "height": 30,
+    "x1": 13230,
+    "y1": 15341,
+    "x2": 14230,
+    "y2": 15371
+  },
+  "points": [
+    {
+      "x": 13230,
+      "y": 15341
+    },
+    {
+      "x": 14230,
+      "y": 15341
+    },
+    {
+      "x": 14230,
+      "y": 15371
+    },
+    {
+      "x": 13230,
+      "y": 15371
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "frameId": "f7a26d74-69bb-4489-b512-32bf4f3c62b4",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "La factura F-2026-0121 no se pudo entregar a contabilidad@nordik.es  \u00b7  Hace 10 min"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3af2a",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15365.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 830.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 13230,
+      "x1": 0,
+      "y2": 24.0,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 830.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.0,
+      "text": "La factura F-2026-0121 no se pudo entregar a contabilidad@nordik.es  \u00b7  Hace 10 min"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

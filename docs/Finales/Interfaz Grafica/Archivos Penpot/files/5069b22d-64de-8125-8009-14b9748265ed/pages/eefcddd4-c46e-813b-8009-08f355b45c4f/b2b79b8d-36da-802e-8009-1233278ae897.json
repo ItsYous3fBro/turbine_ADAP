@@ -1,0 +1,68 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-1233278ae897",
+  "name": "Tarjeta usuarios",
+  "type": "group",
+  "x": 4900,
+  "y": 8842,
+  "width": 411,
+  "height": 147,
+  "rotation": 0,
+  "selrect": {
+    "x": 4900,
+    "y": 8842,
+    "width": 411,
+    "height": 147,
+    "x1": 4900,
+    "y1": 8842,
+    "x2": 5311,
+    "y2": 8989
+  },
+  "points": [
+    {
+      "x": 4900,
+      "y": 8842
+    },
+    {
+      "x": 5311,
+      "y": 8842
+    },
+    {
+      "x": 5311,
+      "y": 8989
+    },
+    {
+      "x": 4900,
+      "y": 8989
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "frameId": "b2b79b8d-36da-802e-8009-1233278ae88d",
+  "flipX": false,
+  "flipY": false,
+  "index": 19,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "b2b79b8d-36da-802e-8009-1233278ae8d8",
+    "b2b79b8d-36da-802e-8009-1233278ae8d9"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "6bb227af-58b0-8099-8009-1101b8dd9916",
+  "name": "Icono perfil",
+  "type": "group",
+  "x": 8945,
+  "y": 8962,
+  "width": 196,
+  "height": 206,
+  "rotation": 0,
+  "selrect": {
+    "x": 8945,
+    "y": 8962,
+    "width": 196,
+    "height": 206,
+    "x1": 8945,
+    "y1": 8962,
+    "x2": 9141,
+    "y2": 9168
+  },
+  "points": [
+    {
+      "x": 8945,
+      "y": 8962
+    },
+    {
+      "x": 9141,
+      "y": 8962
+    },
+    {
+      "x": 9141,
+      "y": 9168
+    },
+    {
+      "x": 8945,
+      "y": 9168
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-1101b8dd98f6",
+  "frameId": "6bb227af-58b0-8099-8009-1101b8dd98ea",
+  "flipX": false,
+  "flipY": false,
+  "index": 17,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6bb227af-58b0-8099-8009-1101b8dd991c",
+    "6bb227af-58b0-8099-8009-1101b8dd991d",
+    "6bb227af-58b0-8099-8009-1101b8dd991e",
+    "6bb227af-58b0-8099-8009-1101b8dd991f"
+  ]
+}

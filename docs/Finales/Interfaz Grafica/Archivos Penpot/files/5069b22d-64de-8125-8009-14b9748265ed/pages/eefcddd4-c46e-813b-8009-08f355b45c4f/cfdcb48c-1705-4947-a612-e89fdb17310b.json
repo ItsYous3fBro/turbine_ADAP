@@ -1,0 +1,145 @@
+{
+  "id": "cfdcb48c-1705-4947-a612-e89fdb17310b",
+  "name": "Exportaciones recientes",
+  "type": "text",
+  "x": 11144,
+  "y": 16981,
+  "width": 900,
+  "height": 42,
+  "rotation": 0,
+  "selrect": {
+    "x": 11144,
+    "y": 16981,
+    "width": 900,
+    "height": 42,
+    "x1": 11144,
+    "y1": 16981,
+    "x2": 12044,
+    "y2": 17023
+  },
+  "points": [
+    {
+      "x": 11144,
+      "y": 16981
+    },
+    {
+      "x": 12044,
+      "y": 16981
+    },
+    {
+      "x": 12044,
+      "y": 17023
+    },
+    {
+      "x": 11144,
+      "y": 17023
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Exportaciones recientes"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "f165f",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 17014.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 354.20000000000005,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 11144,
+      "x1": 0,
+      "y2": 33.6,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 354.20000000000005,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.6,
+      "text": "Exportaciones recientes"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

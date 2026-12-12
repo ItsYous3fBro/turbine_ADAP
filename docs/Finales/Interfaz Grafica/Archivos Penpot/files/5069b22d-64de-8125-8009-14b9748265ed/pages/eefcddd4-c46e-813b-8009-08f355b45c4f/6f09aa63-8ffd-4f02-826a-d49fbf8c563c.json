@@ -1,0 +1,145 @@
+{
+  "id": "6f09aa63-8ffd-4f02-826a-d49fbf8c563c",
+  "name": "Raz\u00f3n social",
+  "type": "text",
+  "x": 771.9999999999982,
+  "y": 8191.0001220703125,
+  "width": 580,
+  "height": 30.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 771.9999999999982,
+    "y": 8191.0001220703125,
+    "width": 580,
+    "height": 30.0,
+    "x1": 771.9999999999982,
+    "y1": 8191.0001220703125,
+    "x2": 1351.9999999999982,
+    "y2": 8221.000122070312
+  },
+  "points": [
+    {
+      "x": 771.9999999999982,
+      "y": 8191.0001220703125
+    },
+    {
+      "x": 1351.9999999999982,
+      "y": 8191.0001220703125
+    },
+    {
+      "x": 1351.9999999999982,
+      "y": 8221.000122070312
+    },
+    {
+      "x": 771.9999999999982,
+      "y": 8221.000122070312
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "frameId": "18e292c0-1fc9-80d5-8009-131c224a5118",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8C5D2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Raz\u00f3n social"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8C5D2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8215.000121355057,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 107.0227279663086,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 771.9999999999982,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#B8C5D2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 107.0227279663086,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Raz\u00f3n social"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

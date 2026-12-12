@@ -1,0 +1,156 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810ed89b",
+  "name": "Ver incidencia #231  \u2192",
+  "type": "text",
+  "x": 2128.0000495910645,
+  "y": 12374,
+  "width": 195.00000627040845,
+  "height": 24,
+  "rotation": 0,
+  "selrect": {
+    "x": 2128.0000495910645,
+    "y": 12374,
+    "width": 195.00000627040845,
+    "height": 24,
+    "x1": 2128.0000495910645,
+    "y1": 12374,
+    "x2": 2323.000055861473,
+    "y2": 12398
+  },
+  "points": [
+    {
+      "x": 2128.0000495910645,
+      "y": 12374
+    },
+    {
+      "x": 2323.000055861473,
+      "y": 12374
+    },
+    {
+      "x": 2323.000055861473,
+      "y": 12398
+    },
+    {
+      "x": 2128.0000495910645,
+      "y": 12398
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810ed87c",
+  "frameId": "2d340017-8d17-8006-8009-1350810ed87c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "auto-width",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#0f73fb",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Ver incidencia #231  \u2192"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "692e0",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#0f73fb",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "7087acab-c414-4764-9a44-c725f39bd38a",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 12398.099609375,
+      "lineHeight": "1.2",
+      "fontStyle": "normal",
+      "typographyRefId": null,
+      "textTransform": "none",
+      "textAlign": "left",
+      "fontId": "gfont-inter-tight",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "typographyRefFile": null,
+      "textDirection": "ltr",
+      "width": 193.199951171875,
+      "fontVariantId": "regular",
+      "textDecoration": "none",
+      "letterSpacing": "0px",
+      "x": 2128,
+      "fills": [
+        {
+          "fillColor": "#0f73fb",
+          "fillOpacity": 1
+        }
+      ],
+      "direction": "ltr",
+      "fontFamily": "Inter Tight",
+      "height": 24.19921875,
+      "text": "Ver incidencia #231  \u2192"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

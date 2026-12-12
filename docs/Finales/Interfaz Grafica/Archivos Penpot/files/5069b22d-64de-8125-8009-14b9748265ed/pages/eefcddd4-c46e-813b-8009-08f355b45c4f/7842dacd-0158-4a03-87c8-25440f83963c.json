@@ -1,0 +1,86 @@
+{
+  "id": "7842dacd-0158-4a03-87c8-25440f83963c",
+  "name": "usuarios",
+  "type": "rect",
+  "x": -3970.000000000002,
+  "y": 7517.000244140625,
+  "width": 47,
+  "height": 47,
+  "rotation": 0,
+  "selrect": {
+    "x": -3970.000000000002,
+    "y": 7517.000244140625,
+    "width": 47,
+    "height": 47,
+    "x1": -3970.000000000002,
+    "y1": 7517.000244140625,
+    "x2": -3923.000000000002,
+    "y2": 7564.000244140625
+  },
+  "points": [
+    {
+      "x": -3970.000000000002,
+      "y": 7517.000244140625
+    },
+    {
+      "x": -3923.000000000002,
+      "y": 7517.000244140625
+    },
+    {
+      "x": -3923.000000000002,
+      "y": 7564.000244140625
+    },
+    {
+      "x": -3970.000000000002,
+      "y": 7564.000244140625
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-132c241441a7",
+  "frameId": "18e292c0-1fc9-80d5-8009-132c241441a7",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+      "preserveScroll": false
+    }
+  ],
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 256,
+        "height": 256,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf2291b",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "83f08666-b6dd-44ba-9de1-7f6f972b3d88",
+  "name": "Incidencia registrada correctamente",
+  "type": "text",
+  "x": -8157,
+  "y": 16114,
+  "width": 800,
+  "height": 37.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -8157,
+    "y": 16114,
+    "width": 800,
+    "height": 37.5,
+    "x1": -8157,
+    "y1": 16114,
+    "x2": -7357,
+    "y2": 16151.5
+  },
+  "points": [
+    {
+      "x": -8157,
+      "y": 16114
+    },
+    {
+      "x": -7357,
+      "y": 16114
+    },
+    {
+      "x": -7357,
+      "y": 16151.5
+    },
+    {
+      "x": -8157,
+      "y": 16151.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "e6c6f023-3bfb-4fc3-a2f0-9da0a608042c",
+  "frameId": "e6c6f023-3bfb-4fc3-a2f0-9da0a608042c",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#36D399",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Incidencia registrada correctamente"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#36D399",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16143.818181991577,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 385.3182067871094,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -8157,
+      "x1": 0,
+      "y2": 29.81818199157715,
+      "fills": [
+        {
+          "fillColor": "#36D399",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 385.3182067871094,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.81818199157715,
+      "text": "Incidencia registrada correctamente"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

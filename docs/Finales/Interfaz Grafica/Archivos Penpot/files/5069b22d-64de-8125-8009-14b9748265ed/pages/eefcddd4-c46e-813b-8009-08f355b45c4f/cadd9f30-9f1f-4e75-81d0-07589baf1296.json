@@ -1,0 +1,145 @@
+{
+  "id": "cadd9f30-9f1f-4e75-81d0-07589baf1296",
+  "name": "N\u00ba factura",
+  "type": "text",
+  "x": 11224,
+  "y": 15383,
+  "width": 250,
+  "height": 28,
+  "rotation": 0,
+  "selrect": {
+    "x": 11224,
+    "y": 15383,
+    "width": 250,
+    "height": 28,
+    "x1": 11224,
+    "y1": 15383,
+    "x2": 11474,
+    "y2": 15411
+  },
+  "points": [
+    {
+      "x": 11224,
+      "y": 15383
+    },
+    {
+      "x": 11474,
+      "y": 15383
+    },
+    {
+      "x": 11474,
+      "y": 15411
+    },
+    {
+      "x": 11224,
+      "y": 15411
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bce9d66-b604-4685-acfd-95be99d19fb7",
+  "frameId": "6bce9d66-b604-4685-acfd-95be99d19fb7",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "N\u00ba factura"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3e34b",
+            "fontSize": "19",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15405.8,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 104.50000000000001,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 11224,
+      "x1": 0,
+      "y2": 22.8,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 104.50000000000001,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.8,
+      "text": "N\u00ba factura"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

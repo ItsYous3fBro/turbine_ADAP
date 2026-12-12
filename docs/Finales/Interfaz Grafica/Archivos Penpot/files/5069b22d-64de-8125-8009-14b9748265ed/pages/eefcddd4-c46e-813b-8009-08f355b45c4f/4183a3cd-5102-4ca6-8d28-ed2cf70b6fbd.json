@@ -1,0 +1,145 @@
+{
+  "id": "4183a3cd-5102-4ca6-8d28-ed2cf70b6fbd",
+  "name": "Activo",
+  "type": "text",
+  "x": 12664,
+  "y": 16651.0,
+  "width": 100,
+  "height": 26,
+  "rotation": 0,
+  "selrect": {
+    "x": 12664,
+    "y": 16651.0,
+    "width": 100,
+    "height": 26,
+    "x1": 12664,
+    "y1": 16651.0,
+    "x2": 12764,
+    "y2": 16677.0
+  },
+  "points": [
+    {
+      "x": 12664,
+      "y": 16651.0
+    },
+    {
+      "x": 12764,
+      "y": 16651.0
+    },
+    {
+      "x": 12764,
+      "y": 16677.0
+    },
+    {
+      "x": 12664,
+      "y": 16677.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#58D6A0",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Activo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "8814d",
+            "fontSize": "17",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#58D6A0",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16671.4,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 56.1,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 12685.95,
+      "x1": 0,
+      "y2": 20.4,
+      "fills": [
+        {
+          "fillColor": "#58D6A0",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 56.1,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 20.4,
+      "text": "Activo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

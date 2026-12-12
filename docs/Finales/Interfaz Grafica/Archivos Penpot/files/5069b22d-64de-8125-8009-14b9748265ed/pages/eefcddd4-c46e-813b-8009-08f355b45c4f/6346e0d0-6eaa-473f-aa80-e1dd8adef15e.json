@@ -1,0 +1,145 @@
+{
+  "id": "6346e0d0-6eaa-473f-aa80-e1dd8adef15e",
+  "name": "Nordik SL \u00b7 Cobro de 2.450,00 \u20ac",
+  "type": "text",
+  "x": 5978.999616616868,
+  "y": 16906.999924309137,
+  "width": 592,
+  "height": 28.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 5978.999616616868,
+    "y": 16906.999924309137,
+    "width": 592,
+    "height": 28.5,
+    "x1": 5978.999616616868,
+    "y1": 16906.999924309137,
+    "x2": 6570.999616616868,
+    "y2": 16935.499924309137
+  },
+  "points": [
+    {
+      "x": 5978.999616616868,
+      "y": 16906.999924309137
+    },
+    {
+      "x": 6570.999616616868,
+      "y": 16906.999924309137
+    },
+    {
+      "x": 6570.999616616868,
+      "y": 16935.499924309137
+    },
+    {
+      "x": 5978.999616616868,
+      "y": 16935.499924309137
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nordik SL \u00b7 Cobro de 2.450,00 \u20ac"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16929.399923152807,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": -0.800000011920929,
+      "width": 262.375,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5978.999616616868,
+      "x1": 0,
+      "y2": 22.39999884366989,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 262.375,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 23.19999885559082,
+      "text": "Nordik SL \u00b7 Cobro de 2.450,00 \u20ac"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

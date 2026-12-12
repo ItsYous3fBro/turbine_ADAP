@@ -1,0 +1,145 @@
+{
+  "id": "2603b52b-aa29-4eda-b1cb-4cffa0dec91e",
+  "name": "Reparto a facturas",
+  "type": "text",
+  "x": 5978.999616616868,
+  "y": 16860.999924309137,
+  "width": 592,
+  "height": 42.0,
+  "rotation": 0,
+  "selrect": {
+    "x": 5978.999616616868,
+    "y": 16860.999924309137,
+    "width": 592,
+    "height": 42,
+    "x1": 5978.999616616868,
+    "y1": 16860.999924309137,
+    "x2": 6570.999616616868,
+    "y2": 16902.999924309137
+  },
+  "points": [
+    {
+      "x": 5978.999616616868,
+      "y": 16860.999924309137
+    },
+    {
+      "x": 6570.999616616868,
+      "y": 16860.999924309137
+    },
+    {
+      "x": 6570.999616616868,
+      "y": 16902.999924309137
+    },
+    {
+      "x": 5978.999616616868,
+      "y": 16902.999924309137
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Reparto a facturas"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16894.599926597955,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 236.21250915527344,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5978.999616616868,
+      "x1": 0,
+      "y2": 33.60000228881836,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 236.21250915527344,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.60000228881836,
+      "text": "Reparto a facturas"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

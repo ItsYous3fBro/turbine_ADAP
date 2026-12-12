@@ -1,0 +1,78 @@
+{
+  "id": "6bb227af-58b0-8099-8009-11048c7778b8",
+  "name": "usuario_azul",
+  "type": "rect",
+  "x": 8911,
+  "y": 7908,
+  "width": 52,
+  "height": 52,
+  "rotation": 0,
+  "selrect": {
+    "x": 8911,
+    "y": 7908,
+    "width": 52,
+    "height": 52,
+    "x1": 8911,
+    "y1": 7908,
+    "x2": 8963,
+    "y2": 7960
+  },
+  "points": [
+    {
+      "x": 8911,
+      "y": 7908
+    },
+    {
+      "x": 8963,
+      "y": 7908
+    },
+    {
+      "x": 8963,
+      "y": 7960
+    },
+    {
+      "x": 8911,
+      "y": 7960
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-11048c77788d",
+  "frameId": "6bb227af-58b0-8099-8009-11048c777881",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 256,
+        "height": 256,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf22928",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

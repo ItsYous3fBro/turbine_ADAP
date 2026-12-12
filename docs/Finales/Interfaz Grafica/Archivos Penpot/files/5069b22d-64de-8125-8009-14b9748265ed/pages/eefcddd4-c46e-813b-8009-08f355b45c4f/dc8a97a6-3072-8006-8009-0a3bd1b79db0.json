@@ -1,0 +1,170 @@
+{
+  "id": "dc8a97a6-3072-8006-8009-0a3bd1b79db0",
+  "name": "Cada empleado ve lo que su rol permite y todo queda registrado.",
+  "type": "text",
+  "x": 3137.6558347676414,
+  "y": 950.4096841656828,
+  "width": 376.4571428571421,
+  "height": 66.30487403419738,
+  "rotation": 0,
+  "selrect": {
+    "x": 3137.6558347676414,
+    "y": 950.4096841656828,
+    "width": 376.4571428571421,
+    "height": 66.30487403419738,
+    "x1": 3137.6558347676414,
+    "y1": 950.4096841656828,
+    "x2": 3514.1129776247835,
+    "y2": 1016.7145581998802
+  },
+  "points": [
+    {
+      "x": 3137.6558347676414,
+      "y": 950.4096841656828
+    },
+    {
+      "x": 3514.1129776247835,
+      "y": 950.4096841656828
+    },
+    {
+      "x": 3514.1129776247835,
+      "y": 1016.7145581998802
+    },
+    {
+      "x": 3137.6558347676414,
+      "y": 1016.7145581998802
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "dc8a97a6-3072-8006-8009-0a3cd9feb5f5",
+  "frameId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b1b2b5",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cada empleado ve lo que su rol permite y todo queda registrado."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "6i95q",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b1b2b5",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 978.7733213746214,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 327.352294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3162.2012907002586,
+      "x1": 24.545455932617188,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#b1b2b5",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 351.8977508544922,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Cada empleado ve lo que su rol "
+    },
+    {
+      "y": 1007.5687761151457,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": 28.06818199157715,
+      "width": 335.602294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3158.0762907002586,
+      "x1": 20.420455932617188,
+      "y2": 57.15909194946289,
+      "fills": [
+        {
+          "fillColor": "#b1b2b5",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 356.0227508544922,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "permite y todo queda registrado."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

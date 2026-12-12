@@ -1,0 +1,145 @@
+{
+  "id": "e3aa6155-2d2a-4c60-b905-e2361238b49c",
+  "name": "Motivo obligatorio",
+  "type": "text",
+  "x": 5260,
+  "y": 15411,
+  "width": 990,
+  "height": 28.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 5260,
+    "y": 15411,
+    "width": 990,
+    "height": 28.5,
+    "x1": 5260,
+    "y1": 15411,
+    "x2": 6250,
+    "y2": 15439.5
+  },
+  "points": [
+    {
+      "x": 5260,
+      "y": 15411
+    },
+    {
+      "x": 6250,
+      "y": 15411
+    },
+    {
+      "x": 6250,
+      "y": 15439.5
+    },
+    {
+      "x": 5260,
+      "y": 15439.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "frameId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Motivo obligatorio"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15433.545455932617,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 145.8181915283203,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5260,
+      "x1": 0,
+      "y2": 22.545455932617188,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 145.8181915283203,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.545455932617188,
+      "text": "Motivo obligatorio"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

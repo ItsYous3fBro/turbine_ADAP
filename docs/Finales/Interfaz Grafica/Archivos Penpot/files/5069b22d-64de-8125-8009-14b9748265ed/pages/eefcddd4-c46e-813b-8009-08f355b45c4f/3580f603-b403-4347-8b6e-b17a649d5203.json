@@ -1,0 +1,145 @@
+{
+  "id": "3580f603-b403-4347-8b6e-b17a649d5203",
+  "name": "Hist\u00f3rico de versiones",
+  "type": "text",
+  "x": 4067,
+  "y": 7741,
+  "width": 636,
+  "height": 41.85,
+  "rotation": 0,
+  "selrect": {
+    "x": 4067,
+    "y": 7741,
+    "width": 636,
+    "height": 41.85,
+    "x1": 4067,
+    "y1": 7741,
+    "x2": 4703,
+    "y2": 7782.85
+  },
+  "points": [
+    {
+      "x": 4067,
+      "y": 7741
+    },
+    {
+      "x": 4703,
+      "y": 7741
+    },
+    {
+      "x": 4703,
+      "y": 7782.85
+    },
+    {
+      "x": 4067,
+      "y": 7782.85
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "frameId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "31",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Hist\u00f3rico de versiones"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "31",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7778.090911865234,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "31px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 309.30682373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4067,
+      "x1": 0,
+      "y2": 37.090911865234375,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 309.30682373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 37.090911865234375,
+      "text": "Hist\u00f3rico de versiones"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

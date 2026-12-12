@@ -1,0 +1,145 @@
+{
+  "id": "b1caed89-98b2-4474-a2ac-fe98e06d6f4c",
+  "name": "Baja de cliente",
+  "type": "text",
+  "x": -3628,
+  "y": 4600,
+  "width": 1550,
+  "height": 63.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -3628,
+    "y": 4600,
+    "width": 1550,
+    "height": 63.0,
+    "x1": -3628,
+    "y1": 4600,
+    "x2": -2078,
+    "y2": 4663.0
+  },
+  "points": [
+    {
+      "x": -3628,
+      "y": 4600
+    },
+    {
+      "x": -2078,
+      "y": 4600
+    },
+    {
+      "x": -2078,
+      "y": 4663.0
+    },
+    {
+      "x": -3628,
+      "y": 4663.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-1321a9e55368",
+  "frameId": "18e292c0-1fc9-80d5-8009-1321a9e55368",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "42",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Baja de cliente"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "42",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 4650.181819200516,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "42px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 260.602294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -3628,
+      "x1": 0,
+      "y2": 50.18181920051575,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 260.602294921875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 50.90909194946289,
+      "text": "Baja de cliente"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

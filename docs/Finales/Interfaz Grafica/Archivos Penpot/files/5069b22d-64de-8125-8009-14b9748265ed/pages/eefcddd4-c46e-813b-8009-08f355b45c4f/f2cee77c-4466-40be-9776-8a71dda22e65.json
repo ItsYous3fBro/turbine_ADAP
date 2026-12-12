@@ -1,0 +1,145 @@
+{
+  "id": "f2cee77c-4466-40be-9776-8a71dda22e65",
+  "name": "Datos fiscales y empresa",
+  "type": "text",
+  "x": -11087,
+  "y": 14454,
+  "width": 1550,
+  "height": 45.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -11087,
+    "y": 14454,
+    "width": 1550,
+    "height": 45,
+    "x1": -11087,
+    "y1": 14454,
+    "x2": -9537,
+    "y2": 14499
+  },
+  "points": [
+    {
+      "x": -11087,
+      "y": 14454
+    },
+    {
+      "x": -9537,
+      "y": 14454
+    },
+    {
+      "x": -9537,
+      "y": 14499
+    },
+    {
+      "x": -11087,
+      "y": 14499
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "74c9c9d5-8e14-49f3-8190-cd9a074b13a6",
+  "frameId": "74c9c9d5-8e14-49f3-8190-cd9a074b13a6",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "30",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Datos fiscales y empresa"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "30",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 14489.636363267899,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "30px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 321.0795593261719,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -11087,
+      "x1": 0,
+      "y2": 35.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 321.0795593261719,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 36.3636360168457,
+      "text": "Datos fiscales y empresa"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,110 @@
+{
+  "id": "41e47430-96fc-8094-8006-12a305fd8136",
+  "name": "Buttons \/ Filled \/ Button Filled Md Hover square",
+  "type": "frame",
+  "x": 410.0000000000001,
+  "y": 0.0,
+  "width": 83,
+  "height": 40,
+  "rotation": 0,
+  "selrect": {
+    "x": 410.0000000000001,
+    "y": 0.0,
+    "width": 83,
+    "height": 40,
+    "x1": 410.0000000000001,
+    "y1": 0.0,
+    "x2": 493.0000000000001,
+    "y2": 40.0
+  },
+  "points": [
+    {
+      "x": 410.0000000000001,
+      "y": 0.0
+    },
+    {
+      "x": 493.0000000000001,
+      "y": 0.0
+    },
+    {
+      "x": 493.0000000000001,
+      "y": 40.0
+    },
+    {
+      "x": 410.0000000000001,
+      "y": 40.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "layoutGapType": "multiple",
+  "layoutPadding": {
+    "p1": 9.5,
+    "p2": 25,
+    "p3": 9.5,
+    "p4": 25
+  },
+  "layoutWrapType": "nowrap",
+  "layout": "flex",
+  "hideInViewer": true,
+  "layoutAlignItems": "center",
+  "layoutPaddingType": "simple",
+  "r2": 10,
+  "componentRoot": true,
+  "showContent": true,
+  "layoutItemHSizing": "auto",
+  "proportionLock": false,
+  "layoutGap": {
+    "rowGap": 0,
+    "columnGap": 0
+  },
+  "pageId": "91105550-651e-80c4-8009-13628a02bf15",
+  "layoutItemVSizing": "auto",
+  "r3": 10,
+  "layoutJustifyContent": "center",
+  "r1": 10,
+  "layoutFlexDir": "row",
+  "appliedTokens": {
+    "r1": "br.default",
+    "r2": "br.default",
+    "r3": "br.default",
+    "r4": "br.default"
+  },
+  "layoutAlignContent": "stretch",
+  "componentId": "41e47430-96fc-8094-8006-12ac3d3da485",
+  "strokes": [],
+  "mainInstance": true,
+  "proportion": 1,
+  "r4": 10,
+  "fills": [
+    {
+      "fillColor": "#023f73",
+      "fillColorRefFile": "5069b22d-64de-8125-8009-14b9748265ed",
+      "fillOpacity": 1,
+      "fillColorRefId": "6584fa09-65b8-80b2-8006-12889ed78d47"
+    }
+  ],
+  "componentFile": "5069b22d-64de-8125-8009-14b9748265ed",
+  "shapes": [
+    "41e47430-96fc-8094-8006-12a305fd8137"
+  ]
+}

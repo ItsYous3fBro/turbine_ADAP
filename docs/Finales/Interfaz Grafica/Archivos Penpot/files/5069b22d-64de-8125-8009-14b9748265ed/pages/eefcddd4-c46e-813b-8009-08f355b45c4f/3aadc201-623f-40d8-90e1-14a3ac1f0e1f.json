@@ -1,0 +1,145 @@
+{
+  "id": "3aadc201-623f-40d8-90e1-14a3ac1f0e1f",
+  "name": "Cliente o referencia",
+  "type": "text",
+  "x": 5738.999616616868,
+  "y": 16762.999924309137,
+  "width": 325,
+  "height": 31.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 5738.999616616868,
+    "y": 16762.999924309137,
+    "width": 325,
+    "height": 31.5,
+    "x1": 5738.999616616868,
+    "y1": 16762.999924309137,
+    "x2": 6063.999616616868,
+    "y2": 16794.499924309137
+  },
+  "points": [
+    {
+      "x": 5738.999616616868,
+      "y": 16762.999924309137
+    },
+    {
+      "x": 6063.999616616868,
+      "y": 16762.999924309137
+    },
+    {
+      "x": 6063.999616616868,
+      "y": 16794.499924309137
+    },
+    {
+      "x": 5738.999616616868,
+      "y": 16794.499924309137
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cliente o referencia"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16787.799925453546,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 173.60000610351562,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5738.999616616868,
+      "x1": 0,
+      "y2": 24.80000114440918,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 173.60000610351562,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.80000114440918,
+      "text": "Cliente o referencia"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,147 @@
+{
+  "id": "1b0afbfa-f280-80c7-8009-13376350ddbe",
+  "name": "Plazo",
+  "type": "text",
+  "x": 5917.999390405723,
+  "y": 16964.053283090114,
+  "width": 351.9993974830686,
+  "height": 17.99984612318076,
+  "rotation": 0,
+  "selrect": {
+    "x": 5917.999390405723,
+    "y": 16964.053283090114,
+    "width": 351.9993974830686,
+    "height": 17.99984612318076,
+    "x1": 5917.999390405723,
+    "y1": 16964.053283090114,
+    "x2": 6269.998787888791,
+    "y2": 16982.053129213295
+  },
+  "points": [
+    {
+      "x": 5917.999390405723,
+      "y": 16964.053283090114
+    },
+    {
+      "x": 6269.998787888791,
+      "y": 16964.053283090114
+    },
+    {
+      "x": 6269.998787888791,
+      "y": 16982.053129213295
+    },
+    {
+      "x": 5917.999390405723,
+      "y": 16982.053129213295
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Plazo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "26",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "y": 16995.253283853053,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "600",
+      "y1": 0,
+      "width": 63.66250228881836,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5917.999390405723,
+      "x1": 0,
+      "y2": 31.200000762939453,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 63.66250228881836,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 31.200000762939453,
+      "text": "Plazo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

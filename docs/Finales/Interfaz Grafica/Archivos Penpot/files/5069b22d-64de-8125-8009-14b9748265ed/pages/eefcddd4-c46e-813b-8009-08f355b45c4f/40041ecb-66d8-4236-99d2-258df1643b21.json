@@ -1,0 +1,145 @@
+{
+  "id": "40041ecb-66d8-4236-99d2-258df1643b21",
+  "name": "Caducado",
+  "type": "text",
+  "x": 12104,
+  "y": 17213.0,
+  "width": 122,
+  "height": 26,
+  "rotation": 0,
+  "selrect": {
+    "x": 12104,
+    "y": 17213.0,
+    "width": 122,
+    "height": 26,
+    "x1": 12104,
+    "y1": 17213.0,
+    "x2": 12226,
+    "y2": 17239.0
+  },
+  "points": [
+    {
+      "x": 12104,
+      "y": 17213.0
+    },
+    {
+      "x": 12226,
+      "y": 17213.0
+    },
+    {
+      "x": 12226,
+      "y": 17239.0
+    },
+    {
+      "x": 12104,
+      "y": 17239.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FF7A7A",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Caducado"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "5934a",
+            "fontSize": "17",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FF7A7A",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 17233.4,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 74.80000000000001,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 12127.6,
+      "x1": 0,
+      "y2": 20.4,
+      "fills": [
+        {
+          "fillColor": "#FF7A7A",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 74.80000000000001,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 20.4,
+      "text": "Caducado"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

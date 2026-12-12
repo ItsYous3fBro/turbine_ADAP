@@ -1,0 +1,145 @@
+{
+  "id": "470720e6-276a-4a72-9cdc-2cbf64edcaa9",
+  "name": "Nota privada",
+  "type": "text",
+  "x": 18250,
+  "y": 15434,
+  "width": 140,
+  "height": 26,
+  "rotation": 0,
+  "selrect": {
+    "x": 18250,
+    "y": 15434,
+    "width": 140,
+    "height": 26,
+    "x1": 18250,
+    "y1": 15434,
+    "x2": 18390,
+    "y2": 15460
+  },
+  "points": [
+    {
+      "x": 18250,
+      "y": 15434
+    },
+    {
+      "x": 18390,
+      "y": 15434
+    },
+    {
+      "x": 18390,
+      "y": 15460
+    },
+    {
+      "x": 18250,
+      "y": 15460
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "frameId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "center",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#F5B94A",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nota privada"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "6211b",
+            "fontSize": "17",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#F5B94A",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15454.4,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 112.2,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 18263.9,
+      "x1": 0,
+      "y2": 20.4,
+      "fills": [
+        {
+          "fillColor": "#F5B94A",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 112.2,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 20.4,
+      "text": "Nota privada"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

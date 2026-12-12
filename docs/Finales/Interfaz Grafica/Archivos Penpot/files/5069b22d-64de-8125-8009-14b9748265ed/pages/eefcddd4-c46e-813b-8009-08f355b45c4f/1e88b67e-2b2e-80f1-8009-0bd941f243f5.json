@@ -1,0 +1,145 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bd941f243f5",
+  "name": "TurbineH \u00b7 Gestor de facturas",
+  "type": "text",
+  "x": 4018.7228915662618,
+  "y": 4534.518326039387,
+  "width": 492.40963855421614,
+  "height": 14.71731400437693,
+  "rotation": 0,
+  "selrect": {
+    "x": 4018.7228915662618,
+    "y": 4534.518326039387,
+    "width": 492.40963855421614,
+    "height": 14.71731400437693,
+    "x1": 4018.7228915662618,
+    "y1": 4534.518326039387,
+    "x2": 4511.132530120478,
+    "y2": 4549.235640043764
+  },
+  "points": [
+    {
+      "x": 4018.7228915662618,
+      "y": 4534.518326039387
+    },
+    {
+      "x": 4511.1325301204815,
+      "y": 4534.518326039387
+    },
+    {
+      "x": 4511.1325301204815,
+      "y": 4549.235640043764
+    },
+    {
+      "x": 4018.7228915662618,
+      "y": 4549.235640043764
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bd941f243ec",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bd941f243e8",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#f8f8f8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "TurbineH \u00b7 Gestor de facturas"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "fecdm",
+            "fontSize": "26",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#f8f8f8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 4565.79105329044,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 326.477294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4018.7228915662618,
+      "x1": 0,
+      "y2": 31.272727251052856,
+      "fills": [
+        {
+          "fillColor": "#f8f8f8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 326.477294921875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 32,
+      "text": "TurbineH \u00b7 Gestor de facturas"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,145 @@
+{
+  "id": "b572fe0e-ebc7-4eca-b3c1-1cb3e1559312",
+  "name": "Domicilio fiscal",
+  "type": "text",
+  "x": -3646.0001220703125,
+  "y": 6493.000244140625,
+  "width": 750,
+  "height": 30.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -3646.0001220703125,
+    "y": 6493.000244140625,
+    "width": 750,
+    "height": 30.0,
+    "x1": -3646.0001220703125,
+    "y1": 6493.000244140625,
+    "x2": -2896.0001220703125,
+    "y2": 6523.000244140625
+  },
+  "points": [
+    {
+      "x": -3646.0001220703125,
+      "y": 6493.000244140625
+    },
+    {
+      "x": -2896.0001220703125,
+      "y": 6493.000244140625
+    },
+    {
+      "x": -2896.0001220703125,
+      "y": 6523.000244140625
+    },
+    {
+      "x": -3646.0001220703125,
+      "y": 6523.000244140625
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-1320b051107d",
+  "frameId": "18e292c0-1fc9-80d5-8009-1320b051107d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8C5D2",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Domicilio fiscal"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8C5D2",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 6517.000243425369,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 126.15909576416016,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -3646.0001220703125,
+      "x1": 0,
+      "y2": 23.999999284744263,
+      "fills": [
+        {
+          "fillColor": "#B8C5D2",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 126.15909576416016,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.727272033691406,
+      "text": "Domicilio fiscal"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

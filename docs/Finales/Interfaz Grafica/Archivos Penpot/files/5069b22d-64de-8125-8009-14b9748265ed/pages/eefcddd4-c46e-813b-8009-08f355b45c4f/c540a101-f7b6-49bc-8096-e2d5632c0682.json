@@ -1,0 +1,145 @@
+{
+  "id": "c540a101-f7b6-49bc-8096-e2d5632c0682",
+  "name": "Aurora Tech \u00b7 Cobro de 320,00 \u20ac",
+  "type": "text",
+  "x": 5254,
+  "y": 15329,
+  "width": 1002,
+  "height": 28.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 5254,
+    "y": 15329,
+    "width": 1002,
+    "height": 28.5,
+    "x1": 5254,
+    "y1": 15329,
+    "x2": 6256,
+    "y2": 15357.5
+  },
+  "points": [
+    {
+      "x": 5254,
+      "y": 15329
+    },
+    {
+      "x": 6256,
+      "y": 15329
+    },
+    {
+      "x": 6256,
+      "y": 15357.5
+    },
+    {
+      "x": 5254,
+      "y": 15357.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "frameId": "ce889a3f-ae52-4fc4-85c9-aff39ad5c29e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Aurora Tech \u00b7 Cobro de 320,00 \u20ac"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15351.545455932617,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 267.1590881347656,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5254,
+      "x1": 0,
+      "y2": 22.545455932617188,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 267.1590881347656,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.545455932617188,
+      "text": "Aurora Tech \u00b7 Cobro de 320,00 \u20ac"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

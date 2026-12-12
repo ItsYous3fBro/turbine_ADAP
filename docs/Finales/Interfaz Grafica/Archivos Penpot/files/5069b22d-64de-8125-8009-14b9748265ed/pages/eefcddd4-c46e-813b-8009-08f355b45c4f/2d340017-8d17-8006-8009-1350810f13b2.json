@@ -1,0 +1,81 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f13b2",
+  "name": "Celda",
+  "type": "rect",
+  "x": 3834,
+  "y": 12018,
+  "width": 80,
+  "height": 52,
+  "rotation": 0,
+  "selrect": {
+    "x": 3834,
+    "y": 12018,
+    "width": 80,
+    "height": 52,
+    "x1": 3834,
+    "y1": 12018,
+    "x2": 3914,
+    "y2": 12070
+  },
+  "points": [
+    {
+      "x": 3834,
+      "y": 12018
+    },
+    {
+      "x": 3914,
+      "y": 12018
+    },
+    {
+      "x": 3914,
+      "y": 12070
+    },
+    {
+      "x": 3834,
+      "y": 12070
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f1371",
+  "frameId": "2d340017-8d17-8006-8009-1350810f135e",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "r2": 10,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 10,
+  "r1": 10,
+  "strokes": [
+    {
+      "strokeStyle": "solid",
+      "strokeAlignment": "inner",
+      "strokeWidth": 1,
+      "strokeColor": "#2b4e79",
+      "strokeOpacity": 1
+    }
+  ],
+  "proportion": 1,
+  "r4": 10,
+  "fills": [
+    {
+      "fillColor": "#0b1522",
+      "fillOpacity": 1
+    }
+  ]
+}

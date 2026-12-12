@@ -1,0 +1,153 @@
+{
+  "id": "2bf76353-dcd2-4372-9069-8755fdaa14de",
+  "name": "Confirmar conciliaci\u00f3n",
+  "type": "text",
+  "x": 7918.999998133157,
+  "y": 17321.000736523747,
+  "width": 340,
+  "height": 31.5,
+  "rotation": 0,
+  "selrect": {
+    "x": 7918.999998133157,
+    "y": 17321.000736523747,
+    "width": 340,
+    "height": 31.5,
+    "x1": 7918.999998133157,
+    "y1": 17321.000736523747,
+    "x2": 8258.999998133157,
+    "y2": 17352.500736523747
+  },
+  "points": [
+    {
+      "x": 7918.999998133157,
+      "y": 17321.000736523747
+    },
+    {
+      "x": 8258.999998133157,
+      "y": 17321.000736523747
+    },
+    {
+      "x": 8258.999998133157,
+      "y": 17352.500736523747
+    },
+    {
+      "x": 7918.999998133157,
+      "y": 17352.500736523747
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "frameId": "1b0afbfa-f280-80c7-8009-1337e0999c92",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "21",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Confirmar conciliaci\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "21",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "7aa56470-0fcf-4918-8a4e-fea461f156f3",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 17345.800737668156,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 199.5,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 7918.999998133157,
+      "x1": 0,
+      "y2": 24.80000114440918,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 199.5,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.80000114440918,
+      "text": "Confirmar conciliaci\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,78 @@
+{
+  "id": "586a61af-34b6-4601-86e8-cb2e79fa4e38",
+  "name": "informes_grafico",
+  "type": "rect",
+  "x": 8944,
+  "y": 15347,
+  "width": 47,
+  "height": 47,
+  "rotation": 0,
+  "selrect": {
+    "x": 8944,
+    "y": 15347,
+    "width": 47,
+    "height": 47,
+    "x1": 8944,
+    "y1": 15347,
+    "x2": 8991,
+    "y2": 15394
+  },
+  "points": [
+    {
+      "x": 8944,
+      "y": 15347
+    },
+    {
+      "x": 8991,
+      "y": 15347
+    },
+    {
+      "x": 8991,
+      "y": 15394
+    },
+    {
+      "x": 8944,
+      "y": 15394
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "f869151b-bc4c-4c8a-9dda-a22f59253844",
+  "frameId": "f869151b-bc4c-4c8a-9dda-a22f59253844",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 256,
+        "height": 256,
+        "mtype": "image\/png",
+        "id": "5069b22d-64de-8125-8009-14b97cf22954",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

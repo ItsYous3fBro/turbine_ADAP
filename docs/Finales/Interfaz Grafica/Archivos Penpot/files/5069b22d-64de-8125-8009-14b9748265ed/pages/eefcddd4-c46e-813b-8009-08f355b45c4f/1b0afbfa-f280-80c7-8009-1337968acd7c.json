@@ -1,0 +1,147 @@
+{
+  "id": "1b0afbfa-f280-80c7-8009-1337968acd7c",
+  "name": "Plazo de la factura",
+  "type": "text",
+  "x": 5901.998432338743,
+  "y": 17008.999645810563,
+  "width": 294.9992601021004,
+  "height": 54.99992907540582,
+  "rotation": 0,
+  "selrect": {
+    "x": 5901.998432338743,
+    "y": 17008.999645810563,
+    "width": 294.9992601021004,
+    "height": 54.99992907540582,
+    "x1": 5901.998432338743,
+    "y1": 17008.999645810563,
+    "x2": 6196.997692440844,
+    "y2": 17063.99957488597
+  },
+  "points": [
+    {
+      "x": 5901.998432338743,
+      "y": 17008.999645810563
+    },
+    {
+      "x": 6196.997692440844,
+      "y": 17008.999645810563
+    },
+    {
+      "x": 6196.997692440844,
+      "y": 17063.99957488597
+    },
+    {
+      "x": 5901.998432338743,
+      "y": 17063.99957488597
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "frameId": "1b0afbfa-f280-80c7-8009-13303b409e40",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Plazo de la factura"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "constraintsV": "top",
+  "constraintsH": "left",
+  "positionData": [
+    {
+      "y": 17031.399644654233,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": -0.800000011920929,
+      "width": 149.22500610351562,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 5901.998432338743,
+      "x1": 0,
+      "y2": 22.39999884366989,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 149.22500610351562,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 23.19999885559082,
+      "text": "Plazo de la factura"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

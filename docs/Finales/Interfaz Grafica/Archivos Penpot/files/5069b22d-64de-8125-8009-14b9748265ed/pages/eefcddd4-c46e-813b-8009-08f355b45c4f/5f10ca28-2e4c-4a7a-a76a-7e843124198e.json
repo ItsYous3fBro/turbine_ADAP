@@ -1,0 +1,145 @@
+{
+  "id": "5f10ca28-2e4c-4a7a-a76a-7e843124198e",
+  "name": "Configuraci\u00f3n  \u203a  Configuraci\u00f3n y supervisi\u00f3n",
+  "type": "text",
+  "x": -1045,
+  "y": 9905,
+  "width": 1400,
+  "height": 32.400000000000006,
+  "rotation": 0,
+  "selrect": {
+    "x": -1045,
+    "y": 9905,
+    "width": 1400,
+    "height": 32.400000000000006,
+    "x1": -1045,
+    "y1": 9905,
+    "x2": 355,
+    "y2": 9937.4
+  },
+  "points": [
+    {
+      "x": -1045,
+      "y": 9905
+    },
+    {
+      "x": 355,
+      "y": 9905
+    },
+    {
+      "x": 355,
+      "y": 9937.4
+    },
+    {
+      "x": -1045,
+      "y": 9937.4
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "944cd692-7a07-4e62-ac37-0cc5dbd014c0",
+  "frameId": "944cd692-7a07-4e62-ac37-0cc5dbd014c0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Configuraci\u00f3n  \u203a  Configuraci\u00f3n y supervisi\u00f3n"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 9933.363637208939,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 459.43182373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -1045,
+      "x1": 0,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 459.43182373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Configuraci\u00f3n  \u203a  Configuraci\u00f3n y supervisi\u00f3n"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

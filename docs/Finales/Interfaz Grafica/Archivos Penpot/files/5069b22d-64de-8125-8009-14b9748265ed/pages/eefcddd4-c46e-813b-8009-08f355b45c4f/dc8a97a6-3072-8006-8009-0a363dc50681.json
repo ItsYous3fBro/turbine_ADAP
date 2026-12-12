@@ -1,0 +1,145 @@
+{
+  "id": "dc8a97a6-3072-8006-8009-0a363dc50681",
+  "name": "Recordatorios de cobro",
+  "type": "text",
+  "x": 2673.3586919104987,
+  "y": 906.206434809551,
+  "width": 282.34285714285716,
+  "height": 28.416374586084316,
+  "rotation": 0,
+  "selrect": {
+    "x": 2673.3586919104987,
+    "y": 906.206434809551,
+    "width": 282.34285714285716,
+    "height": 28.416374586084316,
+    "x1": 2673.3586919104987,
+    "y1": 906.206434809551,
+    "x2": 2955.701549053356,
+    "y2": 934.6228093956353
+  },
+  "points": [
+    {
+      "x": 2673.3586919104987,
+      "y": 906.206434809551
+    },
+    {
+      "x": 2955.701549053356,
+      "y": 906.206434809551
+    },
+    {
+      "x": 2955.701549053356,
+      "y": 934.6228093956353
+    },
+    {
+      "x": 2673.3586919104987,
+      "y": 934.6228093956353
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "dc8a97a6-3072-8006-8009-0a3ba5f7c645",
+  "frameId": "6ca8fc0a-31e2-805d-8009-08f37e03c164",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "700",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Recordatorios de cobro"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "bh2oi",
+            "fontSize": "24",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "700",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 934.5700720184896,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "y1": -0.7272727489471436,
+      "width": 256.6590881347656,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 2673.3586919104987,
+      "x1": 0,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 256.6590881347656,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "Recordatorios de cobro"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

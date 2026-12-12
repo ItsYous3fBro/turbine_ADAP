@@ -1,0 +1,145 @@
+{
+  "id": "ff24437c-445a-4afc-9586-af7289c5a1ea",
+  "name": "Cr\u00edtico (EUR)",
+  "type": "text",
+  "x": 3714,
+  "y": 8073,
+  "width": 155,
+  "height": 22.950000000000003,
+  "rotation": 0,
+  "selrect": {
+    "x": 3714,
+    "y": 8073,
+    "width": 155,
+    "height": 22.950000000000003,
+    "x1": 3714,
+    "y1": 8073,
+    "x2": 3869,
+    "y2": 8095.95
+  },
+  "points": [
+    {
+      "x": 3714,
+      "y": 8073
+    },
+    {
+      "x": 3869,
+      "y": 8073
+    },
+    {
+      "x": 3869,
+      "y": 8095.95
+    },
+    {
+      "x": 3714,
+      "y": 8095.95
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "frameId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "17",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cr\u00edtico (EUR)"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "17",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8093.36363530159,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 92.92045593261719,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3714,
+      "x1": 0,
+      "y2": 20.363635301589966,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 92.92045593261719,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 21.09090805053711,
+      "text": "Cr\u00edtico (EUR)"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

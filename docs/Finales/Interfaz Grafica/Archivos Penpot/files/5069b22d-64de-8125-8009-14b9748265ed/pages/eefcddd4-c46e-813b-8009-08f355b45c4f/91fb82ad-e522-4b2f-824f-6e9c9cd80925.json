@@ -1,0 +1,145 @@
+{
+  "id": "91fb82ad-e522-4b2f-824f-6e9c9cd80925",
+  "name": "Incidencias",
+  "type": "text",
+  "x": 15260,
+  "y": 15069,
+  "width": 1200,
+  "height": 60,
+  "rotation": 0,
+  "selrect": {
+    "x": 15260,
+    "y": 15069,
+    "width": 1200,
+    "height": 60,
+    "x1": 15260,
+    "y1": 15069,
+    "x2": 16460,
+    "y2": 15129
+  },
+  "points": [
+    {
+      "x": 15260,
+      "y": 15069
+    },
+    {
+      "x": 16460,
+      "y": 15069
+    },
+    {
+      "x": 16460,
+      "y": 15129
+    },
+    {
+      "x": 15260,
+      "y": 15129
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "frameId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "40",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Incidencias"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "f81a1",
+            "fontSize": "40",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15117.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 242.00000000000003,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 15260,
+      "x1": 0,
+      "y2": 48.0,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 242.00000000000003,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 48.0,
+      "text": "Incidencias"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

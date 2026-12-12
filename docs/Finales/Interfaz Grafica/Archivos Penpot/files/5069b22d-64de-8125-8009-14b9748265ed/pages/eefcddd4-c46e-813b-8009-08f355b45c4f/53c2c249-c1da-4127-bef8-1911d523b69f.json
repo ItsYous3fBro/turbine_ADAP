@@ -1,0 +1,74 @@
+{
+  "id": "53c2c249-c1da-4127-bef8-1911d523b69f",
+  "name": "Leyenda",
+  "type": "rect",
+  "x": 13390,
+  "y": 16763,
+  "width": 28,
+  "height": 4,
+  "rotation": 0,
+  "selrect": {
+    "x": 13390,
+    "y": 16763,
+    "width": 28,
+    "height": 4,
+    "x1": 13390,
+    "y1": 16763,
+    "x2": 13418,
+    "y2": 16767
+  },
+  "points": [
+    {
+      "x": 13390,
+      "y": 16763
+    },
+    {
+      "x": 13418,
+      "y": 16763
+    },
+    {
+      "x": 13418,
+      "y": 16767
+    },
+    {
+      "x": 13390,
+      "y": 16767
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 2,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 2,
+  "r1": 2,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 2,
+  "fills": [
+    {
+      "fillColor": "#F5B94A",
+      "fillOpacity": 1
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "bc6fe883-6a26-491e-ab90-713ce3104e0d",
+  "name": "Cadencia de recordatorios",
+  "type": "text",
+  "x": -2933,
+  "y": 10425,
+  "width": 480,
+  "height": 35.1,
+  "rotation": 0,
+  "selrect": {
+    "x": -2933,
+    "y": 10425,
+    "width": 480,
+    "height": 35.1,
+    "x1": -2933,
+    "y1": 10425,
+    "x2": -2453,
+    "y2": 10460.1
+  },
+  "points": [
+    {
+      "x": -2933,
+      "y": 10425
+    },
+    {
+      "x": -2453,
+      "y": 10425
+    },
+    {
+      "x": -2453,
+      "y": 10460.1
+    },
+    {
+      "x": -2933,
+      "y": 10460.1
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "frameId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "26",
+                "fontWeight": "600",
+                "textDirection": "ltr",
+                "fontVariantId": "600",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Cadencia de recordatorios"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "26",
+            "fontWeight": "600",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "600",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10456.272727251053,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "26px",
+      "fontWeight": "600",
+      "y1": -0.7272727489471436,
+      "width": 308.3863830566406,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -2933,
+      "x1": 0,
+      "y2": 31.272727251052856,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 308.3863830566406,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 32,
+      "text": "Cadencia de recordatorios"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

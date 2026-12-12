@@ -1,0 +1,145 @@
+{
+  "id": "e9a77ce6-80fa-47b2-bac4-7265eb9d972b",
+  "name": "Acci\u00f3n cuando una factura supera el umbral cr\u00edtico.",
+  "type": "text",
+  "x": 3067,
+  "y": 8225,
+  "width": 480,
+  "height": 25.650000000000002,
+  "rotation": 0,
+  "selrect": {
+    "x": 3067,
+    "y": 8225,
+    "width": 480,
+    "height": 25.650000000000002,
+    "x1": 3067,
+    "y1": 8225,
+    "x2": 3547,
+    "y2": 8250.65
+  },
+  "points": [
+    {
+      "x": 3067,
+      "y": 8225
+    },
+    {
+      "x": 3547,
+      "y": 8225
+    },
+    {
+      "x": 3547,
+      "y": 8250.65
+    },
+    {
+      "x": 3067,
+      "y": 8250.65
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "frameId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#c4cbd4",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Acci\u00f3n cuando una factura supera el umbral cr\u00edtico."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#c4cbd4",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8247.545455932617,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 415.477294921875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 3067,
+      "x1": 0,
+      "y2": 22.545455932617188,
+      "fills": [
+        {
+          "fillColor": "#c4cbd4",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 415.477294921875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.545455932617188,
+      "text": "Acci\u00f3n cuando una factura supera el umbral cr\u00edtico."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

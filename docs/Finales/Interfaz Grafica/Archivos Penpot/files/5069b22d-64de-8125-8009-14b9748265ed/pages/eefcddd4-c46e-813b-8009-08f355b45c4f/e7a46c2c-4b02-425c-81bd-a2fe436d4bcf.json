@@ -1,0 +1,153 @@
+{
+  "id": "e7a46c2c-4b02-425c-81bd-a2fe436d4bcf",
+  "name": "Nordik SL",
+  "type": "text",
+  "x": 15424,
+  "y": 15522.0,
+  "width": 290,
+  "height": 30,
+  "rotation": 0,
+  "selrect": {
+    "x": 15424,
+    "y": 15522.0,
+    "width": 290,
+    "height": 30,
+    "x1": 15424,
+    "y1": 15522.0,
+    "x2": 15714,
+    "y2": 15552.0
+  },
+  "points": [
+    {
+      "x": 15424,
+      "y": 15522.0
+    },
+    {
+      "x": 15714,
+      "y": 15522.0
+    },
+    {
+      "x": 15714,
+      "y": 15552.0
+    },
+    {
+      "x": 15424,
+      "y": 15552.0
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "frameId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "20",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nordik SL"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "4f1a4",
+            "fontSize": "20",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "7087acab-c414-4764-9a44-c725f39bd38a",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 15546.0,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "20px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 90.0,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 15424,
+      "x1": 0,
+      "y2": 24.0,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 90.0,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 24.0,
+      "text": "Nordik SL"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

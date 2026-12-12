@@ -1,0 +1,145 @@
+{
+  "id": "56c0b300-b31e-476c-8569-a5fee0aef714",
+  "name": "Las facturas y registros hist\u00f3ricos no se modificar\u00e1n.",
+  "type": "text",
+  "x": -2551,
+  "y": 10369,
+  "width": 720,
+  "height": 33.75,
+  "rotation": 0,
+  "selrect": {
+    "x": -2551,
+    "y": 10369,
+    "width": 720,
+    "height": 33.75,
+    "x1": -2551,
+    "y1": 10369,
+    "x2": -1831,
+    "y2": 10402.75
+  },
+  "points": [
+    {
+      "x": -2551,
+      "y": 10369
+    },
+    {
+      "x": -1831,
+      "y": 10369
+    },
+    {
+      "x": -1831,
+      "y": 10402.75
+    },
+    {
+      "x": -2551,
+      "y": 10402.75
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "frameId": "141c9a19-8054-4d2e-b183-d9d483df2570",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "25",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#b8b8b8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Las facturas y registros hist\u00f3ricos no se modificar\u00e1n."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "25",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#b8b8b8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 10398.818181991577,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "25px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 559.5341186523438,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -2551,
+      "x1": 0,
+      "y2": 29.81818199157715,
+      "fills": [
+        {
+          "fillColor": "#b8b8b8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 559.5341186523438,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.81818199157715,
+      "text": "Las facturas y registros hist\u00f3ricos no se modificar\u00e1n."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "7aa56470-0fcf-4918-8a4e-fea461f156f3",
+  "name": "29.1 - Conciliaci\u00f3n confirmada",
+  "type": "frame",
+  "x": 6860,
+  "y": 14991,
+  "width": 1920,
+  "height": 1080,
+  "rotation": 0,
+  "selrect": {
+    "x": 6860,
+    "y": 14991,
+    "width": 1920,
+    "height": 1080,
+    "x1": 6860,
+    "y1": 14991,
+    "x2": 8780,
+    "y2": 16071
+  },
+  "points": [
+    {
+      "x": 6860,
+      "y": 14991
+    },
+    {
+      "x": 8780,
+      "y": 14991
+    },
+    {
+      "x": 8780,
+      "y": 16071
+    },
+    {
+      "x": 6860,
+      "y": 16071
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "frameId": "00000000-0000-0000-0000-000000000000",
+  "flipX": null,
+  "flipY": null,
+  "hideFillOnExport": false,
+  "growType": "fixed",
+  "r2": 0,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillColor": "#FFFFFF",
+      "fillOpacity": 1
+    }
+  ],
+  "shapes": [
+    "86e95a81-4e92-46d6-8435-9e5f6073a80f",
+    "933f087a-503a-4012-895a-6c9445a6f8d4",
+    "3498a529-7b2a-4dc3-a2e9-ef7491b7cd37",
+    "0a6519e4-5df4-428f-aeed-35406ba1b663",
+    "60b52752-79ed-4fb9-a1ed-c0ac592a71d6",
+    "d126ecee-9a1d-44e7-8c21-6e7185dd66bc",
+    "354e30c9-3165-4591-a1d8-6320ca642ea8",
+    "a23ca1a7-6c9a-413e-a026-29ede2b106ee",
+    "6d5e166b-bf31-4cec-a476-d07ff5063bdb",
+    "be6a1bd8-b4b0-4061-9c98-493242b2e2f2",
+    "b56d0876-157d-4ccb-b6df-0156d8acda11",
+    "ec02b189-c544-4f17-a8ca-89c22cae590f",
+    "d80cb3b2-2867-492e-9f61-713e03bcd0c6",
+    "6e61b35d-d4a4-4cf5-8e2b-423b0c98ebfd",
+    "74085157-6f52-4cfa-953e-64d8f72980d8",
+    "abbd391c-1a21-4028-94b2-8684ef8f561c",
+    "5dab6e24-b660-4446-b66f-dcfa4963ae8a",
+    "cb579c3d-ad01-4520-a583-43c21587cc17",
+    "dde2f532-1314-4508-a251-5b8169d1843f",
+    "5f21926a-3890-4577-830b-1ce9f17474ef",
+    "1ee2daeb-2616-4a58-a020-5df37f850207",
+    "12ff8a1f-827d-4910-8064-cc2a73f675cb",
+    "e5a71543-4a97-4a53-941a-b0d28603b1b9"
+  ]
+}

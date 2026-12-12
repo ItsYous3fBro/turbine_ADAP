@@ -1,0 +1,153 @@
+{
+  "id": "2e2777c5-d99a-4819-a8c2-4be2d208aef7",
+  "name": "Arrastra un archivo CSV aqu\u00ed o selecciona archivo",
+  "type": "text",
+  "x": -6835.000000000002,
+  "y": 8095.000061035156,
+  "width": 1605,
+  "height": 33.0,
+  "rotation": 0,
+  "selrect": {
+    "x": -6835.000000000002,
+    "y": 8095.000061035156,
+    "width": 1605,
+    "height": 33.0,
+    "x1": -6835.000000000002,
+    "y1": 8095.000061035156,
+    "x2": -5230.000000000002,
+    "y2": 8128.000061035156
+  },
+  "points": [
+    {
+      "x": -6835.000000000002,
+      "y": 8095.000061035156
+    },
+    {
+      "x": -5230.000000000002,
+      "y": 8095.000061035156
+    },
+    {
+      "x": -5230.000000000002,
+      "y": 8128.000061035156
+    },
+    {
+      "x": -6835.000000000002,
+      "y": 8128.000061035156
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "18e292c0-1fc9-80d5-8009-13332a601eb6",
+  "frameId": "18e292c0-1fc9-80d5-8009-13332a601eb6",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "22",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Arrastra un archivo CSV aqu\u00ed o selecciona archivo"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "22",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "ca57897c-5090-4f62-8a18-4a976e0a9273",
+      "preserveScroll": false
+    }
+  ],
+  "positionData": [
+    {
+      "y": 8121.181880950928,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "22px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 466.1932067871094,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -6835.000000000002,
+      "x1": 0,
+      "y2": 26.181819915771484,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 466.1932067871094,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 26.181819915771484,
+      "text": "Arrastra un archivo CSV aqu\u00ed o selecciona archivo"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

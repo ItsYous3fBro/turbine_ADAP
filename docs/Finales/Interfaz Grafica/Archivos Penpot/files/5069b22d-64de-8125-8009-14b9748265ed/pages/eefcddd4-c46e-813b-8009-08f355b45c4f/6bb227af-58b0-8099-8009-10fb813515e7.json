@@ -1,0 +1,73 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10fb813515e7",
+  "name": "Tarjeta principal",
+  "type": "group",
+  "x": 6888,
+  "y": 7618,
+  "width": 876,
+  "height": 550,
+  "rotation": 0,
+  "selrect": {
+    "x": 6888,
+    "y": 7618,
+    "width": 876,
+    "height": 550,
+    "x1": 6888,
+    "y1": 7618,
+    "x2": 7764,
+    "y2": 8168
+  },
+  "points": [
+    {
+      "x": 6888,
+      "y": 7618
+    },
+    {
+      "x": 7764,
+      "y": 7618
+    },
+    {
+      "x": 7764,
+      "y": 8168
+    },
+    {
+      "x": 6888,
+      "y": 8168
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-10f20fa4e2b7",
+  "frameId": "6bb227af-58b0-8099-8009-10f20fa4e2b7",
+  "flipX": false,
+  "flipY": false,
+  "index": 27,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6bb227af-58b0-8099-8009-10f20fa4e2c4",
+    "6bb227af-58b0-8099-8009-10f39964846f",
+    "6bb227af-58b0-8099-8009-10f529ae8787",
+    "6bb227af-58b0-8099-8009-10f50ca1d20b",
+    "6bb227af-58b0-8099-8009-10f57c715afa",
+    "6bb227af-58b0-8099-8009-10f58f78b0d1",
+    "6bb227af-58b0-8099-8009-10f83c6f53ce"
+  ]
+}

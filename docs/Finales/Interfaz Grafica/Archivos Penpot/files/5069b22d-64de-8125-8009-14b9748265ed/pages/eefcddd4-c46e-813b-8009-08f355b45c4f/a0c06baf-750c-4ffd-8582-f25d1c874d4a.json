@@ -1,0 +1,145 @@
+{
+  "id": "a0c06baf-750c-4ffd-8582-f25d1c874d4a",
+  "name": "Nuevo informe",
+  "type": "text",
+  "x": 11144,
+  "y": 16523,
+  "width": 770,
+  "height": 42,
+  "rotation": 0,
+  "selrect": {
+    "x": 11144,
+    "y": 16523,
+    "width": 770,
+    "height": 42,
+    "x1": 11144,
+    "y1": 16523,
+    "x2": 11914,
+    "y2": 16565
+  },
+  "points": [
+    {
+      "x": 11144,
+      "y": 16523
+    },
+    {
+      "x": 11914,
+      "y": 16523
+    },
+    {
+      "x": 11914,
+      "y": 16565
+    },
+    {
+      "x": 11144,
+      "y": 16565
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nuevo informe"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "2bc88",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16556.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 200.20000000000002,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 11144,
+      "x1": 0,
+      "y2": 33.6,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 200.20000000000002,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.6,
+      "text": "Nuevo informe"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

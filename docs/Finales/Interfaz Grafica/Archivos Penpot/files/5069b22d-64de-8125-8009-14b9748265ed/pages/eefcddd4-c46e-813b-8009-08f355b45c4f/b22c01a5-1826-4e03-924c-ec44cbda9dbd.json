@@ -1,0 +1,145 @@
+{
+  "id": "b22c01a5-1826-4e03-924c-ec44cbda9dbd",
+  "name": "Genera informes bajo demanda y programa ",
+  "type": "text",
+  "x": 11120,
+  "y": 16436,
+  "width": 1450,
+  "height": 34,
+  "rotation": 0,
+  "selrect": {
+    "x": 11120,
+    "y": 16436,
+    "width": 1450,
+    "height": 34,
+    "x1": 11120,
+    "y1": 16436,
+    "x2": 12570,
+    "y2": 16470
+  },
+  "points": [
+    {
+      "x": 11120,
+      "y": 16436
+    },
+    {
+      "x": 12570,
+      "y": 16436
+    },
+    {
+      "x": 12570,
+      "y": 16470
+    },
+    {
+      "x": 11120,
+      "y": 16470
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "frameId": "82f5bf39-221e-4019-bf56-769d9ce3b1c9",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#B8B8B8",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Genera informes bajo demanda y programa env\u00edos peri\u00f3dicos"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "d583f",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#B8B8B8",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 16463.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 655.5,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 11120,
+      "x1": 0,
+      "y2": 27.599999999999998,
+      "fills": [
+        {
+          "fillColor": "#B8B8B8",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 655.5,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 27.599999999999998,
+      "text": "Genera informes bajo demanda y programa env\u00edos peri\u00f3dicos"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

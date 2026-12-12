@@ -1,0 +1,68 @@
+{
+  "id": "b2b79b8d-36da-802e-8009-122414150c76",
+  "name": "Tarjeta activas",
+  "type": "group",
+  "x": 5353,
+  "y": 7604,
+  "width": 411,
+  "height": 147,
+  "rotation": 0,
+  "selrect": {
+    "x": 5353,
+    "y": 7604,
+    "width": 411,
+    "height": 147,
+    "x1": 5353,
+    "y1": 7604,
+    "x2": 5764,
+    "y2": 7751
+  },
+  "points": [
+    {
+      "x": 5353,
+      "y": 7604
+    },
+    {
+      "x": 5764,
+      "y": 7604
+    },
+    {
+      "x": 5764,
+      "y": 7751
+    },
+    {
+      "x": 5353,
+      "y": 7751
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+  "frameId": "b2b79b8d-36da-802e-8009-121ef71f54d3",
+  "flipX": false,
+  "flipY": false,
+  "index": 19,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "b2b79b8d-36da-802e-8009-122414150c77",
+    "b2b79b8d-36da-802e-8009-122414150c78"
+  ]
+}

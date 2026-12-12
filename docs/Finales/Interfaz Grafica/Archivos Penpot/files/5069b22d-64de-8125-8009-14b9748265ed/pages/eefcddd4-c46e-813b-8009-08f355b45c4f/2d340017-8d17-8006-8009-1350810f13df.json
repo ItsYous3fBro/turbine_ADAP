@@ -1,0 +1,73 @@
+{
+  "id": "2d340017-8d17-8006-8009-1350810f13df",
+  "name": "Fondo visor",
+  "type": "rect",
+  "x": 4966,
+  "y": 11664,
+  "width": 1110,
+  "height": 746,
+  "rotation": 0,
+  "selrect": {
+    "x": 4966,
+    "y": 11664,
+    "width": 1110,
+    "height": 746,
+    "x1": 4966,
+    "y1": 11664,
+    "x2": 6076,
+    "y2": 12410
+  },
+  "points": [
+    {
+      "x": 4966,
+      "y": 11664
+    },
+    {
+      "x": 6076,
+      "y": 11664
+    },
+    {
+      "x": 6076,
+      "y": 12410
+    },
+    {
+      "x": 4966,
+      "y": 12410
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "2d340017-8d17-8006-8009-1350810f13d1",
+  "frameId": "2d340017-8d17-8006-8009-1350810f13d1",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "r2": 10,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 10,
+  "r1": 10,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 10,
+  "fills": [
+    {
+      "fillColor": "#16202e",
+      "fillOpacity": 1
+    }
+  ]
+}

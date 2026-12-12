@@ -1,0 +1,145 @@
+{
+  "id": "54fcfcb0-97f5-4d1f-9d5e-46f2b3b29483",
+  "name": "Justificaci\u00f3n comercial",
+  "type": "text",
+  "x": -6032,
+  "y": 13489,
+  "width": 775,
+  "height": 34.5,
+  "rotation": 0,
+  "selrect": {
+    "x": -6032,
+    "y": 13489,
+    "width": 775,
+    "height": 34.5,
+    "x1": -6032,
+    "y1": 13489,
+    "x2": -5257,
+    "y2": 13523.5
+  },
+  "points": [
+    {
+      "x": -6032,
+      "y": 13489
+    },
+    {
+      "x": -5257,
+      "y": 13489
+    },
+    {
+      "x": -5257,
+      "y": 13523.5
+    },
+    {
+      "x": -6032,
+      "y": 13523.5
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "frameId": "855557d7-c82d-4c6b-841d-38ffd018ce4d",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "23",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Justificaci\u00f3n comercial"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "23",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 13516.636363267899,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "23px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 223.5,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": -6032,
+      "x1": 0,
+      "y2": 27.63636326789856,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 223.5,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 28.363636016845703,
+      "text": "Justificaci\u00f3n comercial"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

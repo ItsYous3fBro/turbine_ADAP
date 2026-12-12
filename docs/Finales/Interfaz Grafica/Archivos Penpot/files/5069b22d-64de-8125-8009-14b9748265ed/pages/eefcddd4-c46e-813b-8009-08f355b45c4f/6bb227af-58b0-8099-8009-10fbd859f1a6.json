@@ -1,0 +1,77 @@
+{
+  "id": "6bb227af-58b0-8099-8009-10fbd859f1a6",
+  "name": "Tarjeta actividad",
+  "type": "group",
+  "x": 6888,
+  "y": 8201,
+  "width": 876,
+  "height": 248,
+  "rotation": 0,
+  "selrect": {
+    "x": 6888,
+    "y": 8201,
+    "width": 876,
+    "height": 248,
+    "x1": 6888,
+    "y1": 8201,
+    "x2": 7764,
+    "y2": 8449
+  },
+  "points": [
+    {
+      "x": 6888,
+      "y": 8201
+    },
+    {
+      "x": 7764,
+      "y": 8201
+    },
+    {
+      "x": 7764,
+      "y": 8449
+    },
+    {
+      "x": 6888,
+      "y": 8449
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-10fc5f9815a7",
+  "frameId": "6bb227af-58b0-8099-8009-10f20fa4e2b7",
+  "flipX": false,
+  "flipY": false,
+  "index": 26,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "strokes": [],
+  "proportion": 1,
+  "fills": [],
+  "shapes": [
+    "6bb227af-58b0-8099-8009-10f2c29d9bed",
+    "6bb227af-58b0-8099-8009-10f95c3c0290",
+    "6bb227af-58b0-8099-8009-10f97c93128b",
+    "6bb227af-58b0-8099-8009-10f888b95666",
+    "6bb227af-58b0-8099-8009-10f89de8a1fc",
+    "6bb227af-58b0-8099-8009-10f90ceff575",
+    "6bb227af-58b0-8099-8009-10f95048c08b",
+    "6bb227af-58b0-8099-8009-10f8bd993b29",
+    "6bb227af-58b0-8099-8009-10f8ea017061"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "599ba82d-5bf6-45f5-b7a4-644f2872a35e",
+  "name": "maria.lopez@",
+  "type": "text",
+  "x": 4264,
+  "y": 8152,
+  "width": 150,
+  "height": 25.650000000000002,
+  "rotation": 0,
+  "selrect": {
+    "x": 4264,
+    "y": 8152,
+    "width": 150,
+    "height": 25.650000000000002,
+    "x1": 4264,
+    "y1": 8152,
+    "x2": 4414,
+    "y2": 8177.65
+  },
+  "points": [
+    {
+      "x": 4264,
+      "y": 8152
+    },
+    {
+      "x": 4414,
+      "y": 8152
+    },
+    {
+      "x": 4414,
+      "y": 8177.65
+    },
+    {
+      "x": 4264,
+      "y": 8177.65
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "frameId": "b2b79b8d-36da-802e-8009-122081513cd0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "19",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "maria.lopez@"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "3lvsq",
+            "fontSize": "19",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 8174.545455932617,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 110.76136779785156,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4264,
+      "x1": 0,
+      "y2": 22.545455932617188,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 110.76136779785156,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 22.545455932617188,
+      "text": "maria.lopez@"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

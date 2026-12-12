@@ -1,0 +1,80 @@
+{
+  "id": "c2506c9e-96be-47fd-a741-065db92db1a5",
+  "name": "Gemini_Generated_Image_4qqd6b4qqd6b4qqd",
+  "type": "rect",
+  "x": 840,
+  "y": 9870,
+  "width": 72.20460790530524,
+  "height": 66.89688183807448,
+  "rotation": 0,
+  "selrect": {
+    "x": 840,
+    "y": 9870,
+    "width": 72.20460790530524,
+    "height": 66.89688183807448,
+    "x1": 840,
+    "y1": 9870,
+    "x2": 912.2046079053052,
+    "y2": 9936.896881838074
+  },
+  "points": [
+    {
+      "x": 840,
+      "y": 9870
+    },
+    {
+      "x": 912.2046079053052,
+      "y": 9870
+    },
+    {
+      "x": 912.2046079053052,
+      "y": 9936.896881838074
+    },
+    {
+      "x": 840,
+      "y": 9936.896881838074
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "982175f0-0ae3-431e-9e2d-6baef411528d",
+  "frameId": "7d38361a-b02a-4c64-8744-a8c5840d55f4",
+  "flipX": null,
+  "flipY": null,
+  "r2": 0,
+  "proportionLock": true,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 0,
+  "constraintsV": "scale",
+  "constraintsH": "scale",
+  "r1": 0,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 0,
+  "fills": [
+    {
+      "fillOpacity": 1,
+      "fillImage": {
+        "width": 2048,
+        "height": 2048,
+        "mtype": "image\/jpeg",
+        "id": "5069b22d-64de-8125-8009-14b97cf2295c",
+        "keepAspectRatio": true
+      }
+    }
+  ]
+}

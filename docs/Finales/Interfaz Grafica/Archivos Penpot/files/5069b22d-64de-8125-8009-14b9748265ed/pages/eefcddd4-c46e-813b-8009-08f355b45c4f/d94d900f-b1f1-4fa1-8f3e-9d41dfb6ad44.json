@@ -1,0 +1,90 @@
+{
+  "id": "d94d900f-b1f1-4fa1-8f3e-9d41dfb6ad44",
+  "name": "Fila",
+  "type": "rect",
+  "x": 15280,
+  "y": 15504,
+  "width": 1662,
+  "height": 66,
+  "rotation": 0,
+  "selrect": {
+    "x": 15280,
+    "y": 15504,
+    "width": 1662,
+    "height": 66,
+    "x1": 15280,
+    "y1": 15504,
+    "x2": 16942,
+    "y2": 15570
+  },
+  "points": [
+    {
+      "x": 15280,
+      "y": 15504
+    },
+    {
+      "x": 16942,
+      "y": 15504
+    },
+    {
+      "x": 16942,
+      "y": 15570
+    },
+    {
+      "x": 15280,
+      "y": 15570
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "frameId": "559bedc0-b0ad-4fe5-b771-29321e80d4d0",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 10,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 10,
+  "interactions": [
+    {
+      "eventType": "click",
+      "actionType": "navigate",
+      "destination": "7087acab-c414-4764-9a44-c725f39bd38a",
+      "preserveScroll": false
+    }
+  ],
+  "r1": 10,
+  "strokes": [
+    {
+      "strokeStyle": "solid",
+      "strokeAlignment": "inner",
+      "strokeWidth": 1.5,
+      "strokeColor": "#29445B",
+      "strokeOpacity": 1
+    }
+  ],
+  "proportion": 1,
+  "r4": 10,
+  "fills": [
+    {
+      "fillColor": "#101F30",
+      "fillOpacity": 1
+    }
+  ]
+}

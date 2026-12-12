@@ -1,0 +1,145 @@
+{
+  "id": "2106627f-6c93-4b36-90ee-3011e77657cb",
+  "name": "Adjuntos",
+  "type": "text",
+  "x": 18474,
+  "y": 15223,
+  "width": 540,
+  "height": 42,
+  "rotation": 0,
+  "selrect": {
+    "x": 18474,
+    "y": 15223,
+    "width": 540,
+    "height": 42,
+    "x1": 18474,
+    "y1": 15223,
+    "x2": 19014,
+    "y2": 15265
+  },
+  "points": [
+    {
+      "x": 18474,
+      "y": 15223
+    },
+    {
+      "x": 19014,
+      "y": 15223
+    },
+    {
+      "x": 19014,
+      "y": 15265
+    },
+    {
+      "x": 18474,
+      "y": 15265
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "frameId": "7087acab-c414-4764-9a44-c725f39bd38a",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "28",
+                "fontWeight": "700",
+                "textDirection": "ltr",
+                "fontVariantId": "bold",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Adjuntos"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "0d260",
+            "fontSize": "28",
+            "fontWeight": "700",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "bold",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#FFFFFF",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 15256.6,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "y1": 0,
+      "width": 123.20000000000002,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 18474,
+      "x1": 0,
+      "y2": 33.6,
+      "fills": [
+        {
+          "fillColor": "#FFFFFF",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 123.20000000000002,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 33.6,
+      "text": "Adjuntos"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

@@ -1,0 +1,170 @@
+{
+  "id": "1e88b67e-2b2e-80f1-8009-0bcea273d4a8",
+  "name": "El correo o la contrase\u00f1a introducidas son err\u00f3neas. Vuelva a intentarlo.",
+  "type": "text",
+  "x": 4511.999999999998,
+  "y": 3555,
+  "width": 498,
+  "height": 49,
+  "rotation": 0,
+  "selrect": {
+    "x": 4511.999999999998,
+    "y": 3555,
+    "width": 498,
+    "height": 49,
+    "x1": 4511.999999999998,
+    "y1": 3555,
+    "x2": 5009.999999999998,
+    "y2": 3604
+  },
+  "points": [
+    {
+      "x": 4511.999999999998,
+      "y": 3555
+    },
+    {
+      "x": 5009.999999999998,
+      "y": 3555
+    },
+    {
+      "x": 5009.999999999998,
+      "y": 3604
+    },
+    {
+      "x": 4511.999999999998,
+      "y": 3604
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "1e88b67e-2b2e-80f1-8009-0bcea273d4a3",
+  "frameId": "1e88b67e-2b2e-80f1-8009-0bcea273d4a3",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "24",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#909090",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "El correo o la contrase\u00f1a introducidas son err\u00f3neas. Vuelva a intentarlo."
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "center",
+            "fontId": "gfont-inter-tight",
+            "key": "eq25c",
+            "fontSize": "24",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#909090",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 3583.3636372089386,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": -0.7272727489471436,
+      "width": 433.7613525390625,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4544.113636016844,
+      "x1": 32.1136360168457,
+      "y2": 28.3636372089386,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 465.8749885559082,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "El correo o la contrase\u00f1a introducidas son "
+    },
+    {
+      "y": 3612.159091949463,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "y1": 28.06818199157715,
+      "width": 297.29547119140625,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 4612.35227203369,
+      "x1": 100.3522720336914,
+      "y2": 57.15909194946289,
+      "fills": [
+        {
+          "fillColor": "#909090",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 397.64774322509766,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 29.090909957885742,
+      "text": "err\u00f3neas. Vuelva a intentarlo."
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}

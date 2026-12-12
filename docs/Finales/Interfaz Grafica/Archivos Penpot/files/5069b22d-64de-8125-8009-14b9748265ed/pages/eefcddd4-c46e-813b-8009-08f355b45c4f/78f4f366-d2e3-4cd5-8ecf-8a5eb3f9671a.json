@@ -1,0 +1,74 @@
+{
+  "id": "78f4f366-d2e3-4cd5-8ecf-8a5eb3f9671a",
+  "name": "Barra Ene",
+  "type": "rect",
+  "x": 13220,
+  "y": 17056,
+  "width": 48,
+  "height": 165,
+  "rotation": 0,
+  "selrect": {
+    "x": 13220,
+    "y": 17056,
+    "width": 48,
+    "height": 165,
+    "x1": 13220,
+    "y1": 17056,
+    "x2": 13268,
+    "y2": 17221
+  },
+  "points": [
+    {
+      "x": 13220,
+      "y": 17056
+    },
+    {
+      "x": 13268,
+      "y": 17056
+    },
+    {
+      "x": 13268,
+      "y": 17221
+    },
+    {
+      "x": 13220,
+      "y": 17221
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "frameId": "4c1b4778-23ba-48a9-80e0-ab9aa5ada0aa",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "hideInViewer": false,
+  "r2": 6,
+  "proportionLock": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "r3": 6,
+  "r1": 6,
+  "strokes": [],
+  "proportion": 1,
+  "r4": 6,
+  "fills": [
+    {
+      "fillColor": "#0875F9",
+      "fillOpacity": 1
+    }
+  ]
+}

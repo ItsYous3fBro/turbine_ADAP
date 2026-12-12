@@ -1,0 +1,145 @@
+{
+  "id": "6bb227af-58b0-8099-8009-11048c7778c5",
+  "name": "Nombre                                                                         Mar\u00eda Lopez",
+  "type": "text",
+  "x": 9000,
+  "y": 7979,
+  "width": 494,
+  "height": 22,
+  "rotation": 0,
+  "selrect": {
+    "x": 9000,
+    "y": 7979,
+    "width": 494,
+    "height": 22,
+    "x1": 9000,
+    "y1": 7979,
+    "x2": 9494,
+    "y2": 8001
+  },
+  "points": [
+    {
+      "x": 9000,
+      "y": 7979
+    },
+    {
+      "x": 9494,
+      "y": 7979
+    },
+    {
+      "x": 9494,
+      "y": 8001
+    },
+    {
+      "x": 9000,
+      "y": 8001
+    }
+  ],
+  "transform": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "transformInverse": {
+    "a": 1.0,
+    "b": 0.0,
+    "c": 0.0,
+    "d": 1.0,
+    "e": 0.0,
+    "f": 0.0
+  },
+  "parentId": "6bb227af-58b0-8099-8009-11048c7778ba",
+  "frameId": "6bb227af-58b0-8099-8009-11048c777881",
+  "flipX": null,
+  "flipY": null,
+  "growType": "fixed",
+  "content": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph-set",
+        "children": [
+          {
+            "lineHeight": "1.2",
+            "fontStyle": "normal",
+            "children": [
+              {
+                "lineHeight": "1.2",
+                "fontStyle": "normal",
+                "textTransform": "none",
+                "textAlign": "left",
+                "fontId": "gfont-inter-tight",
+                "fontSize": "16",
+                "fontWeight": "400",
+                "textDirection": "ltr",
+                "fontVariantId": "regular",
+                "textDecoration": "none",
+                "letterSpacing": "0",
+                "fills": [
+                  {
+                    "fillColor": "#ffffff",
+                    "fillOpacity": 1
+                  }
+                ],
+                "fontFamily": "Inter Tight",
+                "text": "Nombre                                                                         Mar\u00eda Lopez"
+              }
+            ],
+            "textTransform": "none",
+            "textAlign": "left",
+            "fontId": "gfont-inter-tight",
+            "key": "645pe",
+            "fontSize": "16",
+            "fontWeight": "400",
+            "textDirection": "ltr",
+            "type": "paragraph",
+            "fontVariantId": "regular",
+            "textDecoration": "none",
+            "letterSpacing": "0",
+            "fills": [
+              {
+                "fillColor": "#ffffff",
+                "fillOpacity": 1
+              }
+            ],
+            "fontFamily": "Inter Tight"
+          }
+        ]
+      }
+    ]
+  },
+  "hideInViewer": false,
+  "pageId": "eefcddd4-c46e-813b-8009-08f355b45c4f",
+  "positionData": [
+    {
+      "y": 7997.909091949463,
+      "fontStyle": "normal",
+      "textTransform": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "y1": 0,
+      "width": 414.05682373046875,
+      "textDecoration": "none",
+      "letterSpacing": "normal",
+      "x": 9000,
+      "x1": 0,
+      "y2": 18.90909194946289,
+      "fills": [
+        {
+          "fillColor": "#ffffff",
+          "fillOpacity": 1
+        }
+      ],
+      "x2": 414.05682373046875,
+      "direction": "ltr",
+      "fontFamily": "\"Inter Tight\"",
+      "height": 18.90909194946289,
+      "text": "Nombre                                                                         Mar\u00eda Lopez"
+    }
+  ],
+  "strokes": [],
+  "fills": []
+}
