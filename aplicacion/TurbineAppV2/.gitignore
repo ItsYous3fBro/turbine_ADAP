@@ -1,5 +1,6 @@
 node_modules/
 target/
-documentos/
-backend/documentos/
+# carpeta donde la app guarda los PDF al ejecutarse (no confundir con el paquete Java servicios/documentos)
+/documentos/
+/backend/documentos/
 *.log
